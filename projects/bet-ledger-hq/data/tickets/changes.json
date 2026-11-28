@@ -411,7 +411,7 @@
       "rows": {}
     },
     "ncaaf": {
-      "stamp": "2026-11-28T21:17:09+00:00",
+      "stamp": "2026-11-28T21:58:35+00:00",
       "rows": {
         "ncaaf|401860926|2026-11-28T23:00Z|TOTAL||over": {
           "key": "ncaaf",
@@ -432,11 +432,11 @@
           "market": "TOTAL",
           "line": 77.5,
           "sourceLine": 77.5,
-          "price": -105,
-          "book": "DraftKings",
-          "tier": "GOOD",
-          "score": 0.059724364918708646,
-          "quote": "2026-11-28T21:17:05.744140+00:00",
+          "price": -108,
+          "book": "Draft Kings",
+          "tier": "LEAN",
+          "score": 0.056113405289648075,
+          "quote": "2026-11-28T21:58:31.095756+00:00",
           "review": [
             "Availability reports not confirmed."
           ],
@@ -444,18 +444,18 @@
             "version": "price-stress-v1",
             "reserve": 0.03,
             "minReturn": 0.02,
-            "conditional": 0.5632244125955224,
+            "conditional": 0.5664766536537124,
             "push": 0,
-            "stressed": 0.5332244125955223,
-            "ev": 0.09962861506744836,
-            "stressEV": 0.04105718649601986,
-            "worst": -109,
+            "stressed": 0.5364766536537123,
+            "ev": 0.0909920737034462,
+            "stressEV": 0.03321429592566827,
+            "worst": -110,
             "passes": true,
             "reasons": []
           },
-          "probability": 0.5632244125955224,
-          "fair": -128,
-          "worst": -109,
+          "probability": 0.5664766536537124,
+          "fair": -130,
+          "worst": -110,
           "minReturn": 0.025,
           "quoteStatus": "observed",
           "referenceOnly": false,
@@ -475,7 +475,7 @@
       }
     },
     "nfl": {
-      "stamp": "2026-11-28T21:17:03+00:00",
+      "stamp": "2026-11-28T21:58:27+00:00",
       "rows": {}
     },
     "mlb": {
@@ -496,6 +496,32 @@
     }
   },
   "events": [
+    {
+      "id": "ncaaf|2026-11-28T21:58:35+00:00|ncaaf|401860926|2026-11-28T23:00Z|TOTAL||over",
+      "sport": "ncaaf",
+      "observed_at": "2026-11-28T22:02:04.219Z",
+      "published_at": "2026-11-28T21:58:35+00:00",
+      "day": "2026-11-28",
+      "event": "BOIS @ CSU",
+      "pick": "Over 77.5",
+      "changes": [
+        {
+          "field": "price",
+          "from": -105,
+          "to": -108
+        },
+        {
+          "field": "book",
+          "from": "DraftKings",
+          "to": "Draft Kings"
+        },
+        {
+          "field": "tier",
+          "from": "GOOD",
+          "to": "LEAN"
+        }
+      ]
+    },
     {
       "id": "ncaaf|2026-11-28T21:17:09+00:00|ncaaf|401860926|2026-11-28T23:00Z|TOTAL||over",
       "sport": "ncaaf",
@@ -9409,38 +9435,7 @@
           "to": "Listed"
         }
       ]
-    },
-    {
-      "id": "ncaaf|2026-10-31T06:07:33+00:00|ncaaf|401858509|2026-10-31T23:30Z|TOTAL||over",
-      "sport": "ncaaf",
-      "observed_at": "2026-10-31T06:15:12.889Z",
-      "published_at": "2026-10-31T06:07:33+00:00",
-      "day": "2026-10-31",
-      "event": "OSU @ USC",
-      "pick": "Over 50.5",
-      "changes": [
-        {
-          "field": "price",
-          "from": -102,
-          "to": -120
-        },
-        {
-          "field": "line",
-          "from": 51.5,
-          "to": 50.5
-        },
-        {
-          "field": "book",
-          "from": "DraftKings",
-          "to": "Draft Kings"
-        },
-        {
-          "field": "rank",
-          "from": 1,
-          "to": 4
-        }
-      ]
     }
   ],
-  "checked_at": "2026-11-28T21:20:31.455Z"
+  "checked_at": "2026-11-28T22:02:04.219Z"
 }
