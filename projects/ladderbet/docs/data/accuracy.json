@@ -1,77 +1,77 @@
 {
  "schema": 1,
- "generated_at": "2026-11-28T13:35:02.626415+00:00",
+ "generated_at": "2026-11-28T17:46:20.113732+00:00",
  "label": "Ladder screened-option accuracy",
  "method": "Every screened option is saved before the event, whether or not you choose it. Probabilities here are de-vigged market estimates, not an independent sports model. First pre-event snapshot, frozen line and price. All model picks, including PASS/AVOID and unstaked picks. One preferred side per event/market in pick statistics; the complete priced-side audit is separate. One hypothetical unit per pick; no actual wagers are created. Missing results remain pending.",
  "overall": {
-  "logged": 703,
-  "wins": 250,
+  "logged": 706,
+  "wins": 251,
   "losses": 137,
   "pushes": 1,
   "voids": 0,
-  "settled": 388,
-  "pending": 315,
-  "win_rate": 0.6459948320413437,
-  "units": -2.172,
-  "roi": -0.00559712886597938,
-  "brier": 0.22872
+  "settled": 389,
+  "pending": 317,
+  "win_rate": 0.6469072164948454,
+  "units": -1.684,
+  "roi": -0.004328742930591258,
+  "brier": 0.22846
  },
  "all_calls": {
-  "logged": 703,
-  "wins": 250,
+  "logged": 706,
+  "wins": 251,
   "losses": 137,
   "pushes": 1,
   "voids": 0,
-  "settled": 388,
-  "pending": 315,
-  "win_rate": 0.6459948320413437,
-  "units": -2.172,
-  "roi": -0.00559712886597938,
-  "brier": 0.22872
+  "settled": 389,
+  "pending": 317,
+  "win_rate": 0.6469072164948454,
+  "units": -1.684,
+  "roi": -0.004328742930591258,
+  "brier": 0.22846
  },
  "by_tier": {
   "SCREENED": {
-   "logged": 703,
-   "wins": 250,
+   "logged": 706,
+   "wins": 251,
    "losses": 137,
    "pushes": 1,
    "voids": 0,
-   "settled": 388,
-   "pending": 315,
-   "win_rate": 0.6459948320413437,
-   "units": -2.172,
-   "roi": -0.00559712886597938,
-   "brier": 0.22872
+   "settled": 389,
+   "pending": 317,
+   "win_rate": 0.6469072164948454,
+   "units": -1.684,
+   "roi": -0.004328742930591258,
+   "brier": 0.22846
   }
  },
  "by_market": {
   "ML": {
-   "logged": 703,
-   "wins": 250,
+   "logged": 706,
+   "wins": 251,
    "losses": 137,
    "pushes": 1,
    "voids": 0,
-   "settled": 388,
-   "pending": 315,
-   "win_rate": 0.6459948320413437,
-   "units": -2.172,
-   "roi": -0.00559712886597938,
-   "brier": 0.22872
+   "settled": 389,
+   "pending": 317,
+   "win_rate": 0.6469072164948454,
+   "units": -1.684,
+   "roi": -0.004328742930591258,
+   "brier": 0.22846
   }
  },
  "by_version": {
   "2026-09-06-ev2": {
-   "logged": 703,
-   "wins": 250,
+   "logged": 706,
+   "wins": 251,
    "losses": 137,
    "pushes": 1,
    "voids": 0,
-   "settled": 388,
-   "pending": 315,
-   "win_rate": 0.6459948320413437,
-   "units": -2.172,
-   "roi": -0.00559712886597938,
-   "brier": 0.22872
+   "settled": 389,
+   "pending": 317,
+   "win_rate": 0.6469072164948454,
+   "units": -1.684,
+   "roi": -0.004328742930591258,
+   "brier": 0.22846
   }
  },
  "calibration": [
@@ -83,9 +83,9 @@
   },
   {
    "bucket": "60\u201370%",
-   "n": 248,
-   "predicted": 0.64142,
-   "actual": 0.68548
+   "n": 249,
+   "predicted": 0.64143,
+   "actual": 0.68675
   }
  ],
  "games": {
@@ -162,6 +162,27 @@
    "selected": true,
    "id": "call:nfl:401873093::ML:away",
    "captured_at": "2026-11-27T22:42:06.836222+00:00",
+   "result": "Pending",
+   "version": "2026-09-06-ev2"
+  },
+  {
+   "kind": "call",
+   "league": "nhl",
+   "event_id": "401892823",
+   "start": "2026-11-29T19:00Z",
+   "matchup": "Minnesota Wild @ Chicago Blackhawks",
+   "pick": "Minnesota Wild",
+   "market": "ML",
+   "side": "away",
+   "price": -245.0,
+   "probability": 0.6806,
+   "tier": "SCREENED",
+   "edge": 0,
+   "book": "Draft Kings",
+   "three_way": false,
+   "selected": true,
+   "id": "call:nhl:401892823::ML:away",
+   "captured_at": "2026-11-28T17:46:06.767182+00:00",
    "result": "Pending",
    "version": "2026-09-06-ev2"
   },
@@ -246,6 +267,27 @@
    "selected": true,
    "id": "call:ncaaf:401856874::ML:home",
    "captured_at": "2026-11-27T04:09:57.337513+00:00",
+   "result": "Pending",
+   "version": "2026-09-06-ev2"
+  },
+  {
+   "kind": "call",
+   "league": "nhl",
+   "event_id": "401892820",
+   "start": "2026-11-29T02:00Z",
+   "matchup": "San Jose Sharks @ Colorado Avalanche",
+   "pick": "Colorado Avalanche",
+   "market": "ML",
+   "side": "home",
+   "price": -245.0,
+   "probability": 0.6806,
+   "tier": "SCREENED",
+   "edge": 0,
+   "book": "Draft Kings",
+   "three_way": false,
+   "selected": true,
+   "id": "call:nhl:401892820::ML:home",
+   "captured_at": "2026-11-28T17:46:06.767182+00:00",
    "result": "Pending",
    "version": "2026-09-06-ev2"
   },
@@ -351,6 +393,27 @@
    "selected": true,
    "id": "call:nhl:401892813::ML:home",
    "captured_at": "2026-11-27T22:42:06.836222+00:00",
+   "result": "Pending",
+   "version": "2026-09-06-ev2"
+  },
+  {
+   "kind": "call",
+   "league": "ncaaf",
+   "event_id": "401860929",
+   "start": "2026-11-28T23:30Z",
+   "matchup": "San Diego State Aztecs @ Washington State Cougars",
+   "pick": "Washington State Cougars",
+   "market": "ML",
+   "side": "home",
+   "price": -155.0,
+   "probability": 0.583,
+   "tier": "SCREENED",
+   "edge": 0,
+   "book": "Draft Kings",
+   "three_way": false,
+   "selected": true,
+   "id": "call:ncaaf:401860929::ML:home",
+   "captured_at": "2026-11-28T17:46:06.767182+00:00",
    "result": "Pending",
    "version": "2026-09-06-ev2"
   },
@@ -855,8 +918,13 @@
    "selected": true,
    "id": "call:epl:401879227::ML:home",
    "captured_at": "2026-11-26T17:02:24.150589+00:00",
-   "result": "Pending",
-   "version": "2026-09-06-ev2"
+   "result": "Win",
+   "version": "2026-09-06-ev2",
+   "units": 0.487805,
+   "actual": null,
+   "final_home": 3.0,
+   "final_away": 0.0,
+   "graded_at": "2026-11-28T17:46:20.101062+00:00"
   },
   {
    "kind": "call",
