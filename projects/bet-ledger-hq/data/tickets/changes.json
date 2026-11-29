@@ -407,35 +407,111 @@
       }
     },
     "wnba": {
-      "stamp": "2026-11-28T23:52:24+00:00",
+      "stamp": "2026-11-29T02:38:42+00:00",
       "rows": {}
     },
     "ncaaf": {
-      "stamp": "2026-11-28T23:50:51+00:00",
-      "rows": {}
+      "stamp": "2026-11-29T02:36:48+00:00",
+      "rows": {
+        "ncaaf|401869532|2026-12-06T01:00Z|TOTAL||over": {
+          "key": "ncaaf",
+          "app": "ncaaf-lab",
+          "sport": "NCAAF",
+          "event": "UNT @ UTSA",
+          "eventId": "401869532",
+          "player": "",
+          "playerId": "",
+          "side": "over",
+          "home": "",
+          "away": "",
+          "version": "unversioned",
+          "start": "2026-12-06T01:00Z",
+          "when": 1796518800000,
+          "day": "2026-12-05",
+          "pick": "Over 53.5",
+          "market": "TOTAL",
+          "line": 53.5,
+          "sourceLine": 53.5,
+          "price": -110,
+          "book": "Draft Kings",
+          "tier": "GOOD",
+          "score": 0.05121066009802301,
+          "quote": "2026-11-29T02:36:44.325967+00:00",
+          "review": [
+            "Availability reports not confirmed."
+          ],
+          "value": {
+            "version": "price-stress-v1",
+            "reserve": 0.03,
+            "minReturn": 0.02,
+            "conditional": 0.5661664088375442,
+            "push": 0,
+            "stressed": 0.5361664088375442,
+            "ev": 0.08086314414440254,
+            "stressEV": 0.0235904168716754,
+            "worst": -110,
+            "passes": true,
+            "reasons": []
+          },
+          "probability": 0.5661664088375442,
+          "fair": -130,
+          "worst": -110,
+          "minReturn": 0.025,
+          "quoteStatus": "observed",
+          "referenceOnly": false,
+          "sourceUrl": null,
+          "worstReached": false,
+          "move": {
+            "kind": "line",
+            "market": "TOTAL",
+            "opened": 53.5,
+            "now": 53.5,
+            "toward": 0,
+            "since": "2026-11-29T02:36:47+00:00"
+          },
+          "source": "NCAAF",
+          "rank": 1
+        }
+      }
     },
     "nfl": {
-      "stamp": "2026-11-28T23:50:45+00:00",
+      "stamp": "2026-11-29T02:36:40+00:00",
       "rows": {}
     },
     "mlb": {
-      "stamp": "2026-11-28T23:50:55+00:00",
+      "stamp": "2026-11-29T02:38:48+00:00",
       "rows": {}
     },
     "nhl": {
-      "stamp": "2026-11-28T23:52:26.979577+00:00",
+      "stamp": "2026-11-29T02:39:17.443669+00:00",
       "rows": {}
     },
     "nba": {
-      "stamp": "2026-11-28T23:50:31.242055+00:00",
+      "stamp": "2026-11-29T02:39:21.248484+00:00",
       "rows": {}
     },
     "ncaab": {
-      "stamp": "2026-11-28T23:50:22.354742+00:00",
+      "stamp": "2026-11-29T02:39:31.360005+00:00",
       "rows": {}
     }
   },
   "events": [
+    {
+      "id": "ncaaf|2026-11-29T02:36:48+00:00|ncaaf|401869532|2026-12-06T01:00Z|TOTAL||over",
+      "sport": "ncaaf",
+      "observed_at": "2026-11-29T02:41:11.102Z",
+      "published_at": "2026-11-29T02:36:48+00:00",
+      "day": "2026-12-05",
+      "event": "UNT @ UTSA",
+      "pick": "Over 53.5",
+      "changes": [
+        {
+          "field": "qualified list",
+          "from": "Not in previous snapshot",
+          "to": "Listed"
+        }
+      ]
+    },
     {
       "id": "ncaaf|2026-11-28T21:58:35+00:00|ncaaf|401860926|2026-11-28T23:00Z|TOTAL||over",
       "sport": "ncaaf",
@@ -9359,23 +9435,7 @@
           "to": "Not in current snapshot; see board for reason"
         }
       ]
-    },
-    {
-      "id": "ncaaf|2026-10-31T06:07:33+00:00|ncaaf|401871096|2026-10-31T17:00Z|TOTAL||under",
-      "sport": "ncaaf",
-      "observed_at": "2026-10-31T06:15:12.889Z",
-      "published_at": "2026-10-31T06:07:33+00:00",
-      "day": "2026-10-31",
-      "event": "MRSH @ ODU",
-      "pick": "Under 46.5",
-      "changes": [
-        {
-          "field": "qualified list",
-          "from": "Not in previous snapshot",
-          "to": "Listed"
-        }
-      ]
     }
   ],
-  "checked_at": "2026-11-28T23:54:46.491Z"
+  "checked_at": "2026-11-29T02:41:11.102Z"
 }
