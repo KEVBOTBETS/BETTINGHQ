@@ -1,29 +1,127 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-30T23:10:17.504Z",
+  "checked_at": "2026-11-30T23:42:19.715Z",
   "coverage": {
-    "nhl": {
-      "status": "available",
-      "reports": 40,
-      "checked_at": "2026-11-30T23:10:17.504Z"
-    },
-    "nfl": {
-      "status": "available",
-      "reports": 524,
-      "checked_at": "2026-11-30T23:10:17.504Z"
-    },
     "ncaaf": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2026-11-30T23:10:17.504Z"
+      "checked_at": "2026-11-30T23:42:19.715Z"
+    },
+    "nfl": {
+      "status": "available",
+      "reports": 515,
+      "checked_at": "2026-11-30T23:42:19.715Z"
+    },
+    "nhl": {
+      "status": "available",
+      "reports": 41,
+      "checked_at": "2026-11-30T23:42:19.715Z"
     },
     "mlb": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2026-11-30T23:10:17.504Z"
+      "checked_at": "2026-11-30T23:42:19.715Z"
     }
   },
   "events": [
+    {
+      "id": "starter|nhl:nhl:2026020431:away|2026-11-30T23:42:19.715Z",
+      "kind": "starter",
+      "observed_at": "2026-11-30T23:42:19.715Z",
+      "sport": "nhl",
+      "event": "CAR @ NYR",
+      "start": "2026-12-01T00:00:00+00:00",
+      "title": "NHL starting goalie updated",
+      "before": "Brandon Bussi",
+      "after": "Brandon Bussi · confirmed",
+      "source_quote_at": "2026-11-30T23:40:12.260815+00:00",
+      "source": "NHL board",
+      "note": "Review the matchup after a starter change; the baseline does not price individual goalie talent."
+    },
+    {
+      "id": "injury|nfl:5:Deshaun Watson|2026-11-30T23:42:19.715Z",
+      "kind": "injury",
+      "observed_at": "2026-11-30T23:42:19.715Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "Cleveland Browns",
+      "pick": "Deshaun Watson",
+      "before": "Out · Knee",
+      "after": "Out · Knee - ACL",
+      "source_quote_at": "2026-11-30T23:32Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nfl:24:Kimani Vidal|2026-11-30T23:42:19.715Z",
+      "kind": "injury",
+      "observed_at": "2026-11-30T23:42:19.715Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "Los Angeles Chargers",
+      "pick": "Kimani Vidal",
+      "before": "Questionable · Knee",
+      "after": "Doubtful · Knee",
+      "source_quote_at": "2026-11-30T23:22Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nfl:26:Sam Darnold|2026-11-30T23:42:19.715Z",
+      "kind": "injury",
+      "observed_at": "2026-11-30T23:42:19.715Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "Seattle Seahawks",
+      "pick": "Sam Darnold",
+      "before": "Active · Seahawks coach Mike Macdonald said Monday that \"we're not gonna make that decision right now\" when asked if Darnold will be benched, Andrew Destin of The Athletic reports.",
+      "after": "Active · Head coach Mike Macdonald said Monday that Darnold remains the Seahawks' starting quarterback, Curtis Crabtree of Fox 13 Seattle reports.",
+      "source_quote_at": "2026-11-30T23:11Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nhl:7:Logan Stankoven|2026-11-30T23:42:19.715Z",
+      "kind": "injury",
+      "observed_at": "2026-11-30T23:42:19.715Z",
+      "sport": "nhl",
+      "title": "Player availability changed",
+      "event": "Carolina Hurricanes",
+      "pick": "Logan Stankoven",
+      "before": "Day-To-Day · Undisclosed",
+      "after": "Day-To-Day · Lower Body",
+      "source_quote_at": "2026-11-30T17:08Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nhl:124292:Berkly Catton|2026-11-30T23:42:19.715Z",
+      "kind": "injury",
+      "observed_at": "2026-11-30T23:42:19.715Z",
+      "sport": "nhl",
+      "title": "New availability report",
+      "event": "Seattle Kraken",
+      "pick": "Berkly Catton",
+      "before": "Not in the previous dated report",
+      "after": "Injured Reserve · Lower Body",
+      "source_quote_at": "2026-11-30T19:10Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nhl:129764:Mikhail Sergachev|2026-11-30T23:42:19.715Z",
+      "kind": "injury",
+      "observed_at": "2026-11-30T23:42:19.715Z",
+      "sport": "nhl",
+      "title": "Player availability changed",
+      "event": "Utah Mammoth",
+      "pick": "Mikhail Sergachev",
+      "before": "Out · Lower Body",
+      "after": "Injured Reserve · Lower Body",
+      "source_quote_at": "2026-11-30T23:23Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
     {
       "id": "odds|ncaaf|401869532|2026-12-06T01:00Z|TOTAL||over|Draft Kings|2026-11-30T23:10:17.504Z",
       "kind": "odds",
@@ -2737,108 +2835,6 @@
       "before": "Questionable · Knee",
       "after": "Doubtful · Knee",
       "source_quote_at": "2026-11-29T20:29Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nhl:1:David Pastrnak|2026-11-30T14:11:15.301Z",
-      "kind": "injury",
-      "observed_at": "2026-11-30T14:11:15.301Z",
-      "sport": "nhl",
-      "title": "Player availability changed",
-      "event": "Boston Bruins",
-      "pick": "David Pastrnak",
-      "before": "Out · Lower Body",
-      "after": "Day-To-Day · Lower Body",
-      "source_quote_at": "2026-11-30T14:03Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nhl:29:Denton Mateychuk|2026-11-30T14:11:15.301Z",
-      "kind": "injury",
-      "observed_at": "2026-11-30T14:11:15.301Z",
-      "sport": "nhl",
-      "title": "Player availability changed",
-      "event": "Columbus Blue Jackets",
-      "pick": "Denton Mateychuk",
-      "before": "Day-To-Day · Concussion",
-      "after": "Out · Concussion",
-      "source_quote_at": "2026-11-30T14:01Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "odds|props|401873094|2026-12-01T01:15Z|Rushing yards|Chuba Hubbard|over|DraftKings|2026-11-30T10:36:41.928Z",
-      "kind": "odds",
-      "observed_at": "2026-11-30T10:36:41.928Z",
-      "sport": "props",
-      "event": "Carolina Panthers @ Tampa Bay Buccaneers",
-      "start": "2026-12-01T01:15Z",
-      "pick": "Chuba Hubbard — Over 65.5 Rushing yards",
-      "title": "Published odds changed",
-      "before": "-113 · line 65.5",
-      "after": "-115 · line 64.5",
-      "book": "DraftKings",
-      "source_quote_at": "2026-11-30T10:32:58.141019+00:00",
-      "source": "Existing Props board",
-      "note": "Your ticket keeps its original odds. Recheck the live book before placing a new wager."
-    },
-    {
-      "id": "odds|props|401873094|2026-12-01T01:15Z|Receiving yards|Darren Waller|over|DraftKings|2026-11-30T10:36:41.928Z",
-      "kind": "odds",
-      "observed_at": "2026-11-30T10:36:41.928Z",
-      "sport": "props",
-      "event": "Carolina Panthers @ Tampa Bay Buccaneers",
-      "start": "2026-12-01T01:15Z",
-      "pick": "Darren Waller — Over 28.5 Receiving yards",
-      "title": "Published odds changed",
-      "before": "-109 · line 27.5",
-      "after": "-109 · line 28.5",
-      "book": "DraftKings",
-      "source_quote_at": "2026-11-30T10:32:58.141019+00:00",
-      "source": "Existing Props board",
-      "note": "Your ticket keeps its original odds. Recheck the live book before placing a new wager."
-    },
-    {
-      "id": "injury|nfl:22:Josh Johnson|2026-11-30T10:36:41.928Z",
-      "kind": "injury",
-      "observed_at": "2026-11-30T10:36:41.928Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "Arizona Cardinals",
-      "pick": "Josh Johnson",
-      "before": "Active · Johnson was 7-for-16 passing for 66 yards, one touchdown and three interceptions, posted two carries for two yards and lost his only fumble during Sunday's 27-17 loss to the Comman",
-      "after": "Active · Johnson went 7-for-16 passing for 66 yards, one touchdown and three interceptions, posted two carries for two yards and lost his only fumble during Sunday's 27-17 loss to the Comma",
-      "source_quote_at": "2026-11-30T02:13Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:33:Mark Andrews|2026-11-30T10:36:41.928Z",
-      "kind": "injury",
-      "observed_at": "2026-11-30T10:36:41.928Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Baltimore Ravens",
-      "pick": "Mark Andrews",
-      "before": "Not in the previous dated report",
-      "after": "Active · Andrews caught two of three targets for 20 yards in Sunday's 26-23 overtime loss to the Texans.",
-      "source_quote_at": "2026-11-30T04:13Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:5:Shedeur Sanders|2026-11-30T10:36:41.928Z",
-      "kind": "injury",
-      "observed_at": "2026-11-30T10:36:41.928Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Cleveland Browns",
-      "pick": "Shedeur Sanders",
-      "before": "Not in the previous dated report",
-      "after": "Active · Sanders didn't complete his only pass in Sunday's 16-13 loss to the Raiders.",
-      "source_quote_at": "2026-11-30T05:43Z",
       "source": "ESPN injuries",
       "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
     }
