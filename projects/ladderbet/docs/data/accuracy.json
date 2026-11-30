@@ -1,91 +1,91 @@
 {
  "schema": 1,
- "generated_at": "2026-11-29T23:11:10.377667+00:00",
+ "generated_at": "2026-11-30T00:35:24.711291+00:00",
  "label": "Ladder screened-option accuracy",
  "method": "Every screened option is saved before the event, whether or not you choose it. Probabilities here are de-vigged market estimates, not an independent sports model. First pre-event snapshot, frozen line and price. All model picks, including PASS/AVOID and unstaked picks. One preferred side per event/market in pick statistics; the complete priced-side audit is separate. One hypothetical unit per pick; no actual wagers are created. Missing results remain pending.",
  "overall": {
   "logged": 717,
-  "wins": 271,
-  "losses": 144,
+  "wins": 274,
+  "losses": 145,
   "pushes": 1,
   "voids": 0,
-  "settled": 416,
-  "pending": 301,
-  "win_rate": 0.653012048192771,
-  "units": 1.895,
-  "roi": 0.004554658653846156,
-  "brier": 0.22722
+  "settled": 420,
+  "pending": 297,
+  "win_rate": 0.6539379474940334,
+  "units": 2.629,
+  "roi": 0.00625924761904762,
+  "brier": 0.22714
  },
  "all_calls": {
   "logged": 717,
-  "wins": 271,
-  "losses": 144,
+  "wins": 274,
+  "losses": 145,
   "pushes": 1,
   "voids": 0,
-  "settled": 416,
-  "pending": 301,
-  "win_rate": 0.653012048192771,
-  "units": 1.895,
-  "roi": 0.004554658653846156,
-  "brier": 0.22722
+  "settled": 420,
+  "pending": 297,
+  "win_rate": 0.6539379474940334,
+  "units": 2.629,
+  "roi": 0.00625924761904762,
+  "brier": 0.22714
  },
  "by_tier": {
   "SCREENED": {
    "logged": 717,
-   "wins": 271,
-   "losses": 144,
+   "wins": 274,
+   "losses": 145,
    "pushes": 1,
    "voids": 0,
-   "settled": 416,
-   "pending": 301,
-   "win_rate": 0.653012048192771,
-   "units": 1.895,
-   "roi": 0.004554658653846156,
-   "brier": 0.22722
+   "settled": 420,
+   "pending": 297,
+   "win_rate": 0.6539379474940334,
+   "units": 2.629,
+   "roi": 0.00625924761904762,
+   "brier": 0.22714
   }
  },
  "by_market": {
   "ML": {
    "logged": 717,
-   "wins": 271,
-   "losses": 144,
+   "wins": 274,
+   "losses": 145,
    "pushes": 1,
    "voids": 0,
-   "settled": 416,
-   "pending": 301,
-   "win_rate": 0.653012048192771,
-   "units": 1.895,
-   "roi": 0.004554658653846156,
-   "brier": 0.22722
+   "settled": 420,
+   "pending": 297,
+   "win_rate": 0.6539379474940334,
+   "units": 2.629,
+   "roi": 0.00625924761904762,
+   "brier": 0.22714
   }
  },
  "by_version": {
   "2026-09-06-ev2": {
    "logged": 717,
-   "wins": 271,
-   "losses": 144,
+   "wins": 274,
+   "losses": 145,
    "pushes": 1,
    "voids": 0,
-   "settled": 416,
-   "pending": 301,
-   "win_rate": 0.653012048192771,
-   "units": 1.895,
-   "roi": 0.004554658653846156,
-   "brier": 0.22722
+   "settled": 420,
+   "pending": 297,
+   "win_rate": 0.6539379474940334,
+   "units": 2.629,
+   "roi": 0.00625924761904762,
+   "brier": 0.22714
   }
  },
  "calibration": [
   {
    "bucket": "50\u201360%",
-   "n": 147,
-   "predicted": 0.58756,
-   "actual": 0.58503
+   "n": 148,
+   "predicted": 0.58752,
+   "actual": 0.58784
   },
   {
    "bucket": "60\u201370%",
-   "n": 268,
-   "predicted": 0.64195,
-   "actual": 0.6903
+   "n": 271,
+   "predicted": 0.64183,
+   "actual": 0.69004
   }
  ],
  "games": {
@@ -288,8 +288,13 @@
    "selected": true,
    "id": "call:nba:401910053::ML:away",
    "captured_at": "2026-11-29T02:38:50.150591+00:00",
-   "result": "Pending",
-   "version": "2026-09-06-ev2"
+   "result": "Loss",
+   "version": "2026-09-06-ev2",
+   "units": -1,
+   "actual": null,
+   "final_home": 112.0,
+   "final_away": 105.0,
+   "graded_at": "2026-11-30T00:35:24.700882+00:00"
   },
   {
    "kind": "call",
@@ -309,8 +314,13 @@
    "selected": true,
    "id": "call:nfl:401873093::ML:away",
    "captured_at": "2026-11-27T22:42:06.836222+00:00",
-   "result": "Pending",
-   "version": "2026-09-06-ev2"
+   "result": "Win",
+   "version": "2026-09-06-ev2",
+   "units": 0.649351,
+   "actual": null,
+   "final_home": 10.0,
+   "final_away": 35.0,
+   "graded_at": "2026-11-30T00:35:24.700882+00:00"
   },
   {
    "kind": "call",
@@ -330,8 +340,13 @@
    "selected": true,
    "id": "call:nba:401910052::ML:home",
    "captured_at": "2026-11-28T22:50:11.118243+00:00",
-   "result": "Pending",
-   "version": "2026-09-06-ev2"
+   "result": "Win",
+   "version": "2026-09-06-ev2",
+   "units": 0.5,
+   "actual": null,
+   "final_home": 126.0,
+   "final_away": 105.0,
+   "graded_at": "2026-11-30T00:35:24.700882+00:00"
   },
   {
    "kind": "call",
@@ -351,8 +366,13 @@
    "selected": true,
    "id": "call:nba:401910051::ML:away",
    "captured_at": "2026-11-28T23:52:30.675584+00:00",
-   "result": "Pending",
-   "version": "2026-09-06-ev2"
+   "result": "Win",
+   "version": "2026-09-06-ev2",
+   "units": 0.584795,
+   "actual": null,
+   "final_home": 95.0,
+   "final_away": 103.0,
+   "graded_at": "2026-11-30T00:35:24.700882+00:00"
   },
   {
    "kind": "call",
