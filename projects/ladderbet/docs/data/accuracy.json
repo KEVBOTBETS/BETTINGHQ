@@ -1,77 +1,77 @@
 {
  "schema": 1,
- "generated_at": "2026-11-30T00:35:24.711291+00:00",
+ "generated_at": "2026-11-30T03:04:09.972953+00:00",
  "label": "Ladder screened-option accuracy",
  "method": "Every screened option is saved before the event, whether or not you choose it. Probabilities here are de-vigged market estimates, not an independent sports model. First pre-event snapshot, frozen line and price. All model picks, including PASS/AVOID and unstaked picks. One preferred side per event/market in pick statistics; the complete priced-side audit is separate. One hypothetical unit per pick; no actual wagers are created. Missing results remain pending.",
  "overall": {
   "logged": 717,
   "wins": 274,
-  "losses": 145,
+  "losses": 148,
   "pushes": 1,
   "voids": 0,
-  "settled": 420,
-  "pending": 297,
-  "win_rate": 0.6539379474940334,
-  "units": 2.629,
-  "roi": 0.00625924761904762,
-  "brier": 0.22714
+  "settled": 423,
+  "pending": 294,
+  "win_rate": 0.6492890995260664,
+  "units": -0.371,
+  "roi": -0.0008773427895981072,
+  "brier": 0.22845
  },
  "all_calls": {
   "logged": 717,
   "wins": 274,
-  "losses": 145,
+  "losses": 148,
   "pushes": 1,
   "voids": 0,
-  "settled": 420,
-  "pending": 297,
-  "win_rate": 0.6539379474940334,
-  "units": 2.629,
-  "roi": 0.00625924761904762,
-  "brier": 0.22714
+  "settled": 423,
+  "pending": 294,
+  "win_rate": 0.6492890995260664,
+  "units": -0.371,
+  "roi": -0.0008773427895981072,
+  "brier": 0.22845
  },
  "by_tier": {
   "SCREENED": {
    "logged": 717,
    "wins": 274,
-   "losses": 145,
+   "losses": 148,
    "pushes": 1,
    "voids": 0,
-   "settled": 420,
-   "pending": 297,
-   "win_rate": 0.6539379474940334,
-   "units": 2.629,
-   "roi": 0.00625924761904762,
-   "brier": 0.22714
+   "settled": 423,
+   "pending": 294,
+   "win_rate": 0.6492890995260664,
+   "units": -0.371,
+   "roi": -0.0008773427895981072,
+   "brier": 0.22845
   }
  },
  "by_market": {
   "ML": {
    "logged": 717,
    "wins": 274,
-   "losses": 145,
+   "losses": 148,
    "pushes": 1,
    "voids": 0,
-   "settled": 420,
-   "pending": 297,
-   "win_rate": 0.6539379474940334,
-   "units": 2.629,
-   "roi": 0.00625924761904762,
-   "brier": 0.22714
+   "settled": 423,
+   "pending": 294,
+   "win_rate": 0.6492890995260664,
+   "units": -0.371,
+   "roi": -0.0008773427895981072,
+   "brier": 0.22845
   }
  },
  "by_version": {
   "2026-09-06-ev2": {
    "logged": 717,
    "wins": 274,
-   "losses": 145,
+   "losses": 148,
    "pushes": 1,
    "voids": 0,
-   "settled": 420,
-   "pending": 297,
-   "win_rate": 0.6539379474940334,
-   "units": 2.629,
-   "roi": 0.00625924761904762,
-   "brier": 0.22714
+   "settled": 423,
+   "pending": 294,
+   "win_rate": 0.6492890995260664,
+   "units": -0.371,
+   "roi": -0.0008773427895981072,
+   "brier": 0.22845
   }
  },
  "calibration": [
@@ -83,9 +83,9 @@
   },
   {
    "bucket": "60\u201370%",
-   "n": 271,
-   "predicted": 0.64183,
-   "actual": 0.69004
+   "n": 274,
+   "predicted": 0.64181,
+   "actual": 0.68248
   }
  ],
  "games": {
@@ -225,8 +225,13 @@
    "selected": true,
    "id": "call:nba:401910057::ML:away",
    "captured_at": "2026-11-29T02:38:50.150591+00:00",
-   "result": "Pending",
-   "version": "2026-09-06-ev2"
+   "result": "Loss",
+   "version": "2026-09-06-ev2",
+   "units": -1,
+   "actual": null,
+   "final_home": 118.0,
+   "final_away": 105.0,
+   "graded_at": "2026-11-30T03:04:09.960390+00:00"
   },
   {
    "kind": "call",
@@ -246,8 +251,13 @@
    "selected": true,
    "id": "call:nba:401910056::ML:home",
    "captured_at": "2026-11-28T23:52:30.675584+00:00",
-   "result": "Pending",
-   "version": "2026-09-06-ev2"
+   "result": "Loss",
+   "version": "2026-09-06-ev2",
+   "units": -1,
+   "actual": null,
+   "final_home": 108.0,
+   "final_away": 132.0,
+   "graded_at": "2026-11-30T03:04:09.960390+00:00"
   },
   {
    "kind": "call",
@@ -267,8 +277,13 @@
    "selected": true,
    "id": "call:nba:401910055::ML:home",
    "captured_at": "2026-11-29T02:38:50.150591+00:00",
-   "result": "Pending",
-   "version": "2026-09-06-ev2"
+   "result": "Loss",
+   "version": "2026-09-06-ev2",
+   "units": -1,
+   "actual": null,
+   "final_home": 101.0,
+   "final_away": 108.0,
+   "graded_at": "2026-11-30T03:04:09.960390+00:00"
   },
   {
    "kind": "call",
