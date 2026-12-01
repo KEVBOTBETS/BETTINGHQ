@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:41:23.287328+00:00",
+  "generated_at": "2026-12-01T12:12:24.079630+00:00",
   "model_version": "nhl-poisson-1.0",
   "season": 2027,
   "timezone": "America/Toronto",
@@ -26,22 +26,22 @@
     },
     "nhl-schedule-2026-12-01": {
       "status": "ok",
-      "observed_at": "2026-12-01T07:41:23.287328+00:00",
+      "observed_at": "2026-12-01T12:12:24.079630+00:00",
       "url": "https://api-web.nhle.com/v1/schedule/2026-12-01"
     },
     "nhl-schedule-2026-11-17": {
       "status": "ok",
-      "observed_at": "2026-12-01T07:41:23.287328+00:00",
+      "observed_at": "2026-12-01T12:12:24.079630+00:00",
       "url": "https://api-web.nhle.com/v1/schedule/2026-11-17"
     },
     "nhl-schedule-2026-11-24": {
       "status": "ok",
-      "observed_at": "2026-12-01T07:41:23.287328+00:00",
+      "observed_at": "2026-12-01T12:12:24.079630+00:00",
       "url": "https://api-web.nhle.com/v1/schedule/2026-11-24"
     },
     "nhl-schedule-2026-12-08": {
       "status": "ok",
-      "observed_at": "2026-12-01T07:41:23.287328+00:00",
+      "observed_at": "2026-12-01T12:12:24.079630+00:00",
       "url": "https://api-web.nhle.com/v1/schedule/2026-12-08"
     },
     "standings-2027": {
@@ -58,7 +58,7 @@
     },
     "nhl-official": {
       "status": "ok",
-      "observed_at": "2026-12-01T07:41:23.287328+00:00",
+      "observed_at": "2026-12-01T12:12:24.079630+00:00",
       "url": "https://api-web.nhle.com/v1/standings/now"
     },
     "nhl-team-summary-2026": {
@@ -72,45 +72,37 @@
       "url": "https://api.nhle.com/stats/rest/en/goalie/summary?isAggregate=false&isGame=false&start=0&limit=1000&cayenneExp=seasonId=20252026%20and%20gameTypeId=2"
     },
     "nhl-team-summary-2027": {
-      "status": "cached",
-      "observed_at": "2026-12-01T05:20:47.531693+00:00",
+      "status": "ok",
+      "observed_at": "2026-12-01T12:12:24.079630+00:00",
       "url": "https://api.nhle.com/stats/rest/en/team/summary?isAggregate=false&isGame=false&start=0&limit=100&cayenneExp=seasonId=20262027%20and%20gameTypeId=2"
     },
     "nhl-goalies-2027": {
-      "status": "cached",
-      "observed_at": "2026-12-01T05:20:47.531693+00:00",
+      "status": "ok",
+      "observed_at": "2026-12-01T12:12:24.079630+00:00",
       "url": "https://api.nhle.com/stats/rest/en/goalie/summary?isAggregate=false&isGame=false&start=0&limit=1000&cayenneExp=seasonId=20262027%20and%20gameTypeId=2"
     },
     "public-book-odds": {
       "status": "ok",
-      "observed_at": "2026-12-01T07:41:00+00:00",
+      "observed_at": "2026-12-01T12:12:24.079630+00:00",
       "url": "https://www.covers.com/sport/hockey/nhl/odds?countrycode=ca",
-      "quotes": 404,
+      "quotes": 486,
       "attempts": [
         {
           "url": "https://www.covers.com/sport/hockey/nhl/odds?countrycode=ca",
-          "checked_at": "2026-12-01T07:41:23.287328+00:00",
-          "observed_at": "2026-12-01T07:41:00+00:00",
+          "checked_at": "2026-12-01T12:12:24.079630+00:00",
+          "observed_at": "2026-12-01T12:12:00+00:00",
           "game_pages_checked": 0,
           "status": "ok",
-          "quotes": 404,
-          "matched_games": 8
+          "quotes": 446,
+          "matched_games": 11
         },
         {
           "url": "https://www.vegasinsider.com/nhl/odds/las-vegas/",
-          "checked_at": "2026-12-01T07:41:23.287328+00:00",
-          "observed_at": null,
-          "status": "no matched prices",
-          "quotes": 0,
-          "matched_games": 0
-        },
-        {
-          "url": "https://www.scoresandodds.com/nhl/odds",
-          "checked_at": "2026-12-01T07:41:23.287328+00:00",
-          "observed_at": null,
-          "status": "no matched prices",
-          "quotes": 0,
-          "matched_games": 0
+          "checked_at": "2026-12-01T12:12:24.079630+00:00",
+          "observed_at": "2026-12-01T12:12:24.079630+00:00",
+          "status": "ok",
+          "quotes": 40,
+          "matched_games": 1
         }
       ]
     },
@@ -128,32 +120,21 @@
     }
   },
   "odds_health": {
-    "status": "partial",
+    "status": "ok",
     "upcoming_games": 63,
-    "priced_games": 8,
+    "priced_games": 12,
     "window_hours": 24,
     "window_games": 9,
-    "window_priced_games": 8,
-    "window_complete_games": 8,
+    "window_priced_games": 9,
+    "window_complete_games": 9,
     "window_markets": {
-      "ML": 8,
-      "ATS": 8,
-      "TOTAL": 8
+      "ML": 9,
+      "ATS": 9,
+      "TOTAL": 9
     },
     "later_games": 54,
-    "later_unpriced_games": 54,
-    "missing_games": [
-      {
-        "game_id": "nhl:2026020439",
-        "matchup": "VAN @ WSH",
-        "start": "2026-12-02T00:00:00+00:00",
-        "missing_markets": [
-          "ATS",
-          "ML",
-          "TOTAL"
-        ]
-      }
-    ]
+    "later_unpriced_games": 51,
+    "missing_games": []
   },
   "counts": {
     "games": 63,
