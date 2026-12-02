@@ -407,35 +407,111 @@
       }
     },
     "wnba": {
-      "stamp": "2026-12-01T23:08:09+00:00",
+      "stamp": "2026-12-02T03:13:00+00:00",
       "rows": {}
     },
     "ncaaf": {
-      "stamp": "2026-12-01T23:06:47+00:00",
-      "rows": {}
+      "stamp": "2026-12-02T03:11:09+00:00",
+      "rows": {
+        "ncaaf|401862844|2026-12-12T20:00Z|TOTAL||over": {
+          "key": "ncaaf",
+          "app": "ncaaf-lab",
+          "sport": "NCAAF",
+          "event": "NAVY @ ARMY",
+          "eventId": "401862844",
+          "player": "",
+          "playerId": "",
+          "side": "over",
+          "home": "",
+          "away": "",
+          "version": "unversioned",
+          "start": "2026-12-12T20:00Z",
+          "when": 1797105600000,
+          "day": "2026-12-12",
+          "pick": "Over 40.5",
+          "market": "TOTAL",
+          "line": 40.5,
+          "sourceLine": 40.5,
+          "price": -110,
+          "book": "DraftKings",
+          "tier": "GOOD",
+          "score": 0.06985439744212542,
+          "quote": "2026-12-02T03:11:06.129379+00:00",
+          "review": [
+            "Availability reports not confirmed."
+          ],
+          "value": {
+            "version": "price-stress-v1",
+            "reserve": 0.03,
+            "minReturn": 0.02,
+            "conditional": 0.5940787280445456,
+            "push": 0,
+            "stressed": 0.5640787280445456,
+            "ev": 0.13415029899413256,
+            "stressEV": 0.07687757172140541,
+            "worst": -123,
+            "passes": true,
+            "reasons": []
+          },
+          "probability": 0.5940787280445456,
+          "fair": -146,
+          "worst": -123,
+          "minReturn": 0.025,
+          "quoteStatus": "observed",
+          "referenceOnly": false,
+          "sourceUrl": null,
+          "worstReached": false,
+          "move": {
+            "kind": "line",
+            "market": "TOTAL",
+            "opened": 37.5,
+            "now": 40.5,
+            "toward": 3,
+            "since": "2026-08-25T21:30:33+00:00"
+          },
+          "source": "NCAAF",
+          "rank": 1
+        }
+      }
     },
     "nfl": {
-      "stamp": "2026-12-01T23:06:42+00:00",
+      "stamp": "2026-12-02T03:11:02+00:00",
       "rows": {}
     },
     "mlb": {
-      "stamp": "2026-12-01T23:06:52+00:00",
+      "stamp": "2026-12-02T03:11:15+00:00",
       "rows": {}
     },
     "nhl": {
-      "stamp": "2026-12-01T23:08:13.913466+00:00",
+      "stamp": "2026-12-02T03:13:02.634312+00:00",
       "rows": {}
     },
     "nba": {
-      "stamp": "2026-12-01T23:06:23.272760+00:00",
+      "stamp": "2026-12-02T03:10:35.004455+00:00",
       "rows": {}
     },
     "ncaab": {
-      "stamp": "2026-12-01T23:06:10.389463+00:00",
+      "stamp": "2026-12-02T03:10:20.651202+00:00",
       "rows": {}
     }
   },
   "events": [
+    {
+      "id": "ncaaf|2026-12-02T03:11:09+00:00|ncaaf|401862844|2026-12-12T20:00Z|TOTAL||over",
+      "sport": "ncaaf",
+      "observed_at": "2026-12-02T03:15:31.933Z",
+      "published_at": "2026-12-02T03:11:09+00:00",
+      "day": "2026-12-12",
+      "event": "NAVY @ ARMY",
+      "pick": "Over 40.5",
+      "changes": [
+        {
+          "field": "qualified list",
+          "from": "Not in previous snapshot",
+          "to": "Listed"
+        }
+      ]
+    },
     {
       "id": "ncaaf|2026-11-30T00:33:33+00:00|ncaaf|401869532|2026-12-06T01:00Z|TOTAL||over|absent",
       "sport": "ncaaf",
@@ -9085,5 +9161,5 @@
       ]
     }
   ],
-  "checked_at": "2026-12-01T23:11:07.328Z"
+  "checked_at": "2026-12-02T03:15:31.933Z"
 }
