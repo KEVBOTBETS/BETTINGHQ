@@ -1,29 +1,57 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T22:51:30.988Z",
+  "checked_at": "2026-12-05T23:08:10.147Z",
   "coverage": {
-    "nhl": {
+    "nfl": {
       "status": "available",
-      "reports": 37,
-      "checked_at": "2026-12-05T22:51:30.988Z"
+      "reports": 335,
+      "checked_at": "2026-12-05T23:08:10.147Z"
     },
     "mlb": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2026-12-05T22:51:30.988Z"
+      "checked_at": "2026-12-05T23:08:10.147Z"
+    },
+    "nhl": {
+      "status": "available",
+      "reports": 37,
+      "checked_at": "2026-12-05T23:08:10.147Z"
     },
     "ncaaf": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2026-12-05T22:51:30.988Z"
-    },
-    "nfl": {
-      "status": "available",
-      "reports": 335,
-      "checked_at": "2026-12-05T22:51:30.988Z"
+      "checked_at": "2026-12-05T23:08:10.147Z"
     }
   },
   "events": [
+    {
+      "id": "starter|nhl:nhl:2026020470:away|2026-12-05T23:08:10.147Z",
+      "kind": "starter",
+      "observed_at": "2026-12-05T23:08:10.147Z",
+      "sport": "nhl",
+      "event": "COL @ NYR",
+      "start": "2026-12-06T00:00:00+00:00",
+      "title": "NHL starting goalie updated",
+      "before": "Scott Wedgewood",
+      "after": "Scott Wedgewood · confirmed",
+      "source_quote_at": "2026-12-05T23:05:55.324255+00:00",
+      "source": "NHL board",
+      "note": "Review the matchup after a starter change; the baseline does not price individual goalie talent."
+    },
+    {
+      "id": "starter|nhl:nhl:2026020474:away|2026-12-05T23:08:10.147Z",
+      "kind": "starter",
+      "observed_at": "2026-12-05T23:08:10.147Z",
+      "sport": "nhl",
+      "event": "UTA @ LA",
+      "start": "2026-12-06T03:00:00+00:00",
+      "title": "NHL starting goalie updated",
+      "before": "Karel Vejmelka",
+      "after": "Karel Vejmelka · confirmed",
+      "source_quote_at": "2026-12-05T23:05:55.324255+00:00",
+      "source": "NHL board",
+      "note": "Review the matchup after a starter change; the baseline does not price individual goalie talent."
+    },
     {
       "id": "injury|nhl:2:Mattias Samuelsson|2026-12-05T22:51:30.988Z",
       "kind": "injury",
@@ -2873,34 +2901,6 @@
       "before": "Questionable · Knee",
       "after": "Active",
       "source_quote_at": "2026-12-04T23:08Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:30:Walker Little|2026-12-04T23:50:15.733Z",
-      "kind": "injury",
-      "observed_at": "2026-12-04T23:50:15.733Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Jacksonville Jaguars",
-      "pick": "Walker Little",
-      "before": "Not in the previous dated report",
-      "after": "Injured Reserve · Knee",
-      "source_quote_at": "2026-12-04T23:23Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:30:Jarrian Jones|2026-12-04T23:50:15.733Z",
-      "kind": "injury",
-      "observed_at": "2026-12-04T23:50:15.733Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "Jacksonville Jaguars",
-      "pick": "Jarrian Jones",
-      "before": "Out · Knee - ACL",
-      "after": "Injured Reserve · Knee - ACL",
-      "source_quote_at": "2026-12-04T23:22Z",
       "source": "ESPN injuries",
       "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
     }
