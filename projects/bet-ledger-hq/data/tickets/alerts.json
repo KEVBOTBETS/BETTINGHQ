@@ -1,29 +1,115 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T04:01:10.144Z",
+  "checked_at": "2026-12-05T07:38:46.220Z",
   "coverage": {
-    "nhl": {
-      "status": "available",
-      "reports": 42,
-      "checked_at": "2026-12-05T04:01:10.144Z"
-    },
     "mlb": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2026-12-05T04:01:10.144Z"
+      "checked_at": "2026-12-05T07:38:46.220Z"
+    },
+    "nhl": {
+      "status": "available",
+      "reports": 42,
+      "checked_at": "2026-12-05T07:38:46.220Z"
+    },
+    "nfl": {
+      "status": "available",
+      "reports": 339,
+      "checked_at": "2026-12-05T07:38:46.220Z"
     },
     "ncaaf": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2026-12-05T04:01:10.144Z"
-    },
-    "nfl": {
-      "status": "available",
-      "reports": 337,
-      "checked_at": "2026-12-05T04:01:10.144Z"
+      "checked_at": "2026-12-05T07:38:46.220Z"
     }
   },
   "events": [
+    {
+      "id": "odds|ncaaf|401869532|2026-12-06T01:00Z|TOTAL||over|Draft Kings|2026-12-05T07:38:46.220Z",
+      "kind": "odds",
+      "observed_at": "2026-12-05T07:38:46.220Z",
+      "sport": "ncaaf",
+      "event": "UNT @ UTSA",
+      "start": "2026-12-06T01:00Z",
+      "pick": "Over 51.5",
+      "title": "Published odds changed",
+      "before": "-105 · line 57.5",
+      "after": "-110 · line 57.5",
+      "book": "Draft Kings",
+      "source_quote_at": "2026-12-05T07:34:20.502459+00:00",
+      "source": "Existing NCAAF board",
+      "note": "Your ticket keeps its original odds. Recheck the live book before placing a new wager."
+    },
+    {
+      "id": "starter|nhl:nhl:2026020470:home|2026-12-05T07:38:46.220Z",
+      "kind": "starter",
+      "observed_at": "2026-12-05T07:38:46.220Z",
+      "sport": "nhl",
+      "event": "COL @ NYR",
+      "start": "2026-12-06T00:00:00+00:00",
+      "title": "NHL starting goalie updated",
+      "before": "Joonas Korpisalo",
+      "after": "Dylan Garand · Unknown",
+      "source_quote_at": "2026-12-05T07:36:35.490248+00:00",
+      "source": "NHL board",
+      "note": "Review the matchup after a starter change; the baseline does not price individual goalie talent."
+    },
+    {
+      "id": "injury|nhl:4:Kevin Korchinski|2026-12-05T07:38:46.220Z",
+      "kind": "injury",
+      "observed_at": "2026-12-05T07:38:46.220Z",
+      "sport": "nhl",
+      "title": "Player availability changed",
+      "event": "Chicago Blackhawks",
+      "pick": "Kevin Korchinski",
+      "before": "Day-To-Day · Undisclosed",
+      "after": "Out · Undisclosed",
+      "source_quote_at": "2026-12-05T04:05Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nfl:12:George Karlaftis|2026-12-05T07:38:46.220Z",
+      "kind": "injury",
+      "observed_at": "2026-12-05T07:38:46.220Z",
+      "sport": "nfl",
+      "title": "New availability report",
+      "event": "Kansas City Chiefs",
+      "pick": "George Karlaftis",
+      "before": "Not in the previous dated report",
+      "after": "Active · Karlaftis made three tackles (two solo), including 1.0 sacks, in the Chiefs' 17-10 win over the Rams on Thursday night.",
+      "source_quote_at": "2026-12-05T04:00Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nfl:12:Chris Jones|2026-12-05T07:38:46.220Z",
+      "kind": "injury",
+      "observed_at": "2026-12-05T07:38:46.220Z",
+      "sport": "nfl",
+      "title": "New availability report",
+      "event": "Kansas City Chiefs",
+      "pick": "Chris Jones",
+      "before": "Not in the previous dated report",
+      "after": "Active · Jones logged three tackles (two solo), including 2.0 sacks, in the Chiefs' 17-10 win over the Rams on Thursday night.",
+      "source_quote_at": "2026-12-05T03:57Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nfl:12:Jaydn Ott|2026-12-05T07:38:46.220Z",
+      "kind": "injury",
+      "observed_at": "2026-12-05T07:38:46.220Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "Kansas City Chiefs",
+      "pick": "Jaydn Ott",
+      "before": "Active · Ott played three snaps on special teams and didn't show up on the box score otherwise during the Chiefs' 17-10 win over the Rams on Thursday.",
+      "after": "Active · Ott played three snaps on special teams and didn't show up in the box score otherwise during the Chiefs' 17-10 win over the Rams on Thursday.",
+      "source_quote_at": "2026-12-05T02:22Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
     {
       "id": "odds|props|401873095|2026-12-06T18:00Z|Rushing yards|Brock Purdy|over|DraftKings|2026-12-05T04:01:10.144Z",
       "kind": "odds",
@@ -2801,90 +2887,6 @@
       "before": "Not in the previous dated report",
       "after": "Out · Concussion",
       "source_quote_at": "2026-12-04T19:18Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:24:Brenen Thompson|2026-12-04T22:12:45.739Z",
-      "kind": "injury",
-      "observed_at": "2026-12-04T22:12:45.739Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "Los Angeles Chargers",
-      "pick": "Brenen Thompson",
-      "before": "Questionable · Hamstring",
-      "after": "Out · Hamstring",
-      "source_quote_at": "2026-12-04T19:18Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:24:Derius Davis|2026-12-04T22:12:45.739Z",
-      "kind": "injury",
-      "observed_at": "2026-12-04T22:12:45.739Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "Los Angeles Chargers",
-      "pick": "Derius Davis",
-      "before": "Questionable · Concussion",
-      "after": "Out · Concussion",
-      "source_quote_at": "2026-12-04T19:18Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:24:Daiyan Henley|2026-12-04T22:12:45.739Z",
-      "kind": "injury",
-      "observed_at": "2026-12-04T22:12:45.739Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "Los Angeles Chargers",
-      "pick": "Daiyan Henley",
-      "before": "Questionable · Knee",
-      "after": "Out · Knee",
-      "source_quote_at": "2026-12-04T19:18Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:24:Akheem Mesidor|2026-12-04T22:12:45.739Z",
-      "kind": "injury",
-      "observed_at": "2026-12-04T22:12:45.739Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "Los Angeles Chargers",
-      "pick": "Akheem Mesidor",
-      "before": "Questionable · Ankle",
-      "after": "Active · Mesidor (ankle) was a limited participant at the Chargers' practice Thursday, Omar Navarro of the team's official website reports.",
-      "source_quote_at": "2026-12-04T00:47Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:15:Jaylin Simpson|2026-12-04T22:12:45.739Z",
-      "kind": "injury",
-      "observed_at": "2026-12-04T22:12:45.739Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "Miami Dolphins",
-      "pick": "Jaylin Simpson",
-      "before": "Questionable · Knee",
-      "after": "Active",
-      "source_quote_at": "2026-12-04T21:43Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:15:Jacob Rodriguez|2026-12-04T22:12:45.739Z",
-      "kind": "injury",
-      "observed_at": "2026-12-04T22:12:45.739Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "Miami Dolphins",
-      "pick": "Jacob Rodriguez",
-      "before": "Questionable · Hand",
-      "after": "Active",
-      "source_quote_at": "2026-12-04T21:43Z",
       "source": "ESPN injuries",
       "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
     }
