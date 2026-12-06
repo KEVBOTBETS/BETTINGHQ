@@ -1,77 +1,77 @@
 {
  "schema": 1,
- "generated_at": "2026-12-06T18:07:33.394278+00:00",
+ "generated_at": "2026-12-06T21:02:13.284150+00:00",
  "label": "Ladder screened-option accuracy",
  "method": "Every screened option is saved before the event, whether or not you choose it. Probabilities here are de-vigged market estimates, not an independent sports model. First pre-event snapshot, frozen line and price. All model picks, including PASS/AVOID and unstaked picks. One preferred side per event/market in pick statistics; the complete priced-side audit is separate. One hypothetical unit per pick; no actual wagers are created. Missing results remain pending.",
  "overall": {
   "logged": 769,
   "wins": 280,
-  "losses": 150,
+  "losses": 151,
   "pushes": 1,
   "voids": 0,
-  "settled": 431,
-  "pending": 338,
-  "win_rate": 0.6511627906976745,
-  "units": 1.088,
-  "roi": 0.00252387006960557,
-  "brier": 0.22794
+  "settled": 432,
+  "pending": 337,
+  "win_rate": 0.6496519721577726,
+  "units": 0.088,
+  "roi": 0.0002032129629629642,
+  "brier": 0.22837
  },
  "all_calls": {
   "logged": 769,
   "wins": 280,
-  "losses": 150,
+  "losses": 151,
   "pushes": 1,
   "voids": 0,
-  "settled": 431,
-  "pending": 338,
-  "win_rate": 0.6511627906976745,
-  "units": 1.088,
-  "roi": 0.00252387006960557,
-  "brier": 0.22794
+  "settled": 432,
+  "pending": 337,
+  "win_rate": 0.6496519721577726,
+  "units": 0.088,
+  "roi": 0.0002032129629629642,
+  "brier": 0.22837
  },
  "by_tier": {
   "SCREENED": {
    "logged": 769,
    "wins": 280,
-   "losses": 150,
+   "losses": 151,
    "pushes": 1,
    "voids": 0,
-   "settled": 431,
-   "pending": 338,
-   "win_rate": 0.6511627906976745,
-   "units": 1.088,
-   "roi": 0.00252387006960557,
-   "brier": 0.22794
+   "settled": 432,
+   "pending": 337,
+   "win_rate": 0.6496519721577726,
+   "units": 0.088,
+   "roi": 0.0002032129629629642,
+   "brier": 0.22837
   }
  },
  "by_market": {
   "ML": {
    "logged": 769,
    "wins": 280,
-   "losses": 150,
+   "losses": 151,
    "pushes": 1,
    "voids": 0,
-   "settled": 431,
-   "pending": 338,
-   "win_rate": 0.6511627906976745,
-   "units": 1.088,
-   "roi": 0.00252387006960557,
-   "brier": 0.22794
+   "settled": 432,
+   "pending": 337,
+   "win_rate": 0.6496519721577726,
+   "units": 0.088,
+   "roi": 0.0002032129629629642,
+   "brier": 0.22837
   }
  },
  "by_version": {
   "2026-09-06-ev2": {
    "logged": 769,
    "wins": 280,
-   "losses": 150,
+   "losses": 151,
    "pushes": 1,
    "voids": 0,
-   "settled": 431,
-   "pending": 338,
-   "win_rate": 0.6511627906976745,
-   "units": 1.088,
-   "roi": 0.00252387006960557,
-   "brier": 0.22794
+   "settled": 432,
+   "pending": 337,
+   "win_rate": 0.6496519721577726,
+   "units": 0.088,
+   "roi": 0.0002032129629629642,
+   "brier": 0.22837
   }
  },
  "calibration": [
@@ -83,9 +83,9 @@
   },
   {
    "bucket": "60\u201370%",
-   "n": 277,
-   "predicted": 0.64165,
-   "actual": 0.68592
+   "n": 278,
+   "predicted": 0.64166,
+   "actual": 0.68345
   }
  ],
  "games": {
@@ -267,8 +267,13 @@
    "selected": true,
    "id": "call:nfl:401873102::ML:away",
    "captured_at": "2026-12-04T22:10:21.626995+00:00",
-   "result": "Pending",
-   "version": "2026-09-06-ev2"
+   "result": "Loss",
+   "version": "2026-09-06-ev2",
+   "units": -1,
+   "actual": null,
+   "final_home": 27.0,
+   "final_away": 20.0,
+   "graded_at": "2026-12-06T21:02:13.274964+00:00"
   },
   {
    "kind": "call",
