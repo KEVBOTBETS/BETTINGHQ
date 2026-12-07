@@ -1,88 +1,88 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T02:53:32.223524+00:00",
+ "generated_at": "2026-12-07T13:09:27.163363+00:00",
  "label": "NBA prediction accuracy",
  "method": "First pre-event snapshot, frozen line and price. All model picks, including PASS/AVOID and unstaked picks. One preferred side per event/market in pick statistics; the complete priced-side audit is separate. One hypothetical unit per pick; no actual wagers are created. Missing results remain pending.",
  "overall": {
   "logged": 858,
-  "wins": 423,
-  "losses": 413,
+  "wins": 425,
+  "losses": 414,
   "pushes": 1,
   "voids": 0,
-  "settled": 837,
-  "pending": 21,
-  "win_rate": 0.5059808612440191,
-  "units": -50.794,
-  "roi": -0.06068635005973715,
-  "brier": 0.24795
+  "settled": 840,
+  "pending": 18,
+  "win_rate": 0.5065554231227652,
+  "units": -50.76,
+  "roi": -0.060429028571428574,
+  "brier": 0.24766
  },
  "all_calls": {
   "logged": 1430,
-  "wins": 701,
-  "losses": 692,
+  "wins": 704,
+  "losses": 694,
   "pushes": 2,
   "voids": 0,
-  "settled": 1395,
-  "pending": 35,
-  "win_rate": 0.5032304379038047,
-  "units": -77.098,
-  "roi": -0.055267716129032265,
-  "brier": 0.25202
+  "settled": 1400,
+  "pending": 30,
+  "win_rate": 0.5035765379113019,
+  "units": -77.155,
+  "roi": -0.05511091571428572,
+  "brier": 0.25178
  },
  "by_tier": {
   "RESEARCH": {
    "logged": 858,
-   "wins": 423,
-   "losses": 413,
+   "wins": 425,
+   "losses": 414,
    "pushes": 1,
    "voids": 0,
-   "settled": 837,
-   "pending": 21,
-   "win_rate": 0.5059808612440191,
-   "units": -50.794,
-   "roi": -0.06068635005973715,
-   "brier": 0.24795
+   "settled": 840,
+   "pending": 18,
+   "win_rate": 0.5065554231227652,
+   "units": -50.76,
+   "roi": -0.060429028571428574,
+   "brier": 0.24766
   }
  },
  "by_market": {
   "ATS": {
    "logged": 286,
-   "wins": 134,
+   "wins": 135,
    "losses": 145,
    "pushes": 0,
    "voids": 0,
-   "settled": 279,
-   "pending": 7,
-   "win_rate": 0.48028673835125446,
-   "units": -23.747,
-   "roi": -0.08511334767025087,
-   "brier": 0.25828
+   "settled": 280,
+   "pending": 6,
+   "win_rate": 0.48214285714285715,
+   "units": -22.838,
+   "roi": -0.08156261785714283,
+   "brier": 0.25775
   },
   "ML": {
    "logged": 286,
-   "wins": 144,
+   "wins": 145,
    "losses": 135,
    "pushes": 0,
    "voids": 0,
-   "settled": 279,
-   "pending": 7,
-   "win_rate": 0.5161290322580645,
-   "units": -25.979,
-   "roi": -0.09311591397849463,
-   "brier": 0.22729
+   "settled": 280,
+   "pending": 6,
+   "win_rate": 0.5178571428571429,
+   "units": -25.854,
+   "roi": -0.09233692857142857,
+   "brier": 0.22675
   },
   "TOTAL": {
    "logged": 286,
    "wins": 145,
-   "losses": 133,
+   "losses": 134,
    "pushes": 1,
    "voids": 0,
-   "settled": 279,
-   "pending": 7,
-   "win_rate": 0.5215827338129496,
-   "units": -1.069,
-   "roi": -0.0038297885304659504,
-   "brier": 0.25832
+   "settled": 280,
+   "pending": 6,
+   "win_rate": 0.5197132616487455,
+   "units": -2.069,
+   "roi": -0.007387539285714286,
+   "brier": 0.25854
   }
  },
  "by_version": {
@@ -101,16 +101,16 @@
   },
   "nba-scoring-research-1.1": {
    "logged": 588,
-   "wins": 292,
-   "losses": 275,
+   "wins": 294,
+   "losses": 276,
    "pushes": 0,
    "voids": 0,
-   "settled": 567,
-   "pending": 21,
-   "win_rate": 0.5149911816578483,
-   "units": -15.933,
-   "roi": -0.02810104232804232,
-   "brier": 0.24737
+   "settled": 570,
+   "pending": 18,
+   "win_rate": 0.5157894736842106,
+   "units": -15.899,
+   "roi": -0.027893333333333326,
+   "brier": 0.24695
   }
  },
  "calibration": [
@@ -134,21 +134,21 @@
   },
   {
    "bucket": "50\u201360%",
-   "n": 390,
-   "predicted": 0.55158,
-   "actual": 0.48718
+   "n": 391,
+   "predicted": 0.55161,
+   "actual": 0.48593
   },
   {
    "bucket": "60\u201370%",
-   "n": 263,
-   "predicted": 0.64285,
-   "actual": 0.53992
+   "n": 264,
+   "predicted": 0.64295,
+   "actual": 0.54167
   },
   {
    "bucket": "70\u201380%",
-   "n": 71,
-   "predicted": 0.73353,
-   "actual": 0.67606
+   "n": 72,
+   "predicted": 0.73339,
+   "actual": 0.68056
   },
   {
    "bucket": "80\u201390%",
@@ -158,13 +158,13 @@
   }
  ],
  "games": {
-  "logged": 378,
-  "graded": 333,
-  "pending": 45,
+  "logged": 380,
+  "graded": 334,
+  "pending": 46,
   "winner": {
-   "n": 333,
-   "correct": 210,
-   "accuracy": 0.63063
+   "n": 334,
+   "correct": 211,
+   "accuracy": 0.63174
   },
   "ats": {
    "n": 5,
@@ -186,13 +186,55 @@
    "model_mae": 17.9752,
    "market_mae": 22.3
   },
-  "margin_mae": 11.27534,
-  "total_mae": 15.59726,
-  "brier": 0.2225
+  "margin_mae": 11.25358,
+  "total_mae": 15.59698,
+  "brier": 0.22205
  },
  "props": {},
  "excluded_unresolved_teams": 0,
  "records": [
+  {
+   "kind": "game",
+   "league": "NBA",
+   "season": 2027,
+   "event_id": "401910116",
+   "start": "2026-12-16T04:00:00+00:00",
+   "matchup": "DEN @ POR",
+   "version": "nba-scoring-research-1.1",
+   "raw_margin": 2.236,
+   "margin": 1.687,
+   "total": 230.583,
+   "probability": 0.547797,
+   "market_snapshot": null,
+   "market_spread": null,
+   "market_total": null,
+   "market_spread_source": null,
+   "market_total_source": null,
+   "id": "game:NBA:401910116:::",
+   "captured_at": "2026-12-07T13:09:27.134685+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "game",
+   "league": "NBA",
+   "season": 2027,
+   "event_id": "401910115",
+   "start": "2026-12-16T01:00:00+00:00",
+   "matchup": "SA @ CLE",
+   "version": "nba-scoring-research-1.1",
+   "raw_margin": -1.95,
+   "margin": -2.499,
+   "total": 231.077,
+   "probability": 0.429406,
+   "market_snapshot": null,
+   "market_spread": null,
+   "market_total": null,
+   "market_spread_source": null,
+   "market_total_source": null,
+   "id": "game:NBA:401910115:::",
+   "captured_at": "2026-12-07T13:09:27.134685+00:00",
+   "result": "Pending"
+  },
   {
    "kind": "game",
    "league": "NBA",
@@ -1843,7 +1885,12 @@
    "market_total_source": null,
    "id": "game:NBA:401937102:::",
    "captured_at": "2026-11-28T08:10:31.863026+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": 13.0,
+   "actual_total": 217.0,
+   "final_home": 115.0,
+   "final_away": 102.0,
+   "graded_at": "2026-12-07T13:09:27.135510+00:00"
   },
   {
    "kind": "call",
@@ -1866,7 +1913,12 @@
    "selected": false,
    "id": "call:NBA:401937102::TOTAL:under",
    "captured_at": "2026-12-05T08:08:29.962110+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.909091,
+   "actual": null,
+   "final_home": 115.0,
+   "final_away": 102.0,
+   "graded_at": "2026-12-07T13:09:27.135510+00:00"
   },
   {
    "kind": "call",
@@ -1889,7 +1941,12 @@
    "selected": true,
    "id": "call:NBA:401937102::TOTAL:over",
    "captured_at": "2026-12-05T08:08:29.962110+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 115.0,
+   "final_away": 102.0,
+   "graded_at": "2026-12-07T13:09:27.135510+00:00"
   },
   {
    "kind": "call",
@@ -1912,7 +1969,12 @@
    "selected": true,
    "id": "call:NBA:401937102::ML:home",
    "captured_at": "2026-12-05T08:08:29.962110+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.125,
+   "actual": null,
+   "final_home": 115.0,
+   "final_away": 102.0,
+   "graded_at": "2026-12-07T13:09:27.135510+00:00"
   },
   {
    "kind": "call",
@@ -1935,7 +1997,12 @@
    "selected": false,
    "id": "call:NBA:401937102::ATS:home",
    "captured_at": "2026-12-05T08:08:29.962110+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 115.0,
+   "final_away": 102.0,
+   "graded_at": "2026-12-07T13:09:27.135510+00:00"
   },
   {
    "kind": "call",
@@ -1958,7 +2025,12 @@
    "selected": true,
    "id": "call:NBA:401937102::ATS:away",
    "captured_at": "2026-12-05T08:08:29.962110+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.909091,
+   "actual": null,
+   "final_home": 115.0,
+   "final_away": 102.0,
+   "graded_at": "2026-12-07T13:09:27.135510+00:00"
   },
   {
    "kind": "game",
