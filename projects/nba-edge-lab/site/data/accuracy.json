@@ -1,88 +1,88 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T03:00:11.945990+00:00",
+ "generated_at": "2026-12-08T04:32:55.681550+00:00",
  "label": "NBA prediction accuracy",
  "method": "First pre-event snapshot, frozen line and price. All model picks, including PASS/AVOID and unstaked picks. One preferred side per event/market in pick statistics; the complete priced-side audit is separate. One hypothetical unit per pick; no actual wagers are created. Missing results remain pending.",
  "overall": {
   "logged": 858,
-  "wins": 426,
-  "losses": 416,
+  "wins": 433,
+  "losses": 418,
   "pushes": 1,
   "voids": 0,
-  "settled": 843,
-  "pending": 15,
-  "win_rate": 0.505938242280285,
-  "units": -51.883,
-  "roi": -0.06154589679715302,
-  "brier": 0.24795
+  "settled": 852,
+  "pending": 6,
+  "win_rate": 0.5088131609870741,
+  "units": -48.025,
+  "roi": -0.05636727464788732,
+  "brier": 0.24747
  },
  "all_calls": {
   "logged": 1430,
-  "wins": 707,
-  "losses": 696,
+  "wins": 714,
+  "losses": 704,
   "pushes": 2,
   "voids": 0,
-  "settled": 1405,
-  "pending": 25,
-  "win_rate": 0.5039201710620099,
-  "units": -76.457,
-  "roi": -0.05441814946619217,
-  "brier": 0.25207
+  "settled": 1420,
+  "pending": 10,
+  "win_rate": 0.5035260930888575,
+  "units": -78.599,
+  "roi": -0.055351568309859156,
+  "brier": 0.25145
  },
  "by_tier": {
   "RESEARCH": {
    "logged": 858,
-   "wins": 426,
-   "losses": 416,
+   "wins": 433,
+   "losses": 418,
    "pushes": 1,
    "voids": 0,
-   "settled": 843,
-   "pending": 15,
-   "win_rate": 0.505938242280285,
-   "units": -51.883,
-   "roi": -0.06154589679715302,
-   "brier": 0.24795
+   "settled": 852,
+   "pending": 6,
+   "win_rate": 0.5088131609870741,
+   "units": -48.025,
+   "roi": -0.05636727464788732,
+   "brier": 0.24747
   }
  },
  "by_market": {
   "ATS": {
    "logged": 286,
-   "wins": 135,
+   "wins": 138,
    "losses": 146,
    "pushes": 0,
    "voids": 0,
-   "settled": 281,
-   "pending": 5,
-   "win_rate": 0.4804270462633452,
-   "units": -23.838,
-   "roi": -0.08483107829181492,
-   "brier": 0.25812
+   "settled": 284,
+   "pending": 2,
+   "win_rate": 0.4859154929577465,
+   "units": -21.174,
+   "roi": -0.07455653521126758,
+   "brier": 0.25747
   },
   "ML": {
    "logged": 286,
-   "wins": 146,
-   "losses": 135,
+   "wins": 147,
+   "losses": 137,
    "pushes": 0,
    "voids": 0,
-   "settled": 281,
-   "pending": 5,
-   "win_rate": 0.5195729537366548,
-   "units": -24.977,
-   "roi": -0.08888664412811387,
-   "brier": 0.22706
+   "settled": 284,
+   "pending": 2,
+   "win_rate": 0.5176056338028169,
+   "units": -26.512,
+   "roi": -0.09335222183098592,
+   "brier": 0.22725
   },
   "TOTAL": {
    "logged": 286,
-   "wins": 145,
+   "wins": 148,
    "losses": 135,
    "pushes": 1,
    "voids": 0,
-   "settled": 281,
-   "pending": 5,
-   "win_rate": 0.5178571428571429,
-   "units": -3.069,
-   "roi": -0.01091996797153025,
-   "brier": 0.25873
+   "settled": 284,
+   "pending": 2,
+   "win_rate": 0.5229681978798587,
+   "units": -0.339,
+   "roi": -0.0011930669014084514,
+   "brier": 0.25773
   }
  },
  "by_version": {
@@ -101,16 +101,16 @@
   },
   "nba-scoring-research-1.1": {
    "logged": 588,
-   "wins": 295,
-   "losses": 278,
+   "wins": 302,
+   "losses": 280,
    "pushes": 0,
    "voids": 0,
-   "settled": 573,
-   "pending": 15,
-   "win_rate": 0.5148342059336823,
-   "units": -17.022,
-   "roi": -0.02970681849912739,
-   "brier": 0.24738
+   "settled": 582,
+   "pending": 6,
+   "win_rate": 0.5189003436426117,
+   "units": -13.164,
+   "roi": -0.022618099656357377,
+   "brier": 0.24668
   }
  },
  "calibration": [
@@ -128,15 +128,15 @@
   },
   {
    "bucket": "40\u201350%",
-   "n": 73,
-   "predicted": 0.45521,
-   "actual": 0.41096
+   "n": 74,
+   "predicted": 0.45543,
+   "actual": 0.40541
   },
   {
    "bucket": "50\u201360%",
-   "n": 392,
-   "predicted": 0.55163,
-   "actual": 0.48469
+   "n": 399,
+   "predicted": 0.55179,
+   "actual": 0.49123
   },
   {
    "bucket": "60\u201370%",
@@ -146,9 +146,9 @@
   },
   {
    "bucket": "70\u201380%",
-   "n": 72,
-   "predicted": 0.73339,
-   "actual": 0.68056
+   "n": 73,
+   "predicted": 0.73359,
+   "actual": 0.68493
   },
   {
    "bucket": "80\u201390%",
@@ -159,12 +159,12 @@
  ],
  "games": {
   "logged": 380,
-  "graded": 335,
-  "pending": 45,
+  "graded": 338,
+  "pending": 42,
   "winner": {
-   "n": 335,
-   "correct": 211,
-   "accuracy": 0.62985
+   "n": 338,
+   "correct": 213,
+   "accuracy": 0.63018
   },
   "ats": {
    "n": 5,
@@ -186,9 +186,9 @@
    "model_mae": 17.9752,
    "market_mae": 22.3
   },
-  "margin_mae": 11.31015,
-  "total_mae": 15.59256,
-  "brier": 0.22232
+  "margin_mae": 11.30716,
+  "total_mae": 15.56038,
+  "brier": 0.22254
  },
  "props": {},
  "excluded_unresolved_teams": 0,
@@ -1341,7 +1341,12 @@
    "market_total_source": null,
    "id": "game:NBA:401937106:::",
    "captured_at": "2026-11-29T07:47:32.156116+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": -1.0,
+   "actual_total": 239.0,
+   "final_home": 119.0,
+   "final_away": 120.0,
+   "graded_at": "2026-12-08T04:32:55.653066+00:00"
   },
   {
    "kind": "game",
@@ -1362,7 +1367,12 @@
    "market_total_source": null,
    "id": "game:NBA:401937105:::",
    "captured_at": "2026-11-29T07:47:32.156116+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": -27.0,
+   "actual_total": 209.0,
+   "final_home": 91.0,
+   "final_away": 118.0,
+   "graded_at": "2026-12-08T04:32:55.653066+00:00"
   },
   {
    "kind": "call",
@@ -1385,7 +1395,12 @@
    "selected": false,
    "id": "call:NBA:401937106::TOTAL:under",
    "captured_at": "2026-12-07T02:53:32.194711+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 119.0,
+   "final_away": 120.0,
+   "graded_at": "2026-12-08T04:32:55.653066+00:00"
   },
   {
    "kind": "call",
@@ -1408,7 +1423,12 @@
    "selected": true,
    "id": "call:NBA:401937106::TOTAL:over",
    "captured_at": "2026-12-07T02:53:32.194711+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.909091,
+   "actual": null,
+   "final_home": 119.0,
+   "final_away": 120.0,
+   "graded_at": "2026-12-08T04:32:55.653066+00:00"
   },
   {
    "kind": "call",
@@ -1431,7 +1451,12 @@
    "selected": true,
    "id": "call:NBA:401937106::ML:home",
    "captured_at": "2026-12-07T02:53:32.194711+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 119.0,
+   "final_away": 120.0,
+   "graded_at": "2026-12-08T04:32:55.653066+00:00"
   },
   {
    "kind": "call",
@@ -1454,7 +1479,12 @@
    "selected": true,
    "id": "call:NBA:401937106::ATS:home",
    "captured_at": "2026-12-07T02:53:32.194711+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.909091,
+   "actual": null,
+   "final_home": 119.0,
+   "final_away": 120.0,
+   "graded_at": "2026-12-08T04:32:55.653066+00:00"
   },
   {
    "kind": "call",
@@ -1477,7 +1507,12 @@
    "selected": false,
    "id": "call:NBA:401937106::ATS:away",
    "captured_at": "2026-12-07T02:53:32.194711+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 119.0,
+   "final_away": 120.0,
+   "graded_at": "2026-12-08T04:32:55.653066+00:00"
   },
   {
    "kind": "call",
@@ -1500,7 +1535,12 @@
    "selected": true,
    "id": "call:NBA:401937105::TOTAL:under",
    "captured_at": "2026-12-07T02:53:32.194711+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.877193,
+   "actual": null,
+   "final_home": 91.0,
+   "final_away": 118.0,
+   "graded_at": "2026-12-08T04:32:55.653066+00:00"
   },
   {
    "kind": "call",
@@ -1523,7 +1563,12 @@
    "selected": false,
    "id": "call:NBA:401937105::TOTAL:over",
    "captured_at": "2026-12-07T02:53:32.194711+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 91.0,
+   "final_away": 118.0,
+   "graded_at": "2026-12-08T04:32:55.653066+00:00"
   },
   {
    "kind": "call",
@@ -1546,7 +1591,12 @@
    "selected": true,
    "id": "call:NBA:401937105::ML:home",
    "captured_at": "2026-12-07T02:53:32.194711+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 91.0,
+   "final_away": 118.0,
+   "graded_at": "2026-12-08T04:32:55.653066+00:00"
   },
   {
    "kind": "call",
@@ -1569,7 +1619,12 @@
    "selected": false,
    "id": "call:NBA:401937105::ATS:home",
    "captured_at": "2026-12-07T02:53:32.194711+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 91.0,
+   "final_away": 118.0,
+   "graded_at": "2026-12-08T04:32:55.653066+00:00"
   },
   {
    "kind": "call",
@@ -1592,7 +1647,12 @@
    "selected": true,
    "id": "call:NBA:401937105::ATS:away",
    "captured_at": "2026-12-07T02:53:32.194711+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.877193,
+   "actual": null,
+   "final_home": 91.0,
+   "final_away": 118.0,
+   "graded_at": "2026-12-08T04:32:55.653066+00:00"
   },
   {
    "kind": "game",
@@ -1613,7 +1673,12 @@
    "market_total_source": null,
    "id": "game:NBA:401937104:::",
    "captured_at": "2026-11-29T07:47:32.156116+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": 6.0,
+   "actual_total": 228.0,
+   "final_home": 117.0,
+   "final_away": 111.0,
+   "graded_at": "2026-12-08T04:32:55.653066+00:00"
   },
   {
    "kind": "call",
@@ -1636,7 +1701,12 @@
    "selected": false,
    "id": "call:NBA:401937104::TOTAL:under",
    "captured_at": "2026-12-07T02:53:32.194711+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 117.0,
+   "final_away": 111.0,
+   "graded_at": "2026-12-08T04:32:55.653066+00:00"
   },
   {
    "kind": "call",
@@ -1659,7 +1729,12 @@
    "selected": true,
    "id": "call:NBA:401937104::TOTAL:over",
    "captured_at": "2026-12-07T02:53:32.194711+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.943396,
+   "actual": null,
+   "final_home": 117.0,
+   "final_away": 111.0,
+   "graded_at": "2026-12-08T04:32:55.653066+00:00"
   },
   {
    "kind": "call",
@@ -1682,7 +1757,12 @@
    "selected": true,
    "id": "call:NBA:401937104::ML:home",
    "captured_at": "2026-12-07T02:53:32.194711+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.465116,
+   "actual": null,
+   "final_home": 117.0,
+   "final_away": 111.0,
+   "graded_at": "2026-12-08T04:32:55.653066+00:00"
   },
   {
    "kind": "call",
@@ -1705,7 +1785,12 @@
    "selected": false,
    "id": "call:NBA:401937104::ATS:home",
    "captured_at": "2026-12-07T02:53:32.194711+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 117.0,
+   "final_away": 111.0,
+   "graded_at": "2026-12-08T04:32:55.653066+00:00"
   },
   {
    "kind": "call",
@@ -1728,7 +1813,12 @@
    "selected": true,
    "id": "call:NBA:401937104::ATS:away",
    "captured_at": "2026-12-07T02:53:32.194711+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.877193,
+   "actual": null,
+   "final_home": 117.0,
+   "final_away": 111.0,
+   "graded_at": "2026-12-08T04:32:55.653066+00:00"
   },
   {
    "kind": "game",
