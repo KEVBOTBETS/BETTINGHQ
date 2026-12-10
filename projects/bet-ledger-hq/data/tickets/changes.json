@@ -407,11 +407,11 @@
       }
     },
     "wnba": {
-      "stamp": "2026-12-10T18:54:22+00:00",
+      "stamp": "2026-12-10T23:16:56+00:00",
       "rows": {}
     },
     "ncaaf": {
-      "stamp": "2026-12-10T18:52:37+00:00",
+      "stamp": "2026-12-10T23:15:00+00:00",
       "rows": {
         "ncaaf|401862844|2026-12-12T20:00Z|TOTAL||over": {
           "key": "ncaaf",
@@ -428,15 +428,15 @@
           "start": "2026-12-12T20:00Z",
           "when": 1797105600000,
           "day": "2026-12-12",
-          "pick": "Over 37.5",
+          "pick": "Over 36.5",
           "market": "TOTAL",
-          "line": 37.5,
-          "sourceLine": 37.5,
-          "price": 100,
-          "book": "DraftKings",
-          "tier": "BEST BET",
-          "score": 0.07550713602391855,
-          "quote": "2026-12-10T18:52:33.987129+00:00",
+          "line": 36.5,
+          "sourceLine": 36.5,
+          "price": -120,
+          "book": "Draft Kings",
+          "tier": "GOOD",
+          "score": 0.0653446899580421,
+          "quote": "2026-12-10T23:14:57.301092+00:00",
           "review": [
             "Availability reports not confirmed."
           ],
@@ -444,18 +444,18 @@
             "version": "price-stress-v1",
             "reserve": 0.03,
             "minReturn": 0.02,
-            "conditional": 0.5857941368438109,
+            "conditional": 0.608816448253049,
             "push": 0,
-            "stressed": 0.5557941368438108,
-            "ev": 0.17158827368762175,
-            "stressEV": 0.1115882736876217,
-            "worst": -119,
+            "stressed": 0.578816448253049,
+            "ev": 0.11616348846392333,
+            "stressEV": 0.061163488463923166,
+            "worst": -131,
             "passes": true,
             "reasons": []
           },
-          "probability": 0.5857941368438109,
-          "fair": -141,
-          "worst": -119,
+          "probability": 0.608816448253049,
+          "fair": -155,
+          "worst": -131,
           "minReturn": 0.025,
           "quoteStatus": "observed",
           "referenceOnly": false,
@@ -465,8 +465,8 @@
             "kind": "line",
             "market": "TOTAL",
             "opened": 37.5,
-            "now": 37.5,
-            "toward": 0,
+            "now": 36.5,
+            "toward": -1,
             "since": "2026-08-25T21:30:33+00:00"
           },
           "source": "NCAAF",
@@ -475,27 +475,58 @@
       }
     },
     "nfl": {
-      "stamp": "2026-12-10T18:52:29+00:00",
+      "stamp": "2026-12-10T23:14:54+00:00",
       "rows": {}
     },
     "mlb": {
-      "stamp": "2026-12-10T18:54:27+00:00",
+      "stamp": "2026-12-10T23:15:05+00:00",
       "rows": {}
     },
     "nhl": {
-      "stamp": "2026-12-10T18:55:00.492568+00:00",
+      "stamp": "2026-12-10T23:17:00.969078+00:00",
       "rows": {}
     },
     "nba": {
-      "stamp": "2026-12-10T18:55:04.687837+00:00",
+      "stamp": "2026-12-10T23:14:36.371801+00:00",
       "rows": {}
     },
     "ncaab": {
-      "stamp": "2026-12-10T18:55:12.879049+00:00",
+      "stamp": "2026-12-10T23:14:27.874906+00:00",
       "rows": {}
     }
   },
   "events": [
+    {
+      "id": "ncaaf|2026-12-10T23:15:00+00:00|ncaaf|401862844|2026-12-12T20:00Z|TOTAL||over",
+      "sport": "ncaaf",
+      "observed_at": "2026-12-10T23:20:04.187Z",
+      "published_at": "2026-12-10T23:15:00+00:00",
+      "day": "2026-12-12",
+      "event": "NAVY @ ARMY",
+      "pick": "Over 36.5",
+      "changes": [
+        {
+          "field": "price",
+          "from": 100,
+          "to": -120
+        },
+        {
+          "field": "line",
+          "from": 37.5,
+          "to": 36.5
+        },
+        {
+          "field": "book",
+          "from": "DraftKings",
+          "to": "Draft Kings"
+        },
+        {
+          "field": "tier",
+          "from": "BEST BET",
+          "to": "GOOD"
+        }
+      ]
+    },
     {
       "id": "props|2026-12-10T18:54:17.716595+00:00|props|401873117|2026-12-13T18:00Z|Rushing yards|Tony Pollard|over|absent",
       "sport": "props",
@@ -9339,23 +9370,7 @@
           "to": "Listed"
         }
       ]
-    },
-    {
-      "id": "ncaaf|2026-11-15T16:31:28+00:00|ncaaf|401866467|2026-11-19T00:00Z|ML||home",
-      "sport": "ncaaf",
-      "observed_at": "2026-11-15T16:34:53.907Z",
-      "published_at": "2026-11-15T16:31:28+00:00",
-      "day": "2026-11-18",
-      "event": "AKR @ MASS",
-      "pick": "MASS ML",
-      "changes": [
-        {
-          "field": "qualified list",
-          "from": "Not in previous snapshot",
-          "to": "Listed"
-        }
-      ]
     }
   ],
-  "checked_at": "2026-12-10T18:57:25.960Z"
+  "checked_at": "2026-12-10T23:20:04.187Z"
 }
