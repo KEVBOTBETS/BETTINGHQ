@@ -1,1580 +1,20 @@
 {
-  "generated_at": "2026-12-10T23:17:00.969078+00:00",
+  "generated_at": "2026-12-11T07:20:15.387472+00:00",
   "scope": {
     "season": "2026-27",
     "season_type_label": "Regular season + playoffs \u00b7 forward-only"
   },
   "games": {
     "winner": {
-      "n": 497,
-      "correct": 286,
-      "accuracy": 0.5754527162977867,
-      "brier": 0.240481821786497
+      "n": 508,
+      "correct": 292,
+      "accuracy": 0.5748031496062992,
+      "brier": 0.24064457859715355
     }
   },
-  "pending": 68,
+  "pending": 66,
   "model_version": "nhl-poisson-1.0",
   "records": [
-    {
-      "game_id": "nhl:2026020067",
-      "season": 2027,
-      "season_type": 2,
-      "start": "2026-10-09T23:00:00+00:00",
-      "frozen_at": "2026-10-01T12:04:21.694661+00:00",
-      "home": "WSH",
-      "away": "NYR",
-      "p_home": 0.557495,
-      "projection": {
-        "ratings_known": true,
-        "home_goals": 3.202,
-        "away_goals": 2.839,
-        "mu": 0.363,
-        "p_home": 0.557495,
-        "total": 6.205,
-        "overtime_prob": 0.16442,
-        "scores": [
-          {
-            "home": 3,
-            "away": 2,
-            "probability": 0.077044
-          },
-          {
-            "home": 2,
-            "away": 3,
-            "probability": 0.071095
-          },
-          {
-            "home": 4,
-            "away": 3,
-            "probability": 0.064563
-          },
-          {
-            "home": 3,
-            "away": 4,
-            "probability": 0.060056
-          },
-          {
-            "home": 2,
-            "away": 1,
-            "probability": 0.04545
-          },
-          {
-            "home": 4,
-            "away": 2,
-            "probability": 0.041997
-          },
-          {
-            "home": 1,
-            "away": 2,
-            "probability": 0.041523
-          },
-          {
-            "home": 3,
-            "away": 1,
-            "probability": 0.036963
-          }
-        ],
-        "matrix": [
-          [
-            0,
-            0.008811,
-            0.0122,
-            0.013021,
-            0.010423,
-            0.006674,
-            0.003562,
-            0.001629
-          ],
-          [
-            0.007947,
-            0,
-            0.04545,
-            0.036963,
-            0.029588,
-            0.018947,
-            0.010111,
-            0.004625
-          ],
-          [
-            0.00959,
-            0.041523,
-            0,
-            0.077044,
-            0.041997,
-            0.026893,
-            0.014351,
-            0.006564
-          ],
-          [
-            0.009075,
-            0.029056,
-            0.071095,
-            0,
-            0.064563,
-            0.025448,
-            0.01358,
-            0.006212
-          ],
-          [
-            0.00644,
-            0.020621,
-            0.033012,
-            0.060056,
-            0,
-            0.032162,
-            0.009638,
-            0.004408
-          ],
-          [
-            0.003656,
-            0.011708,
-            0.018743,
-            0.020004,
-            0.030114,
-            0,
-            0.010599,
-            0.002503
-          ],
-          [
-            0.00173,
-            0.005539,
-            0.008868,
-            0.009464,
-            0.007576,
-            0.009978,
-            0,
-            0.002479
-          ],
-          [
-            0.000702,
-            0.002246,
-            0.003596,
-            0.003838,
-            0.003072,
-            0.001967,
-            0.002344,
-            0
-          ]
-        ],
-        "prior_weight": 1.0
-      },
-      "model_version": "nhl-poisson-1.0",
-      "market_snapshot": null,
-      "result": {
-        "home": 3.0,
-        "away": 1.0,
-        "home_won": true,
-        "verified_at": "2026-10-10T01:50:10.663502+00:00"
-      },
-      "nhl_game_id": "2026020067"
-    },
-    {
-      "game_id": "nhl:2026020068",
-      "season": 2027,
-      "season_type": 2,
-      "start": "2026-10-09T23:00:00+00:00",
-      "frozen_at": "2026-10-01T12:04:21.694661+00:00",
-      "home": "CBJ",
-      "away": "PIT",
-      "p_home": 0.504384,
-      "projection": {
-        "ratings_known": true,
-        "home_goals": 3.183,
-        "away_goals": 3.155,
-        "mu": 0.028,
-        "p_home": 0.504384,
-        "total": 6.499,
-        "overtime_prob": 0.161932,
-        "scores": [
-          {
-            "home": 3,
-            "away": 2,
-            "probability": 0.069591
-          },
-          {
-            "home": 2,
-            "away": 3,
-            "probability": 0.069171
-          },
-          {
-            "home": 4,
-            "away": 3,
-            "probability": 0.064441
-          },
-          {
-            "home": 3,
-            "away": 4,
-            "probability": 0.06409
-          },
-          {
-            "home": 4,
-            "away": 2,
-            "probability": 0.037635
-          },
-          {
-            "home": 2,
-            "away": 1,
-            "probability": 0.037148
-          },
-          {
-            "home": 2,
-            "away": 4,
-            "probability": 0.03697
-          },
-          {
-            "home": 1,
-            "away": 2,
-            "probability": 0.036897
-          }
-        ],
-        "matrix": [
-          [
-            0,
-            0.006515,
-            0.008961,
-            0.009507,
-            0.007564,
-            0.004815,
-            0.002554,
-            0.001161
-          ],
-          [
-            0.006465,
-            0,
-            0.037148,
-            0.029988,
-            0.023861,
-            0.015189,
-            0.008057,
-            0.003663
-          ],
-          [
-            0.008802,
-            0.036897,
-            0,
-            0.069591,
-            0.037635,
-            0.023957,
-            0.012708,
-            0.005778
-          ],
-          [
-            0.009256,
-            0.029459,
-            0.069171,
-            0,
-            0.064441,
-            0.025191,
-            0.013363,
-            0.006076
-          ],
-          [
-            0.007299,
-            0.023232,
-            0.03697,
-            0.06409,
-            0,
-            0.03547,
-            0.010538,
-            0.004791
-          ],
-          [
-            0.004605,
-            0.014657,
-            0.023325,
-            0.024745,
-            0.035294,
-            0,
-            0.012915,
-            0.003023
-          ],
-          [
-            0.002421,
-            0.007706,
-            0.012263,
-            0.01301,
-            0.010352,
-            0.012856,
-            0,
-            0.003337
-          ],
-          [
-            0.001091,
-            0.003473,
-            0.005526,
-            0.005863,
-            0.004665,
-            0.002969,
-            0.003323,
-            0
-          ]
-        ],
-        "prior_weight": 1.0
-      },
-      "model_version": "nhl-poisson-1.0",
-      "market_snapshot": null,
-      "result": {
-        "home": 3.0,
-        "away": 2.0,
-        "home_won": true,
-        "verified_at": "2026-10-10T01:50:10.663502+00:00"
-      },
-      "nhl_game_id": "2026020068"
-    },
-    {
-      "game_id": "nhl:2026020069",
-      "season": 2027,
-      "season_type": 2,
-      "start": "2026-10-10T00:00:00+00:00",
-      "frozen_at": "2026-10-01T12:04:21.694661+00:00",
-      "home": "WPG",
-      "away": "ANA",
-      "p_home": 0.535434,
-      "projection": {
-        "ratings_known": true,
-        "home_goals": 3.226,
-        "away_goals": 3.0,
-        "mu": 0.227,
-        "p_home": 0.535434,
-        "total": 6.389,
-        "overtime_prob": 0.162835,
-        "scores": [
-          {
-            "home": 3,
-            "away": 2,
-            "probability": 0.072942
-          },
-          {
-            "home": 2,
-            "away": 3,
-            "probability": 0.069445
-          },
-          {
-            "home": 4,
-            "away": 3,
-            "probability": 0.065053
-          },
-          {
-            "home": 3,
-            "away": 4,
-            "probability": 0.062232
-          },
-          {
-            "home": 2,
-            "away": 1,
-            "probability": 0.040436
-          },
-          {
-            "home": 4,
-            "away": 2,
-            "probability": 0.040162
-          },
-          {
-            "home": 1,
-            "away": 2,
-            "probability": 0.038268
-          },
-          {
-            "home": 2,
-            "away": 4,
-            "probability": 0.034719
-          }
-        ],
-        "matrix": [
-          [
-            0,
-            0.007368,
-            0.01029,
-            0.011067,
-            0.008926,
-            0.00576,
-            0.003097,
-            0.001428
-          ],
-          [
-            0.00692,
-            0,
-            0.040436,
-            0.033198,
-            0.026777,
-            0.017278,
-            0.009291,
-            0.004282
-          ],
-          [
-            0.008896,
-            0.038268,
-            0,
-            0.072942,
-            0.040162,
-            0.025915,
-            0.013935,
-            0.006423
-          ],
-          [
-            0.008895,
-            0.028698,
-            0.069445,
-            0,
-            0.065053,
-            0.025913,
-            0.013934,
-            0.006422
-          ],
-          [
-            0.006671,
-            0.021522,
-            0.034719,
-            0.062232,
-            0,
-            0.034491,
-            0.01045,
-            0.004816
-          ],
-          [
-            0.004002,
-            0.012912,
-            0.02083,
-            0.022401,
-            0.033126,
-            0,
-            0.012099,
-            0.00289
-          ],
-          [
-            0.002001,
-            0.006456,
-            0.010414,
-            0.0112,
-            0.009033,
-            0.011658,
-            0,
-            0.003012
-          ],
-          [
-            0.000857,
-            0.002766,
-            0.004463,
-            0.004799,
-            0.003871,
-            0.002498,
-            0.00291,
-            0
-          ]
-        ],
-        "prior_weight": 1.0
-      },
-      "model_version": "nhl-poisson-1.0",
-      "market_snapshot": null,
-      "result": {
-        "home": 1.0,
-        "away": 5.0,
-        "home_won": false,
-        "verified_at": "2026-10-10T02:50:24.819430+00:00"
-      },
-      "nhl_game_id": "2026020069"
-    },
-    {
-      "game_id": "nhl:2026020070",
-      "season": 2027,
-      "season_type": 2,
-      "start": "2026-10-10T17:00:00+00:00",
-      "frozen_at": "2026-10-02T04:21:14.310266+00:00",
-      "home": "BOS",
-      "away": "PHI",
-      "p_home": 0.576429,
-      "projection": {
-        "ratings_known": true,
-        "home_goals": 3.281,
-        "away_goals": 2.796,
-        "mu": 0.485,
-        "p_home": 0.576429,
-        "total": 6.239,
-        "overtime_prob": 0.162645,
-        "scores": [
-          {
-            "home": 3,
-            "away": 2,
-            "probability": 0.076963
-          },
-          {
-            "home": 2,
-            "away": 3,
-            "probability": 0.069153
-          },
-          {
-            "home": 4,
-            "away": 3,
-            "probability": 0.064976
-          },
-          {
-            "home": 3,
-            "away": 4,
-            "probability": 0.059007
-          },
-          {
-            "home": 2,
-            "away": 1,
-            "probability": 0.045082
-          },
-          {
-            "home": 4,
-            "away": 2,
-            "probability": 0.043319
-          },
-          {
-            "home": 1,
-            "away": 2,
-            "probability": 0.039973
-          },
-          {
-            "home": 3,
-            "away": 1,
-            "probability": 0.037784
-          }
-        ],
-        "matrix": [
-          [
-            0,
-            0.008682,
-            0.012359,
-            0.013515,
-            0.011085,
-            0.007274,
-            0.003977,
-            0.001864
-          ],
-          [
-            0.007568,
-            0,
-            0.045082,
-            0.037784,
-            0.03099,
-            0.020334,
-            0.011119,
-            0.005211
-          ],
-          [
-            0.008974,
-            0.039973,
-            0,
-            0.076963,
-            0.043319,
-            0.028424,
-            0.015542,
-            0.007284
-          ],
-          [
-            0.008363,
-            0.027436,
-            0.069153,
-            0,
-            0.064976,
-            0.026487,
-            0.014483,
-            0.006788
-          ],
-          [
-            0.005845,
-            0.019175,
-            0.031454,
-            0.059007,
-            0,
-            0.032619,
-            0.010122,
-            0.004744
-          ],
-          [
-            0.003268,
-            0.010721,
-            0.017587,
-            0.019233,
-            0.029881,
-            0,
-            0.010835,
-            0.002653
-          ],
-          [
-            0.001523,
-            0.004995,
-            0.008194,
-            0.008961,
-            0.00735,
-            0.009998,
-            0,
-            0.002554
-          ],
-          [
-            0.000608,
-            0.001995,
-            0.003273,
-            0.003579,
-            0.002935,
-            0.001926,
-            0.002372,
-            0
-          ]
-        ],
-        "prior_weight": 0.952
-      },
-      "model_version": "nhl-poisson-1.0",
-      "market_snapshot": null,
-      "challenger": {
-        "version": "nhl-context-shadow-1.0",
-        "mode": "shadow-only",
-        "observed_at": "2026-10-02T04:21:14.310266+00:00",
-        "p_home": 0.580977,
-        "home_goals": 3.285,
-        "away_goals": 2.772,
-        "ot_home_probability": 0.5,
-        "adjustments": {
-          "home": {
-            "shots": 0.0006,
-            "special_teams": 0.0036,
-            "opponent_goalie": 0.0,
-            "goalie_sample": null
-          },
-          "away": {
-            "shots": -0.0101,
-            "special_teams": -0.0143,
-            "opponent_goalie": 0.0,
-            "goalie_sample": null
-          }
-        },
-        "missing": [
-          "away: confirmed goalie sample unavailable",
-          "home: confirmed goalie sample unavailable"
-        ],
-        "note": "Prospective experiment, not validated confidence; production picks are unchanged."
-      },
-      "result": {
-        "home": 5.0,
-        "away": 1.0,
-        "home_won": true,
-        "verified_at": "2026-10-10T19:47:11.325989+00:00"
-      },
-      "nhl_game_id": "2026020070"
-    },
-    {
-      "game_id": "nhl:2026020071",
-      "season": 2027,
-      "season_type": 2,
-      "start": "2026-10-10T19:30:00+00:00",
-      "frozen_at": "2026-10-02T04:21:14.310266+00:00",
-      "home": "NJ",
-      "away": "VAN",
-      "p_home": 0.575832,
-      "projection": {
-        "ratings_known": true,
-        "home_goals": 3.342,
-        "away_goals": 2.856,
-        "mu": 0.486,
-        "p_home": 0.575832,
-        "total": 6.36,
-        "overtime_prob": 0.160993,
-        "scores": [
-          {
-            "home": 3,
-            "away": 2,
-            "probability": 0.074736
-          },
-          {
-            "home": 2,
-            "away": 3,
-            "probability": 0.067236
-          },
-          {
-            "home": 4,
-            "away": 3,
-            "probability": 0.065599
-          },
-          {
-            "home": 3,
-            "away": 4,
-            "probability": 0.059633
-          },
-          {
-            "home": 4,
-            "away": 2,
-            "probability": 0.043104
-          },
-          {
-            "home": 2,
-            "away": 1,
-            "probability": 0.042119
-          },
-          {
-            "home": 1,
-            "away": 2,
-            "probability": 0.037406
-          },
-          {
-            "home": 3,
-            "away": 1,
-            "probability": 0.036119
-          }
-        ],
-        "matrix": [
-          [
-            0,
-            0.007807,
-            0.01135,
-            0.012645,
-            0.010566,
-            0.007063,
-            0.003934,
-            0.001879
-          ],
-          [
-            0.00682,
-            0,
-            0.042119,
-            0.036119,
-            0.030181,
-            0.020175,
-            0.011239,
-            0.005366
-          ],
-          [
-            0.008289,
-            0.037406,
-            0,
-            0.074736,
-            0.043104,
-            0.028814,
-            0.016051,
-            0.007664
-          ],
-          [
-            0.007893,
-            0.02638,
-            0.067236,
-            0,
-            0.065599,
-            0.027435,
-            0.015283,
-            0.007297
-          ],
-          [
-            0.005636,
-            0.018838,
-            0.031482,
-            0.059633,
-            0,
-            0.034245,
-            0.010914,
-            0.005211
-          ],
-          [
-            0.00322,
-            0.010762,
-            0.017985,
-            0.020037,
-            0.031397,
-            0,
-            0.011831,
-            0.002977
-          ],
-          [
-            0.001533,
-            0.005123,
-            0.008562,
-            0.009539,
-            0.007971,
-            0.010924,
-            0,
-            0.002901
-          ],
-          [
-            0.000626,
-            0.002091,
-            0.003494,
-            0.003893,
-            0.003253,
-            0.002174,
-            0.002695,
-            0
-          ]
-        ],
-        "prior_weight": 0.952
-      },
-      "model_version": "nhl-poisson-1.0",
-      "market_snapshot": null,
-      "challenger": {
-        "version": "nhl-context-shadow-1.0",
-        "mode": "shadow-only",
-        "observed_at": "2026-10-02T04:21:14.310266+00:00",
-        "p_home": 0.575847,
-        "home_goals": 3.342,
-        "away_goals": 2.856,
-        "ot_home_probability": 0.5,
-        "adjustments": {
-          "home": {
-            "shots": 0.0,
-            "special_teams": 0.0,
-            "opponent_goalie": 0.0,
-            "goalie_sample": null
-          },
-          "away": {
-            "shots": 0.0,
-            "special_teams": 0.0,
-            "opponent_goalie": 0.0,
-            "goalie_sample": null
-          }
-        },
-        "missing": [
-          "home: shots unavailable or stale",
-          "home: special teams unavailable or stale",
-          "away: confirmed goalie sample unavailable",
-          "away: shots unavailable or stale",
-          "away: special teams unavailable or stale",
-          "home: confirmed goalie sample unavailable",
-          "OT/SO history unavailable; equal tie-break retained"
-        ],
-        "note": "Prospective experiment, not validated confidence; production picks are unchanged."
-      },
-      "result": {
-        "home": 4.0,
-        "away": 1.0,
-        "home_won": true,
-        "verified_at": "2026-10-10T22:18:43.974331+00:00"
-      },
-      "nhl_game_id": "2026020071"
-    },
-    {
-      "game_id": "nhl:2026020072",
-      "season": 2027,
-      "season_type": 2,
-      "start": "2026-10-10T20:00:00+00:00",
-      "frozen_at": "2026-10-02T04:21:14.310266+00:00",
-      "home": "SJ",
-      "away": "EDM",
-      "p_home": 0.511046,
-      "projection": {
-        "ratings_known": true,
-        "home_goals": 3.284,
-        "away_goals": 3.212,
-        "mu": 0.072,
-        "p_home": 0.511046,
-        "total": 6.656,
-        "overtime_prob": 0.159794,
-        "scores": [
-          {
-            "home": 3,
-            "away": 2,
-            "probability": 0.066951
-          },
-          {
-            "home": 2,
-            "away": 3,
-            "probability": 0.065944
-          },
-          {
-            "home": 4,
-            "away": 3,
-            "probability": 0.065007
-          },
-          {
-            "home": 3,
-            "away": 4,
-            "probability": 0.064121
-          },
-          {
-            "home": 4,
-            "away": 2,
-            "probability": 0.037734
-          },
-          {
-            "home": 5,
-            "away": 4,
-            "probability": 0.037533
-          },
-          {
-            "home": 4,
-            "away": 5,
-            "probability": 0.037065
-          },
-          {
-            "home": 2,
-            "away": 4,
-            "probability": 0.036098
-          }
-        ],
-        "matrix": [
-          [
-            0,
-            0.005711,
-            0.008138,
-            0.008909,
-            0.007314,
-            0.004804,
-            0.00263,
-            0.001234
-          ],
-          [
-            0.005602,
-            0,
-            0.0341,
-            0.028616,
-            0.023495,
-            0.015432,
-            0.008447,
-            0.003963
-          ],
-          [
-            0.007785,
-            0.033527,
-            0,
-            0.066951,
-            0.037734,
-            0.024785,
-            0.013566,
-            0.006365
-          ],
-          [
-            0.008336,
-            0.027375,
-            0.065944,
-            0,
-            0.065007,
-            0.026538,
-            0.014525,
-            0.006815
-          ],
-          [
-            0.006694,
-            0.021983,
-            0.036098,
-            0.064121,
-            0,
-            0.037533,
-            0.011664,
-            0.005472
-          ],
-          [
-            0.0043,
-            0.014123,
-            0.02319,
-            0.025386,
-            0.037065,
-            0,
-            0.014339,
-            0.003516
-          ],
-          [
-            0.002302,
-            0.007561,
-            0.012415,
-            0.013591,
-            0.011158,
-            0.014174,
-            0,
-            0.003888
-          ],
-          [
-            0.001056,
-            0.003469,
-            0.005697,
-            0.006236,
-            0.00512,
-            0.003363,
-            0.003847,
-            0
-          ]
-        ],
-        "prior_weight": 1.0
-      },
-      "model_version": "nhl-poisson-1.0",
-      "market_snapshot": null,
-      "challenger": {
-        "version": "nhl-context-shadow-1.0",
-        "mode": "shadow-only",
-        "observed_at": "2026-10-02T04:21:14.310266+00:00",
-        "p_home": 0.519735,
-        "home_goals": 3.288,
-        "away_goals": 3.219,
-        "ot_home_probability": 0.556962,
-        "adjustments": {
-          "home": {
-            "shots": -0.0067,
-            "special_teams": 0.0111,
-            "opponent_goalie": 0.0,
-            "goalie_sample": null
-          },
-          "away": {
-            "shots": 0.004,
-            "special_teams": 0.0031,
-            "opponent_goalie": 0.0,
-            "goalie_sample": null
-          }
-        },
-        "missing": [
-          "away: confirmed goalie sample unavailable",
-          "home: confirmed goalie sample unavailable"
-        ],
-        "note": "Prospective experiment, not validated confidence; production picks are unchanged."
-      },
-      "result": {
-        "home": 1.0,
-        "away": 3.0,
-        "home_won": false,
-        "verified_at": "2026-10-10T22:47:16.034359+00:00"
-      },
-      "nhl_game_id": "2026020072"
-    },
-    {
-      "game_id": "nhl:2026020073",
-      "season": 2027,
-      "season_type": 2,
-      "start": "2026-10-10T22:00:00+00:00",
-      "frozen_at": "2026-10-02T04:21:14.310266+00:00",
-      "home": "FLA",
-      "away": "MIN",
-      "p_home": 0.491277,
-      "projection": {
-        "ratings_known": true,
-        "home_goals": 3.011,
-        "away_goals": 3.066,
-        "mu": -0.055,
-        "p_home": 0.491277,
-        "total": 6.243,
-        "overtime_prob": 0.165504,
-        "scores": [
-          {
-            "home": 2,
-            "away": 3,
-            "probability": 0.074421
-          },
-          {
-            "home": 3,
-            "away": 2,
-            "probability": 0.073524
-          },
-          {
-            "home": 3,
-            "away": 4,
-            "probability": 0.063526
-          },
-          {
-            "home": 4,
-            "away": 3,
-            "probability": 0.062836
-          },
-          {
-            "home": 1,
-            "away": 2,
-            "probability": 0.04307
-          },
-          {
-            "home": 2,
-            "away": 1,
-            "probability": 0.042486
-          },
-          {
-            "home": 2,
-            "away": 4,
-            "probability": 0.038306
-          },
-          {
-            "home": 4,
-            "away": 2,
-            "probability": 0.036943
-          }
-        ],
-        "matrix": [
-          [
-            0,
-            0.008057,
-            0.010402,
-            0.01044,
-            0.007859,
-            0.004733,
-            0.002375,
-            0.001022
-          ],
-          [
-            0.008183,
-            0,
-            0.042486,
-            0.032012,
-            0.024097,
-            0.014512,
-            0.007283,
-            0.003133
-          ],
-          [
-            0.010786,
-            0.04307,
-            0,
-            0.073524,
-            0.036943,
-            0.022247,
-            0.011165,
-            0.004802
-          ],
-          [
-            0.011024,
-            0.033193,
-            0.074421,
-            0,
-            0.062836,
-            0.022738,
-            0.011411,
-            0.004908
-          ],
-          [
-            0.00845,
-            0.025444,
-            0.038306,
-            0.063526,
-            0,
-            0.0319,
-            0.008747,
-            0.003762
-          ],
-          [
-            0.005182,
-            0.015603,
-            0.02349,
-            0.023577,
-            0.032219,
-            0,
-            0.010708,
-            0.002307
-          ],
-          [
-            0.002648,
-            0.007973,
-            0.012004,
-            0.012048,
-            0.00907,
-            0.010806,
-            0,
-            0.00255
-          ],
-          [
-            0.00116,
-            0.003492,
-            0.005258,
-            0.005277,
-            0.003973,
-            0.002392,
-            0.002571,
-            0
-          ]
-        ],
-        "prior_weight": 0.952
-      },
-      "model_version": "nhl-poisson-1.0",
-      "market_snapshot": null,
-      "challenger": {
-        "version": "nhl-context-shadow-1.0",
-        "mode": "shadow-only",
-        "observed_at": "2026-10-02T04:21:14.310266+00:00",
-        "p_home": 0.491289,
-        "home_goals": 3.011,
-        "away_goals": 3.066,
-        "ot_home_probability": 0.5,
-        "adjustments": {
-          "home": {
-            "shots": 0.0,
-            "special_teams": 0.0,
-            "opponent_goalie": 0.0,
-            "goalie_sample": null
-          },
-          "away": {
-            "shots": 0.0,
-            "special_teams": 0.0,
-            "opponent_goalie": 0.0,
-            "goalie_sample": null
-          }
-        },
-        "missing": [
-          "home: shots unavailable or stale",
-          "home: special teams unavailable or stale",
-          "away: confirmed goalie sample unavailable",
-          "away: shots unavailable or stale",
-          "away: special teams unavailable or stale",
-          "home: confirmed goalie sample unavailable",
-          "OT/SO history unavailable; equal tie-break retained"
-        ],
-        "note": "Prospective experiment, not validated confidence; production picks are unchanged."
-      },
-      "result": {
-        "home": 1.0,
-        "away": 4.0,
-        "home_won": false,
-        "verified_at": "2026-10-11T00:52:11.176875+00:00"
-      },
-      "nhl_game_id": "2026020073"
-    },
-    {
-      "game_id": "nhl:2026020074",
-      "season": 2027,
-      "season_type": 2,
-      "start": "2026-10-10T23:00:00+00:00",
-      "frozen_at": "2026-10-02T04:21:14.310266+00:00",
-      "home": "BUF",
-      "away": "UTA",
-      "p_home": 0.522445,
-      "projection": {
-        "ratings_known": true,
-        "home_goals": 3.24,
-        "away_goals": 3.095,
-        "mu": 0.145,
-        "p_home": 0.522445,
-        "total": 6.497,
-        "overtime_prob": 0.161721,
-        "scores": [
-          {
-            "home": 3,
-            "away": 2,
-            "probability": 0.070419
-          },
-          {
-            "home": 2,
-            "away": 3,
-            "probability": 0.068271
-          },
-          {
-            "home": 4,
-            "away": 3,
-            "probability": 0.065062
-          },
-          {
-            "home": 3,
-            "away": 4,
-            "probability": 0.063266
-          },
-          {
-            "home": 4,
-            "away": 2,
-            "probability": 0.038989
-          },
-          {
-            "home": 2,
-            "away": 1,
-            "probability": 0.037685
-          },
-          {
-            "home": 1,
-            "away": 2,
-            "probability": 0.0364
-          },
-          {
-            "home": 5,
-            "away": 4,
-            "probability": 0.035739
-          }
-        ],
-        "matrix": [
-          [
-            0,
-            0.006629,
-            0.009303,
-            0.010048,
-            0.008139,
-            0.005274,
-            0.002848,
-            0.001318
-          ],
-          [
-            0.006373,
-            0,
-            0.037685,
-            0.031101,
-            0.025192,
-            0.016324,
-            0.008815,
-            0.00408
-          ],
-          [
-            0.008491,
-            0.0364,
-            0,
-            0.070419,
-            0.038989,
-            0.025265,
-            0.013643,
-            0.006315
-          ],
-          [
-            0.008761,
-            0.028386,
-            0.068271,
-            0,
-            0.065062,
-            0.026069,
-            0.014077,
-            0.006516
-          ],
-          [
-            0.00678,
-            0.021967,
-            0.035586,
-            0.063266,
-            0,
-            0.035739,
-            0.010894,
-            0.005042
-          ],
-          [
-            0.004197,
-            0.013599,
-            0.022031,
-            0.023793,
-            0.034838,
-            0,
-            0.012988,
-            0.003121
-          ],
-          [
-            0.002165,
-            0.007016,
-            0.011366,
-            0.012275,
-            0.009943,
-            0.012687,
-            0,
-            0.00335
-          ],
-          [
-            0.000958,
-            0.003102,
-            0.005026,
-            0.005428,
-            0.004397,
-            0.002849,
-            0.003278,
-            0
-          ]
-        ],
-        "prior_weight": 0.952
-      },
-      "model_version": "nhl-poisson-1.0",
-      "market_snapshot": null,
-      "challenger": {
-        "version": "nhl-context-shadow-1.0",
-        "mode": "shadow-only",
-        "observed_at": "2026-10-02T04:21:14.310266+00:00",
-        "p_home": 0.522504,
-        "home_goals": 3.24,
-        "away_goals": 3.095,
-        "ot_home_probability": 0.5,
-        "adjustments": {
-          "home": {
-            "shots": 0.0,
-            "special_teams": 0.0,
-            "opponent_goalie": 0.0,
-            "goalie_sample": null
-          },
-          "away": {
-            "shots": 0.0,
-            "special_teams": 0.0,
-            "opponent_goalie": 0.0,
-            "goalie_sample": null
-          }
-        },
-        "missing": [
-          "home: shots unavailable or stale",
-          "home: special teams unavailable or stale",
-          "away: confirmed goalie sample unavailable",
-          "away: shots unavailable or stale",
-          "away: special teams unavailable or stale",
-          "home: confirmed goalie sample unavailable",
-          "OT/SO history unavailable; equal tie-break retained"
-        ],
-        "note": "Prospective experiment, not validated confidence; production picks are unchanged."
-      },
-      "result": {
-        "home": 1.0,
-        "away": 4.0,
-        "home_won": false,
-        "verified_at": "2026-10-11T01:49:31.718495+00:00"
-      },
-      "nhl_game_id": "2026020074"
-    },
-    {
-      "game_id": "nhl:2026020075",
-      "season": 2027,
-      "season_type": 2,
-      "start": "2026-10-10T23:00:00+00:00",
-      "frozen_at": "2026-10-02T04:21:14.310266+00:00",
-      "home": "MTL",
-      "away": "DET",
-      "p_home": 0.588416,
-      "projection": {
-        "ratings_known": true,
-        "home_goals": 3.334,
-        "away_goals": 2.771,
-        "mu": 0.564,
-        "p_home": 0.588416,
-        "total": 6.266,
-        "overtime_prob": 0.16126,
-        "scores": [
-          {
-            "home": 3,
-            "away": 2,
-            "probability": 0.076734
-          },
-          {
-            "home": 2,
-            "away": 3,
-            "probability": 0.067789
-          },
-          {
-            "home": 4,
-            "away": 3,
-            "probability": 0.065181
-          },
-          {
-            "home": 3,
-            "away": 4,
-            "probability": 0.058295
-          },
-          {
-            "home": 2,
-            "away": 1,
-            "probability": 0.044684
-          },
-          {
-            "home": 4,
-            "away": 2,
-            "probability": 0.044115
-          },
-          {
-            "home": 1,
-            "away": 2,
-            "probability": 0.038874
-          },
-          {
-            "home": 3,
-            "away": 1,
-            "probability": 0.038204
-          }
-        ],
-        "matrix": [
-          [
-            0,
-            0.008558,
-            0.012407,
-            0.013789,
-            0.011494,
-            0.007664,
-            0.004259,
-            0.002029
-          ],
-          [
-            0.0073,
-            0,
-            0.044684,
-            0.038204,
-            0.031845,
-            0.021235,
-            0.0118,
-            0.005621
-          ],
-          [
-            0.008567,
-            0.038874,
-            0,
-            0.076734,
-            0.044115,
-            0.029418,
-            0.016347,
-            0.007786
-          ],
-          [
-            0.007912,
-            0.026381,
-            0.067789,
-            0,
-            0.065181,
-            0.027169,
-            0.015098,
-            0.007191
-          ],
-          [
-            0.00548,
-            0.018273,
-            0.030463,
-            0.058295,
-            0,
-            0.032929,
-            0.010457,
-            0.004981
-          ],
-          [
-            0.003037,
-            0.010126,
-            0.01688,
-            0.018761,
-            0.029748,
-            0,
-            0.011009,
-            0.00276
-          ],
-          [
-            0.001402,
-            0.004676,
-            0.007795,
-            0.008663,
-            0.007221,
-            0.010029,
-            0,
-            0.002613
-          ],
-          [
-            0.000555,
-            0.001851,
-            0.003085,
-            0.003429,
-            0.002858,
-            0.001906,
-            0.002397,
-            0
-          ]
-        ],
-        "prior_weight": 1.0
-      },
-      "model_version": "nhl-poisson-1.0",
-      "market_snapshot": null,
-      "challenger": {
-        "version": "nhl-context-shadow-1.0",
-        "mode": "shadow-only",
-        "observed_at": "2026-10-02T04:21:14.310266+00:00",
-        "p_home": 0.58674,
-        "home_goals": 3.323,
-        "away_goals": 2.763,
-        "ot_home_probability": 0.491803,
-        "adjustments": {
-          "home": {
-            "shots": -0.0049,
-            "special_teams": -0.0061,
-            "opponent_goalie": 0.0,
-            "goalie_sample": null
-          },
-          "away": {
-            "shots": -0.0022,
-            "special_teams": -0.0062,
-            "opponent_goalie": 0.0,
-            "goalie_sample": null
-          }
-        },
-        "missing": [
-          "away: confirmed goalie sample unavailable",
-          "home: confirmed goalie sample unavailable"
-        ],
-        "note": "Prospective experiment, not validated confidence; production picks are unchanged."
-      },
-      "result": {
-        "home": 1.0,
-        "away": 0.0,
-        "home_won": true,
-        "verified_at": "2026-10-11T02:19:07.948113+00:00"
-      },
-      "nhl_game_id": "2026020075"
-    },
     {
       "game_id": "nhl:2026020076",
       "season": 2027,
@@ -78341,7 +76781,12 @@
         ],
         "note": "Prospective experiment, not validated confidence; production picks are unchanged."
       },
-      "result": null,
+      "result": {
+        "home": 1.0,
+        "away": 3.0,
+        "home_won": false,
+        "verified_at": "2026-12-11T07:20:15.387472+00:00"
+      },
       "nhl_game_id": "2026020499"
     },
     {
@@ -78517,7 +76962,12 @@
         ],
         "note": "Prospective experiment, not validated confidence; production picks are unchanged."
       },
-      "result": null,
+      "result": {
+        "home": 3.0,
+        "away": 4.0,
+        "home_won": false,
+        "verified_at": "2026-12-11T07:20:15.387472+00:00"
+      },
       "nhl_game_id": "2026020500"
     },
     {
@@ -78693,7 +77143,12 @@
         ],
         "note": "Prospective experiment, not validated confidence; production picks are unchanged."
       },
-      "result": null,
+      "result": {
+        "home": 5.0,
+        "away": 2.0,
+        "home_won": true,
+        "verified_at": "2026-12-11T07:20:15.387472+00:00"
+      },
       "nhl_game_id": "2026020501"
     },
     {
@@ -78869,7 +77324,12 @@
         ],
         "note": "Prospective experiment, not validated confidence; production picks are unchanged."
       },
-      "result": null,
+      "result": {
+        "home": 1.0,
+        "away": 5.0,
+        "home_won": false,
+        "verified_at": "2026-12-11T07:20:15.387472+00:00"
+      },
       "nhl_game_id": "2026020502"
     },
     {
@@ -79045,7 +77505,12 @@
         ],
         "note": "Prospective experiment, not validated confidence; production picks are unchanged."
       },
-      "result": null,
+      "result": {
+        "home": 2.0,
+        "away": 0.0,
+        "home_won": true,
+        "verified_at": "2026-12-11T07:20:15.387472+00:00"
+      },
       "nhl_game_id": "2026020503"
     },
     {
@@ -79221,7 +77686,12 @@
         ],
         "note": "Prospective experiment, not validated confidence; production picks are unchanged."
       },
-      "result": null,
+      "result": {
+        "home": 2.0,
+        "away": 3.0,
+        "home_won": false,
+        "verified_at": "2026-12-11T07:20:15.387472+00:00"
+      },
       "nhl_game_id": "2026020504"
     },
     {
@@ -79397,7 +77867,12 @@
         ],
         "note": "Prospective experiment, not validated confidence; production picks are unchanged."
       },
-      "result": null,
+      "result": {
+        "home": 7.0,
+        "away": 4.0,
+        "home_won": true,
+        "verified_at": "2026-12-11T07:20:15.387472+00:00"
+      },
       "nhl_game_id": "2026020505"
     },
     {
@@ -79573,7 +78048,12 @@
         ],
         "note": "Prospective experiment, not validated confidence; production picks are unchanged."
       },
-      "result": null,
+      "result": {
+        "home": 5.0,
+        "away": 2.0,
+        "home_won": true,
+        "verified_at": "2026-12-11T07:20:15.387472+00:00"
+      },
       "nhl_game_id": "2026020506"
     },
     {
@@ -79749,7 +78229,12 @@
         ],
         "note": "Prospective experiment, not validated confidence; production picks are unchanged."
       },
-      "result": null,
+      "result": {
+        "home": 3.0,
+        "away": 1.0,
+        "home_won": true,
+        "verified_at": "2026-12-11T07:20:15.387472+00:00"
+      },
       "nhl_game_id": "2026020507"
     },
     {
@@ -79925,7 +78410,12 @@
         ],
         "note": "Prospective experiment, not validated confidence; production picks are unchanged."
       },
-      "result": null,
+      "result": {
+        "home": 1.0,
+        "away": 5.0,
+        "home_won": false,
+        "verified_at": "2026-12-11T07:20:15.387472+00:00"
+      },
       "nhl_game_id": "2026020508"
     },
     {
@@ -80101,7 +78591,12 @@
         ],
         "note": "Prospective experiment, not validated confidence; production picks are unchanged."
       },
-      "result": null,
+      "result": {
+        "home": 3.0,
+        "away": 6.0,
+        "home_won": false,
+        "verified_at": "2026-12-11T07:20:15.387472+00:00"
+      },
       "nhl_game_id": "2026020509"
     },
     {
@@ -90135,6 +88630,1590 @@
       },
       "result": null,
       "nhl_game_id": "2026020566"
+    },
+    {
+      "game_id": "nhl:2026020567",
+      "season": 2027,
+      "season_type": 2,
+      "start": "2026-12-19T17:00:00+00:00",
+      "frozen_at": "2026-12-11T07:20:15.387472+00:00",
+      "home": "NJ",
+      "away": "BOS",
+      "p_home": 0.561209,
+      "projection": {
+        "ratings_known": true,
+        "home_goals": 3.45,
+        "away_goals": 3.049,
+        "mu": 0.4,
+        "p_home": 0.561209,
+        "total": 6.657,
+        "overtime_prob": 0.158013,
+        "scores": [
+          {
+            "home": 3,
+            "away": 2,
+            "probability": 0.068687
+          },
+          {
+            "home": 4,
+            "away": 3,
+            "probability": 0.066294
+          },
+          {
+            "home": 2,
+            "away": 3,
+            "probability": 0.06313
+          },
+          {
+            "home": 3,
+            "away": 4,
+            "probability": 0.061423
+          },
+          {
+            "home": 4,
+            "away": 2,
+            "probability": 0.041287
+          },
+          {
+            "home": 5,
+            "away": 4,
+            "probability": 0.038068
+          },
+          {
+            "home": 4,
+            "away": 5,
+            "probability": 0.035505
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "probability": 0.03522
+          }
+        ],
+        "matrix": [
+          [
+            0,
+            0.005944,
+            0.008955,
+            0.010297,
+            0.008881,
+            0.006127,
+            0.003523,
+            0.001736
+          ],
+          [
+            0.005341,
+            0,
+            0.03522,
+            0.031399,
+            0.02708,
+            0.018684,
+            0.010742,
+            0.005294
+          ],
+          [
+            0.006996,
+            0.032051,
+            0,
+            0.068687,
+            0.041287,
+            0.028486,
+            0.016378,
+            0.008072
+          ],
+          [
+            0.007111,
+            0.024532,
+            0.06313,
+            0,
+            0.066294,
+            0.028954,
+            0.016647,
+            0.008204
+          ],
+          [
+            0.005421,
+            0.018701,
+            0.032258,
+            0.061423,
+            0,
+            0.038068,
+            0.012691,
+            0.006254
+          ],
+          [
+            0.003306,
+            0.011405,
+            0.019673,
+            0.022622,
+            0.035505,
+            0,
+            0.01447,
+            0.003814
+          ],
+          [
+            0.00168,
+            0.005796,
+            0.009998,
+            0.011497,
+            0.009915,
+            0.013571,
+            0,
+            0.003905
+          ],
+          [
+            0.000732,
+            0.002525,
+            0.004355,
+            0.005008,
+            0.004319,
+            0.00298,
+            0.00368,
+            0
+          ]
+        ],
+        "prior_weight": 0.4
+      },
+      "model_version": "nhl-poisson-1.0",
+      "market_snapshot": null,
+      "challenger": {
+        "version": "nhl-context-shadow-1.0",
+        "mode": "shadow-only",
+        "observed_at": "2026-12-11T07:20:15.387472+00:00",
+        "p_home": 0.572459,
+        "home_goals": 3.467,
+        "away_goals": 3.051,
+        "ot_home_probability": 0.556962,
+        "adjustments": {
+          "home": {
+            "shots": 0.0053,
+            "special_teams": 0.0119,
+            "opponent_goalie": 0.0,
+            "goalie_sample": null
+          },
+          "away": {
+            "shots": -0.0498,
+            "special_teams": 0.0519,
+            "opponent_goalie": 0.0,
+            "goalie_sample": null
+          }
+        },
+        "missing": [
+          "away: confirmed goalie sample unavailable",
+          "home: confirmed goalie sample unavailable"
+        ],
+        "note": "Prospective experiment, not validated confidence; production picks are unchanged."
+      },
+      "result": null,
+      "nhl_game_id": "2026020567"
+    },
+    {
+      "game_id": "nhl:2026020568",
+      "season": 2027,
+      "season_type": 2,
+      "start": "2026-12-19T18:00:00+00:00",
+      "frozen_at": "2026-12-11T07:20:15.387472+00:00",
+      "home": "FLA",
+      "away": "CGY",
+      "p_home": 0.611372,
+      "projection": {
+        "ratings_known": true,
+        "home_goals": 3.388,
+        "away_goals": 2.677,
+        "mu": 0.711,
+        "p_home": 0.611372,
+        "total": 6.225,
+        "overtime_prob": 0.15951,
+        "scores": [
+          {
+            "home": 3,
+            "away": 2,
+            "probability": 0.077825
+          },
+          {
+            "home": 2,
+            "away": 3,
+            "probability": 0.066508
+          },
+          {
+            "home": 4,
+            "away": 3,
+            "probability": 0.064842
+          },
+          {
+            "home": 3,
+            "away": 4,
+            "probability": 0.056288
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "probability": 0.046215
+          },
+          {
+            "home": 4,
+            "away": 2,
+            "probability": 0.045688
+          },
+          {
+            "home": 3,
+            "away": 1,
+            "probability": 0.040297
+          },
+          {
+            "home": 1,
+            "away": 2,
+            "probability": 0.038729
+          }
+        ],
+        "matrix": [
+          [
+            0,
+            0.009029,
+            0.013328,
+            0.015052,
+            0.012749,
+            0.008639,
+            0.004878,
+            0.002361
+          ],
+          [
+            0.007379,
+            0,
+            0.046215,
+            0.040297,
+            0.034131,
+            0.023127,
+            0.013059,
+            0.00632
+          ],
+          [
+            0.008323,
+            0.038729,
+            0,
+            0.077825,
+            0.045688,
+            0.030958,
+            0.017481,
+            0.008461
+          ],
+          [
+            0.007427,
+            0.025163,
+            0.066508,
+            0,
+            0.064842,
+            0.027627,
+            0.0156,
+            0.00755
+          ],
+          [
+            0.004971,
+            0.016842,
+            0.02853,
+            0.056288,
+            0,
+            0.032136,
+            0.010441,
+            0.005053
+          ],
+          [
+            0.002662,
+            0.009018,
+            0.015276,
+            0.017251,
+            0.028256,
+            0,
+            0.010541,
+            0.002706
+          ],
+          [
+            0.001188,
+            0.004024,
+            0.006816,
+            0.007698,
+            0.00652,
+            0.009368,
+            0,
+            0.002455
+          ],
+          [
+            0.000454,
+            0.001539,
+            0.002607,
+            0.002944,
+            0.002494,
+            0.00169,
+            0.002201,
+            0
+          ]
+        ],
+        "prior_weight": 0.385
+      },
+      "model_version": "nhl-poisson-1.0",
+      "market_snapshot": null,
+      "challenger": {
+        "version": "nhl-context-shadow-1.0",
+        "mode": "shadow-only",
+        "observed_at": "2026-12-11T07:20:15.387472+00:00",
+        "p_home": 0.622213,
+        "home_goals": 3.384,
+        "away_goals": 2.609,
+        "ot_home_probability": 0.501742,
+        "adjustments": {
+          "home": {
+            "shots": -0.0103,
+            "special_teams": 0.0067,
+            "opponent_goalie": 0.0,
+            "goalie_sample": null
+          },
+          "away": {
+            "shots": -0.053,
+            "special_teams": -0.0151,
+            "opponent_goalie": 0.0,
+            "goalie_sample": null
+          }
+        },
+        "missing": [
+          "away: confirmed goalie sample unavailable",
+          "home: confirmed goalie sample unavailable"
+        ],
+        "note": "Prospective experiment, not validated confidence; production picks are unchanged."
+      },
+      "result": null,
+      "nhl_game_id": "2026020568"
+    },
+    {
+      "game_id": "nhl:2026020569",
+      "season": 2027,
+      "season_type": 2,
+      "start": "2026-12-19T20:30:00+00:00",
+      "frozen_at": "2026-12-11T07:20:15.387472+00:00",
+      "home": "EDM",
+      "away": "UTA",
+      "p_home": 0.590685,
+      "projection": {
+        "ratings_known": true,
+        "home_goals": 3.567,
+        "away_goals": 2.969,
+        "mu": 0.597,
+        "p_home": 0.590685,
+        "total": 6.691,
+        "overtime_prob": 0.155385,
+        "scores": [
+          {
+            "home": 3,
+            "away": 2,
+            "probability": 0.068684
+          },
+          {
+            "home": 4,
+            "away": 3,
+            "probability": 0.066596
+          },
+          {
+            "home": 2,
+            "away": 3,
+            "probability": 0.060585
+          },
+          {
+            "home": 3,
+            "away": 4,
+            "probability": 0.059448
+          },
+          {
+            "home": 4,
+            "away": 2,
+            "probability": 0.043112
+          },
+          {
+            "home": 5,
+            "away": 4,
+            "probability": 0.03843
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "probability": 0.035074
+          },
+          {
+            "home": 4,
+            "away": 5,
+            "probability": 0.034646
+          }
+        ],
+        "matrix": [
+          [
+            0,
+            0.005899,
+            0.009226,
+            0.010968,
+            0.00978,
+            0.006976,
+            0.004147,
+            0.002113
+          ],
+          [
+            0.005032,
+            0,
+            0.035074,
+            0.032568,
+            0.029039,
+            0.020715,
+            0.012314,
+            0.006274
+          ],
+          [
+            0.006394,
+            0.030485,
+            0,
+            0.068684,
+            0.043112,
+            0.030753,
+            0.018281,
+            0.009314
+          ],
+          [
+            0.006328,
+            0.022571,
+            0.060585,
+            0,
+            0.066596,
+            0.030437,
+            0.018093,
+            0.009219
+          ],
+          [
+            0.004697,
+            0.016754,
+            0.029878,
+            0.059448,
+            0,
+            0.03843,
+            0.013431,
+            0.006843
+          ],
+          [
+            0.00279,
+            0.009949,
+            0.017743,
+            0.021094,
+            0.034646,
+            0,
+            0.014684,
+            0.004064
+          ],
+          [
+            0.00138,
+            0.004924,
+            0.00878,
+            0.010439,
+            0.009308,
+            0.013348,
+            0,
+            0.003984
+          ],
+          [
+            0.000586,
+            0.002088,
+            0.003724,
+            0.004428,
+            0.003948,
+            0.002816,
+            0.003648,
+            0
+          ]
+        ],
+        "prior_weight": 0.377
+      },
+      "model_version": "nhl-poisson-1.0",
+      "market_snapshot": null,
+      "challenger": {
+        "version": "nhl-context-shadow-1.0",
+        "mode": "shadow-only",
+        "observed_at": "2026-12-11T07:20:15.387472+00:00",
+        "p_home": 0.589018,
+        "home_goals": 3.584,
+        "away_goals": 2.977,
+        "ot_home_probability": 0.481481,
+        "adjustments": {
+          "home": {
+            "shots": -0.0659,
+            "special_teams": 0.0827,
+            "opponent_goalie": 0.0,
+            "goalie_sample": null
+          },
+          "away": {
+            "shots": -0.0325,
+            "special_teams": 0.0407,
+            "opponent_goalie": 0.0,
+            "goalie_sample": null
+          }
+        },
+        "missing": [
+          "away: confirmed goalie sample unavailable",
+          "home: confirmed goalie sample unavailable"
+        ],
+        "note": "Prospective experiment, not validated confidence; production picks are unchanged."
+      },
+      "result": null,
+      "nhl_game_id": "2026020569"
+    },
+    {
+      "game_id": "nhl:2026020570",
+      "season": 2027,
+      "season_type": 2,
+      "start": "2026-12-20T00:00:00+00:00",
+      "frozen_at": "2026-12-11T07:20:15.387472+00:00",
+      "home": "TOR",
+      "away": "TB",
+      "p_home": 0.49267,
+      "projection": {
+        "ratings_known": true,
+        "home_goals": 3.105,
+        "away_goals": 3.151,
+        "mu": -0.047,
+        "p_home": 0.49267,
+        "total": 6.419,
+        "overtime_prob": 0.163014,
+        "scores": [
+          {
+            "home": 2,
+            "away": 3,
+            "probability": 0.0712
+          },
+          {
+            "home": 3,
+            "away": 2,
+            "probability": 0.070482
+          },
+          {
+            "home": 3,
+            "away": 4,
+            "probability": 0.064291
+          },
+          {
+            "home": 4,
+            "away": 3,
+            "probability": 0.063705
+          },
+          {
+            "home": 1,
+            "away": 2,
+            "probability": 0.038971
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "probability": 0.03853
+          },
+          {
+            "home": 2,
+            "away": 4,
+            "probability": 0.038006
+          },
+          {
+            "home": 4,
+            "away": 2,
+            "probability": 0.036883
+          }
+        ],
+        "matrix": [
+          [
+            0,
+            0.006917,
+            0.009247,
+            0.00957,
+            0.007427,
+            0.004612,
+            0.002386,
+            0.001058
+          ],
+          [
+            0.007007,
+            0,
+            0.03853,
+            0.030158,
+            0.023407,
+            0.014533,
+            0.00752,
+            0.003335
+          ],
+          [
+            0.009529,
+            0.038971,
+            0,
+            0.070482,
+            0.036883,
+            0.022901,
+            0.011849,
+            0.005255
+          ],
+          [
+            0.01001,
+            0.031077,
+            0.0712,
+            0,
+            0.063705,
+            0.024057,
+            0.012448,
+            0.005521
+          ],
+          [
+            0.007887,
+            0.024484,
+            0.038006,
+            0.064291,
+            0,
+            0.034216,
+            0.009807,
+            0.004349
+          ],
+          [
+            0.004971,
+            0.015432,
+            0.023955,
+            0.02479,
+            0.034503,
+            0,
+            0.012154,
+            0.002741
+          ],
+          [
+            0.002611,
+            0.008106,
+            0.012582,
+            0.013021,
+            0.010106,
+            0.012248,
+            0,
+            0.003063
+          ],
+          [
+            0.001175,
+            0.003649,
+            0.005665,
+            0.005862,
+            0.00455,
+            0.002825,
+            0.003085,
+            0
+          ]
+        ],
+        "prior_weight": 0.4
+      },
+      "model_version": "nhl-poisson-1.0",
+      "market_snapshot": null,
+      "challenger": {
+        "version": "nhl-context-shadow-1.0",
+        "mode": "shadow-only",
+        "observed_at": "2026-12-11T07:20:15.387472+00:00",
+        "p_home": 0.485549,
+        "home_goals": 3.087,
+        "away_goals": 3.119,
+        "ot_home_probability": 0.442724,
+        "adjustments": {
+          "home": {
+            "shots": -0.0604,
+            "special_teams": 0.0424,
+            "opponent_goalie": 0.0,
+            "goalie_sample": null
+          },
+          "away": {
+            "shots": -0.0192,
+            "special_teams": -0.0125,
+            "opponent_goalie": 0.0,
+            "goalie_sample": null
+          }
+        },
+        "missing": [
+          "away: confirmed goalie sample unavailable",
+          "home: confirmed goalie sample unavailable"
+        ],
+        "note": "Prospective experiment, not validated confidence; production picks are unchanged."
+      },
+      "result": null,
+      "nhl_game_id": "2026020570"
+    },
+    {
+      "game_id": "nhl:2026020571",
+      "season": 2027,
+      "season_type": 2,
+      "start": "2026-12-20T00:00:00+00:00",
+      "frozen_at": "2026-12-11T07:20:15.387472+00:00",
+      "home": "WSH",
+      "away": "STL",
+      "p_home": 0.548371,
+      "projection": {
+        "ratings_known": true,
+        "home_goals": 3.423,
+        "away_goals": 3.107,
+        "mu": 0.317,
+        "p_home": 0.548371,
+        "total": 6.688,
+        "overtime_prob": 0.158299,
+        "scores": [
+          {
+            "home": 3,
+            "away": 2,
+            "probability": 0.067709
+          },
+          {
+            "home": 4,
+            "away": 3,
+            "probability": 0.066099
+          },
+          {
+            "home": 2,
+            "away": 3,
+            "probability": 0.063352
+          },
+          {
+            "home": 3,
+            "away": 4,
+            "probability": 0.062238
+          },
+          {
+            "home": 4,
+            "away": 2,
+            "probability": 0.040292
+          },
+          {
+            "home": 5,
+            "away": 4,
+            "probability": 0.038387
+          },
+          {
+            "home": 4,
+            "away": 5,
+            "probability": 0.036334
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "probability": 0.034321
+          }
+        ],
+        "matrix": [
+          [
+            0,
+            0.005725,
+            0.00855,
+            0.009757,
+            0.00835,
+            0.005717,
+            0.003262,
+            0.001595
+          ],
+          [
+            0.005263,
+            0,
+            0.034321,
+            0.03031,
+            0.02594,
+            0.01776,
+            0.010133,
+            0.004956
+          ],
+          [
+            0.007041,
+            0.031863,
+            0,
+            0.067709,
+            0.040292,
+            0.027586,
+            0.015739,
+            0.007697
+          ],
+          [
+            0.007291,
+            0.02496,
+            0.063352,
+            0,
+            0.066099,
+            0.028566,
+            0.016298,
+            0.007971
+          ],
+          [
+            0.005663,
+            0.019385,
+            0.03318,
+            0.062238,
+            0,
+            0.038387,
+            0.012658,
+            0.00619
+          ],
+          [
+            0.003518,
+            0.012044,
+            0.020615,
+            0.023524,
+            0.036334,
+            0,
+            0.014757,
+            0.003846
+          ],
+          [
+            0.001822,
+            0.006236,
+            0.010674,
+            0.01218,
+            0.010424,
+            0.014029,
+            0,
+            0.004027
+          ],
+          [
+            0.000808,
+            0.002767,
+            0.004737,
+            0.005405,
+            0.004626,
+            0.003167,
+            0.003843,
+            0
+          ]
+        ],
+        "prior_weight": 0.408
+      },
+      "model_version": "nhl-poisson-1.0",
+      "market_snapshot": null,
+      "challenger": {
+        "version": "nhl-context-shadow-1.0",
+        "mode": "shadow-only",
+        "observed_at": "2026-12-11T07:20:15.387472+00:00",
+        "p_home": 0.56781,
+        "home_goals": 3.455,
+        "away_goals": 3.058,
+        "ot_home_probability": 0.545455,
+        "adjustments": {
+          "home": {
+            "shots": -0.0078,
+            "special_teams": 0.0394,
+            "opponent_goalie": 0.0,
+            "goalie_sample": null
+          },
+          "away": {
+            "shots": -0.0595,
+            "special_teams": 0.01,
+            "opponent_goalie": 0.0,
+            "goalie_sample": null
+          }
+        },
+        "missing": [
+          "away: confirmed goalie sample unavailable",
+          "home: confirmed goalie sample unavailable"
+        ],
+        "note": "Prospective experiment, not validated confidence; production picks are unchanged."
+      },
+      "result": null,
+      "nhl_game_id": "2026020571"
+    },
+    {
+      "game_id": "nhl:2026020572",
+      "season": 2027,
+      "season_type": 2,
+      "start": "2026-12-20T00:00:00+00:00",
+      "frozen_at": "2026-12-11T07:20:15.387472+00:00",
+      "home": "CBJ",
+      "away": "LA",
+      "p_home": 0.529881,
+      "projection": {
+        "ratings_known": true,
+        "home_goals": 3.089,
+        "away_goals": 2.901,
+        "mu": 0.188,
+        "p_home": 0.529881,
+        "total": 6.156,
+        "overtime_prob": 0.166357,
+        "scores": [
+          {
+            "home": 3,
+            "away": 2,
+            "probability": 0.076882
+          },
+          {
+            "home": 2,
+            "away": 3,
+            "probability": 0.07374
+          },
+          {
+            "home": 4,
+            "away": 3,
+            "probability": 0.063669
+          },
+          {
+            "home": 3,
+            "away": 4,
+            "probability": 0.061323
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "probability": 0.045867
+          },
+          {
+            "home": 1,
+            "away": 2,
+            "probability": 0.043764
+          },
+          {
+            "home": 4,
+            "away": 2,
+            "probability": 0.039961
+          },
+          {
+            "home": 3,
+            "away": 1,
+            "probability": 0.035675
+          }
+        ],
+        "matrix": [
+          [
+            0,
+            0.008985,
+            0.011943,
+            0.012296,
+            0.009495,
+            0.005866,
+            0.00302,
+            0.001332
+          ],
+          [
+            0.008516,
+            0,
+            0.045867,
+            0.035675,
+            0.027548,
+            0.017018,
+            0.008761,
+            0.003866
+          ],
+          [
+            0.010537,
+            0.043764,
+            0,
+            0.076882,
+            0.039961,
+            0.024686,
+            0.012708,
+            0.005608
+          ],
+          [
+            0.01019,
+            0.031475,
+            0.07374,
+            0,
+            0.063669,
+            0.023874,
+            0.01229,
+            0.005423
+          ],
+          [
+            0.007391,
+            0.022829,
+            0.035256,
+            0.061323,
+            0,
+            0.031331,
+            0.008914,
+            0.003933
+          ],
+          [
+            0.004289,
+            0.013246,
+            0.020457,
+            0.021063,
+            0.03028,
+            0,
+            0.010196,
+            0.002282
+          ],
+          [
+            0.002074,
+            0.006405,
+            0.009892,
+            0.010185,
+            0.007865,
+            0.009882,
+            0,
+            0.002354
+          ],
+          [
+            0.000859,
+            0.002655,
+            0.0041,
+            0.004221,
+            0.00326,
+            0.002014,
+            0.002287,
+            0
+          ]
+        ],
+        "prior_weight": 0.417
+      },
+      "model_version": "nhl-poisson-1.0",
+      "market_snapshot": null,
+      "challenger": {
+        "version": "nhl-context-shadow-1.0",
+        "mode": "shadow-only",
+        "observed_at": "2026-12-11T07:20:15.387472+00:00",
+        "p_home": 0.536967,
+        "home_goals": 3.081,
+        "away_goals": 2.907,
+        "ot_home_probability": 0.554913,
+        "adjustments": {
+          "home": {
+            "shots": -0.04,
+            "special_teams": 0.0324,
+            "opponent_goalie": 0.0,
+            "goalie_sample": null
+          },
+          "away": {
+            "shots": -0.0288,
+            "special_teams": 0.0346,
+            "opponent_goalie": 0.0,
+            "goalie_sample": null
+          }
+        },
+        "missing": [
+          "away: confirmed goalie sample unavailable",
+          "home: confirmed goalie sample unavailable"
+        ],
+        "note": "Prospective experiment, not validated confidence; production picks are unchanged."
+      },
+      "result": null,
+      "nhl_game_id": "2026020572"
+    },
+    {
+      "game_id": "nhl:2026020573",
+      "season": 2027,
+      "season_type": 2,
+      "start": "2026-12-20T00:00:00+00:00",
+      "frozen_at": "2026-12-11T07:20:15.387472+00:00",
+      "home": "MIN",
+      "away": "MTL",
+      "p_home": 0.597548,
+      "projection": {
+        "ratings_known": true,
+        "home_goals": 3.308,
+        "away_goals": 2.69,
+        "mu": 0.617,
+        "p_home": 0.597548,
+        "total": 6.16,
+        "overtime_prob": 0.161915,
+        "scores": [
+          {
+            "home": 3,
+            "away": 2,
+            "probability": 0.078803
+          },
+          {
+            "home": 2,
+            "away": 3,
+            "probability": 0.068681
+          },
+          {
+            "home": 4,
+            "away": 3,
+            "probability": 0.064508
+          },
+          {
+            "home": 3,
+            "away": 4,
+            "probability": 0.057003
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "probability": 0.047612
+          },
+          {
+            "home": 4,
+            "away": 2,
+            "probability": 0.044831
+          },
+          {
+            "home": 1,
+            "away": 2,
+            "probability": 0.040787
+          },
+          {
+            "home": 3,
+            "away": 1,
+            "probability": 0.040308
+          }
+        ],
+        "matrix": [
+          [
+            0,
+            0.00946,
+            0.01359,
+            0.014984,
+            0.01239,
+            0.008196,
+            0.004518,
+            0.002135
+          ],
+          [
+            0.007926,
+            0,
+            0.047612,
+            0.040308,
+            0.03333,
+            0.022049,
+            0.012155,
+            0.005743
+          ],
+          [
+            0.00899,
+            0.040787,
+            0,
+            0.078803,
+            0.044831,
+            0.029657,
+            0.016349,
+            0.007725
+          ],
+          [
+            0.008061,
+            0.026662,
+            0.068681,
+            0,
+            0.064508,
+            0.026593,
+            0.01466,
+            0.006927
+          ],
+          [
+            0.005421,
+            0.017931,
+            0.029655,
+            0.057003,
+            0,
+            0.031402,
+            0.009859,
+            0.004659
+          ],
+          [
+            0.002917,
+            0.009647,
+            0.015955,
+            0.017591,
+            0.028063,
+            0,
+            0.010116,
+            0.002506
+          ],
+          [
+            0.001308,
+            0.004325,
+            0.007153,
+            0.007887,
+            0.006522,
+            0.009125,
+            0,
+            0.002313
+          ],
+          [
+            0.000503,
+            0.001662,
+            0.002749,
+            0.003031,
+            0.002506,
+            0.001658,
+            0.002103,
+            0
+          ]
+        ],
+        "prior_weight": 0.377
+      },
+      "model_version": "nhl-poisson-1.0",
+      "market_snapshot": null,
+      "challenger": {
+        "version": "nhl-context-shadow-1.0",
+        "mode": "shadow-only",
+        "observed_at": "2026-12-11T07:20:15.387472+00:00",
+        "p_home": 0.593735,
+        "home_goals": 3.287,
+        "away_goals": 2.64,
+        "ot_home_probability": 0.444444,
+        "adjustments": {
+          "home": {
+            "shots": -0.0401,
+            "special_teams": 0.0192,
+            "opponent_goalie": 0.0,
+            "goalie_sample": null
+          },
+          "away": {
+            "shots": -0.0511,
+            "special_teams": 0.0008,
+            "opponent_goalie": 0.0,
+            "goalie_sample": null
+          }
+        },
+        "missing": [
+          "away: confirmed goalie sample unavailable",
+          "home: confirmed goalie sample unavailable"
+        ],
+        "note": "Prospective experiment, not validated confidence; production picks are unchanged."
+      },
+      "result": null,
+      "nhl_game_id": "2026020573"
+    },
+    {
+      "game_id": "nhl:2026020574",
+      "season": 2027,
+      "season_type": 2,
+      "start": "2026-12-20T00:00:00+00:00",
+      "frozen_at": "2026-12-11T07:20:15.387472+00:00",
+      "home": "WPG",
+      "away": "DAL",
+      "p_home": 0.495149,
+      "projection": {
+        "ratings_known": true,
+        "home_goals": 2.991,
+        "away_goals": 3.021,
+        "mu": -0.03,
+        "p_home": 0.495149,
+        "total": 6.179,
+        "overtime_prob": 0.166466,
+        "scores": [
+          {
+            "home": 2,
+            "away": 3,
+            "probability": 0.075336
+          },
+          {
+            "home": 3,
+            "away": 2,
+            "probability": 0.074828
+          },
+          {
+            "home": 3,
+            "away": 4,
+            "probability": 0.063006
+          },
+          {
+            "home": 4,
+            "away": 3,
+            "probability": 0.062624
+          },
+          {
+            "home": 1,
+            "away": 2,
+            "probability": 0.044489
+          },
+          {
+            "home": 2,
+            "away": 1,
+            "probability": 0.044152
+          },
+          {
+            "home": 2,
+            "away": 4,
+            "probability": 0.038026
+          },
+          {
+            "home": 4,
+            "away": 2,
+            "probability": 0.037263
+          }
+        ],
+        "matrix": [
+          [
+            0,
+            0.008547,
+            0.010951,
+            0.010918,
+            0.008164,
+            0.004883,
+            0.002434,
+            0.00104
+          ],
+          [
+            0.008622,
+            0,
+            0.044152,
+            0.032988,
+            0.024666,
+            0.014755,
+            0.007355,
+            0.003143
+          ],
+          [
+            0.011176,
+            0.044489,
+            0,
+            0.074828,
+            0.037263,
+            0.02229,
+            0.011111,
+            0.004748
+          ],
+          [
+            0.011255,
+            0.033664,
+            0.075336,
+            0,
+            0.062624,
+            0.022449,
+            0.01119,
+            0.004781
+          ],
+          [
+            0.008502,
+            0.025428,
+            0.038026,
+            0.063006,
+            0,
+            0.03113,
+            0.008453,
+            0.003612
+          ],
+          [
+            0.005137,
+            0.015365,
+            0.022978,
+            0.022909,
+            0.031303,
+            0,
+            0.010231,
+            0.002182
+          ],
+          [
+            0.002587,
+            0.007737,
+            0.011571,
+            0.011536,
+            0.008626,
+            0.010283,
+            0,
+            0.002385
+          ],
+          [
+            0.001117,
+            0.00334,
+            0.004994,
+            0.004979,
+            0.003723,
+            0.002227,
+            0.002396,
+            0
+          ]
+        ],
+        "prior_weight": 0.4
+      },
+      "model_version": "nhl-poisson-1.0",
+      "market_snapshot": null,
+      "challenger": {
+        "version": "nhl-context-shadow-1.0",
+        "mode": "shadow-only",
+        "observed_at": "2026-12-11T07:20:15.387472+00:00",
+        "p_home": 0.462619,
+        "home_goals": 2.896,
+        "away_goals": 3.019,
+        "ot_home_probability": 0.393939,
+        "adjustments": {
+          "home": {
+            "shots": -0.0691,
+            "special_teams": -0.0254,
+            "opponent_goalie": 0.0,
+            "goalie_sample": null
+          },
+          "away": {
+            "shots": -0.0379,
+            "special_teams": 0.0355,
+            "opponent_goalie": 0.0,
+            "goalie_sample": null
+          }
+        },
+        "missing": [
+          "away: confirmed goalie sample unavailable",
+          "home: confirmed goalie sample unavailable"
+        ],
+        "note": "Prospective experiment, not validated confidence; production picks are unchanged."
+      },
+      "result": null,
+      "nhl_game_id": "2026020574"
+    },
+    {
+      "game_id": "nhl:2026020575",
+      "season": 2027,
+      "season_type": 2,
+      "start": "2026-12-20T03:00:00+00:00",
+      "frozen_at": "2026-12-11T07:20:15.387472+00:00",
+      "home": "VAN",
+      "away": "SJ",
+      "p_home": 0.495237,
+      "projection": {
+        "ratings_known": true,
+        "home_goals": 3.317,
+        "away_goals": 3.348,
+        "mu": -0.031,
+        "p_home": 0.495237,
+        "total": 6.823,
+        "overtime_prob": 0.157712,
+        "scores": [
+          {
+            "home": 3,
+            "away": 4,
+            "probability": 0.064843
+          },
+          {
+            "home": 4,
+            "away": 3,
+            "probability": 0.064462
+          },
+          {
+            "home": 2,
+            "away": 3,
+            "probability": 0.063515
+          },
+          {
+            "home": 3,
+            "away": 2,
+            "probability": 0.063103
+          },
+          {
+            "home": 4,
+            "away": 5,
+            "probability": 0.039372
+          },
+          {
+            "home": 5,
+            "away": 4,
+            "probability": 0.039161
+          },
+          {
+            "home": 2,
+            "away": 4,
+            "probability": 0.036717
+          },
+          {
+            "home": 4,
+            "away": 2,
+            "probability": 0.036031
+          }
+        ],
+        "matrix": [
+          [
+            0,
+            0.004865,
+            0.007011,
+            0.007752,
+            0.006428,
+            0.004264,
+            0.002357,
+            0.001117
+          ],
+          [
+            0.004905,
+            0,
+            0.030554,
+            0.025955,
+            0.021522,
+            0.014277,
+            0.007892,
+            0.00374
+          ],
+          [
+            0.007145,
+            0.030776,
+            0,
+            0.063103,
+            0.036031,
+            0.023902,
+            0.013213,
+            0.006261
+          ],
+          [
+            0.007974,
+            0.02645,
+            0.063515,
+            0,
+            0.064462,
+            0.026677,
+            0.014747,
+            0.006988
+          ],
+          [
+            0.006675,
+            0.02214,
+            0.036717,
+            0.064843,
+            0,
+            0.039161,
+            0.012344,
+            0.005849
+          ],
+          [
+            0.00447,
+            0.014826,
+            0.024588,
+            0.027185,
+            0.039372,
+            0,
+            0.015743,
+            0.003917
+          ],
+          [
+            0.002494,
+            0.008274,
+            0.013721,
+            0.01517,
+            0.012579,
+            0.015821,
+            0,
+            0.004492
+          ],
+          [
+            0.001193,
+            0.003957,
+            0.006563,
+            0.007256,
+            0.006017,
+            0.003991,
+            0.004513,
+            0
+          ]
+        ],
+        "prior_weight": 0.37
+      },
+      "model_version": "nhl-poisson-1.0",
+      "market_snapshot": null,
+      "challenger": {
+        "version": "nhl-context-shadow-1.0",
+        "mode": "shadow-only",
+        "observed_at": "2026-12-11T07:20:15.387472+00:00",
+        "p_home": 0.469664,
+        "home_goals": 3.309,
+        "away_goals": 3.447,
+        "ot_home_probability": 0.438961,
+        "adjustments": {
+          "home": {
+            "shots": -0.0572,
+            "special_teams": 0.0488,
+            "opponent_goalie": 0.0,
+            "goalie_sample": null
+          },
+          "away": {
+            "shots": -0.0153,
+            "special_teams": 0.1139,
+            "opponent_goalie": 0.0,
+            "goalie_sample": null
+          }
+        },
+        "missing": [
+          "away: confirmed goalie sample unavailable",
+          "home: confirmed goalie sample unavailable"
+        ],
+        "note": "Prospective experiment, not validated confidence; production picks are unchanged."
+      },
+      "result": null,
+      "nhl_game_id": "2026020575"
     }
   ],
   "note": "Uncalibrated baseline. Game-winner accuracy includes forecasts you did not bet; it is not wager ROI."
