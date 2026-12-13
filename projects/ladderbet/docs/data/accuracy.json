@@ -1,85 +1,85 @@
 {
  "schema": 1,
- "generated_at": "2026-12-13T09:16:12.516521+00:00",
+ "generated_at": "2026-12-13T17:15:46.819710+00:00",
  "label": "Ladder screened-option accuracy",
  "method": "Every screened option is saved before the event, whether or not you choose it. Probabilities here are de-vigged market estimates, not an independent sports model. First pre-event snapshot, frozen line and price. All model picks, including PASS/AVOID and unstaked picks. One preferred side per event/market in pick statistics; the complete priced-side audit is separate. One hypothetical unit per pick; no actual wagers are created. Missing results remain pending.",
  "overall": {
   "logged": 826,
-  "wins": 286,
+  "wins": 287,
   "losses": 155,
   "pushes": 1,
   "voids": 0,
-  "settled": 442,
-  "pending": 384,
-  "win_rate": 0.6485260770975056,
-  "units": -0.207,
-  "roi": -0.00046846832579185393,
-  "brier": 0.22892
+  "settled": 443,
+  "pending": 383,
+  "win_rate": 0.6493212669683258,
+  "units": 0.418,
+  "roi": 0.0009434243792325069,
+  "brier": 0.22878
  },
  "all_calls": {
   "logged": 826,
-  "wins": 286,
+  "wins": 287,
   "losses": 155,
   "pushes": 1,
   "voids": 0,
-  "settled": 442,
-  "pending": 384,
-  "win_rate": 0.6485260770975056,
-  "units": -0.207,
-  "roi": -0.00046846832579185393,
-  "brier": 0.22892
+  "settled": 443,
+  "pending": 383,
+  "win_rate": 0.6493212669683258,
+  "units": 0.418,
+  "roi": 0.0009434243792325069,
+  "brier": 0.22878
  },
  "by_tier": {
   "SCREENED": {
    "logged": 826,
-   "wins": 286,
+   "wins": 287,
    "losses": 155,
    "pushes": 1,
    "voids": 0,
-   "settled": 442,
-   "pending": 384,
-   "win_rate": 0.6485260770975056,
-   "units": -0.207,
-   "roi": -0.00046846832579185393,
-   "brier": 0.22892
+   "settled": 443,
+   "pending": 383,
+   "win_rate": 0.6493212669683258,
+   "units": 0.418,
+   "roi": 0.0009434243792325069,
+   "brier": 0.22878
   }
  },
  "by_market": {
   "ML": {
    "logged": 826,
-   "wins": 286,
+   "wins": 287,
    "losses": 155,
    "pushes": 1,
    "voids": 0,
-   "settled": 442,
-   "pending": 384,
-   "win_rate": 0.6485260770975056,
-   "units": -0.207,
-   "roi": -0.00046846832579185393,
-   "brier": 0.22892
+   "settled": 443,
+   "pending": 383,
+   "win_rate": 0.6493212669683258,
+   "units": 0.418,
+   "roi": 0.0009434243792325069,
+   "brier": 0.22878
   }
  },
  "by_version": {
   "2026-09-06-ev2": {
    "logged": 826,
-   "wins": 286,
+   "wins": 287,
    "losses": 155,
    "pushes": 1,
    "voids": 0,
-   "settled": 442,
-   "pending": 384,
-   "win_rate": 0.6485260770975056,
-   "units": -0.207,
-   "roi": -0.00046846832579185393,
-   "brier": 0.22892
+   "settled": 443,
+   "pending": 383,
+   "win_rate": 0.6493212669683258,
+   "units": 0.418,
+   "roi": 0.0009434243792325069,
+   "brier": 0.22878
   }
  },
  "calibration": [
   {
    "bucket": "50\u201360%",
-   "n": 158,
-   "predicted": 0.58733,
-   "actual": 0.59494
+   "n": 159,
+   "predicted": 0.58736,
+   "actual": 0.59748
   },
   {
    "bucket": "60\u201370%",
@@ -351,8 +351,13 @@
    "selected": true,
    "id": "call:epl:401878746::ML:home",
    "captured_at": "2026-12-11T17:17:30.351751+00:00",
-   "result": "Pending",
-   "version": "2026-09-06-ev2"
+   "result": "Win",
+   "version": "2026-09-06-ev2",
+   "units": 0.625,
+   "actual": null,
+   "final_home": 4.0,
+   "final_away": 1.0,
+   "graded_at": "2026-12-13T17:15:46.810379+00:00"
   },
   {
    "kind": "call",
