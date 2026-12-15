@@ -1,77 +1,77 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T19:49:21.643426+00:00",
+ "generated_at": "2026-12-15T11:24:23.499228+00:00",
  "label": "Ladder screened-option accuracy",
  "method": "Every screened option is saved before the event, whether or not you choose it. Probabilities here are de-vigged market estimates, not an independent sports model. First pre-event snapshot, frozen line and price. All model picks, including PASS/AVOID and unstaked picks. One preferred side per event/market in pick statistics; the complete priced-side audit is separate. One hypothetical unit per pick; no actual wagers are created. Missing results remain pending.",
  "overall": {
-  "logged": 838,
+  "logged": 840,
   "wins": 292,
-  "losses": 158,
+  "losses": 159,
   "pushes": 1,
   "voids": 0,
-  "settled": 451,
-  "pending": 387,
-  "win_rate": 0.6488888888888888,
-  "units": -0.018,
-  "roi": -3.941241685143998e-05,
-  "brier": 0.22853
+  "settled": 452,
+  "pending": 388,
+  "win_rate": 0.647450110864745,
+  "units": -1.018,
+  "roi": -0.00225171460176991,
+  "brier": 0.22885
  },
  "all_calls": {
-  "logged": 838,
+  "logged": 840,
   "wins": 292,
-  "losses": 158,
+  "losses": 159,
   "pushes": 1,
   "voids": 0,
-  "settled": 451,
-  "pending": 387,
-  "win_rate": 0.6488888888888888,
-  "units": -0.018,
-  "roi": -3.941241685143998e-05,
-  "brier": 0.22853
+  "settled": 452,
+  "pending": 388,
+  "win_rate": 0.647450110864745,
+  "units": -1.018,
+  "roi": -0.00225171460176991,
+  "brier": 0.22885
  },
  "by_tier": {
   "SCREENED": {
-   "logged": 838,
+   "logged": 840,
    "wins": 292,
-   "losses": 158,
+   "losses": 159,
    "pushes": 1,
    "voids": 0,
-   "settled": 451,
-   "pending": 387,
-   "win_rate": 0.6488888888888888,
-   "units": -0.018,
-   "roi": -3.941241685143998e-05,
-   "brier": 0.22853
+   "settled": 452,
+   "pending": 388,
+   "win_rate": 0.647450110864745,
+   "units": -1.018,
+   "roi": -0.00225171460176991,
+   "brier": 0.22885
   }
  },
  "by_market": {
   "ML": {
-   "logged": 838,
+   "logged": 840,
    "wins": 292,
-   "losses": 158,
+   "losses": 159,
    "pushes": 1,
    "voids": 0,
-   "settled": 451,
-   "pending": 387,
-   "win_rate": 0.6488888888888888,
-   "units": -0.018,
-   "roi": -3.941241685143998e-05,
-   "brier": 0.22853
+   "settled": 452,
+   "pending": 388,
+   "win_rate": 0.647450110864745,
+   "units": -1.018,
+   "roi": -0.00225171460176991,
+   "brier": 0.22885
   }
  },
  "by_version": {
   "2026-09-06-ev2": {
-   "logged": 838,
+   "logged": 840,
    "wins": 292,
-   "losses": 158,
+   "losses": 159,
    "pushes": 1,
    "voids": 0,
-   "settled": 451,
-   "pending": 387,
-   "win_rate": 0.6488888888888888,
-   "units": -0.018,
-   "roi": -3.941241685143998e-05,
-   "brier": 0.22853
+   "settled": 452,
+   "pending": 388,
+   "win_rate": 0.647450110864745,
+   "units": -1.018,
+   "roi": -0.00225171460176991,
+   "brier": 0.22885
   }
  },
  "calibration": [
@@ -83,9 +83,9 @@
   },
   {
    "bucket": "60\u201370%",
-   "n": 288,
-   "predicted": 0.64136,
-   "actual": 0.68056
+   "n": 289,
+   "predicted": 0.64125,
+   "actual": 0.6782
   }
  ],
  "games": {
@@ -125,6 +125,27 @@
  "records": [
   {
    "kind": "call",
+   "league": "ncaaf",
+   "event_id": "401932016",
+   "start": "2026-12-17T00:30Z",
+   "matchup": "South Alabama Jaguars @ Fresno State Bulldogs",
+   "pick": "Fresno State Bulldogs",
+   "market": "ML",
+   "side": "home",
+   "price": -192.0,
+   "probability": 0.6309,
+   "tier": "SCREENED",
+   "edge": 0,
+   "book": "DraftKings",
+   "three_way": false,
+   "selected": true,
+   "id": "call:ncaaf:401932016::ML:home",
+   "captured_at": "2026-12-15T11:23:58.085554+00:00",
+   "result": "Pending",
+   "version": "2026-09-06-ev2"
+  },
+  {
+   "kind": "call",
    "league": "nhl",
    "event_id": "401892939",
    "start": "2026-12-16T01:00Z",
@@ -162,6 +183,27 @@
    "selected": true,
    "id": "call:nhl:401892938::ML:home",
    "captured_at": "2026-12-14T19:49:03.482433+00:00",
+   "result": "Pending",
+   "version": "2026-09-06-ev2"
+  },
+  {
+   "kind": "call",
+   "league": "nba",
+   "event_id": "401910115",
+   "start": "2026-12-16T01:00Z",
+   "matchup": "San Antonio Spurs @ Cleveland Cavaliers",
+   "pick": "San Antonio Spurs",
+   "market": "ML",
+   "side": "away",
+   "price": -194.0,
+   "probability": 0.6335,
+   "tier": "SCREENED",
+   "edge": 0,
+   "book": "DraftKings",
+   "three_way": false,
+   "selected": true,
+   "id": "call:nba:401910115::ML:away",
+   "captured_at": "2026-12-15T11:23:58.085554+00:00",
    "result": "Pending",
    "version": "2026-09-06-ev2"
   },
@@ -351,8 +393,13 @@
    "selected": true,
    "id": "call:nhl:401892926::ML:home",
    "captured_at": "2026-12-13T23:11:02.594763+00:00",
-   "result": "Pending",
-   "version": "2026-09-06-ev2"
+   "result": "Loss",
+   "version": "2026-09-06-ev2",
+   "units": -1,
+   "actual": null,
+   "final_home": 3.0,
+   "final_away": 4.0,
+   "graded_at": "2026-12-15T11:24:23.490414+00:00"
   },
   {
    "kind": "call",
