@@ -34,6 +34,13 @@
   if(mode==='changed'){state.rows=marketRows;state.displayRows=marketRows.filter(r=>signature(r)!==priorVisit[ident(r)]?.value).map(r=>({...r,bettable:true}));}
   if(!state.failed){for(const r of marketRows)seenVisit[ident(r)]={value:signature(r),start:r.start};for(const k in seenVisit)if(Date.parse(seenVisit[k].start)<=now)delete seenVisit[k];try{localStorage.setItem(visitKey,JSON.stringify(seenVisit))}catch{}}
   const pin=$('#qualified-preview');if(pin)pin.textContent=qualified.length?'Qualified shortlist: '+[...new Map(qualified.slice().reverse().map(r=>[r.game_id,r])).values()].sort((a,b)=>qualified.indexOf(a)-qualified.indexOf(b)).slice(0,3).map(r=>r.pick+' '+odd(r.price)+' at '+r.book+' · $5').join(' / '):'No qualified singles in this view. Choose Priced research only to explore current offers.';
+  if(pin && selected.sport==='ncaab'){
+   const used=new Set(),top=qualified.filter(r=>!used.has(r.game_id)&&used.add(r.game_id)).slice(0,10);
+   pin.replaceChildren();
+   const heading=document.createElement('strong');heading.textContent='Top 10 NCAAB picks · '+top.length+' qualified';pin.append(heading);
+   if(top.length){const list=document.createElement('ol');for(const r of top){const item=document.createElement('li');item.textContent=r.matchup+' · '+r.pick+' · '+odd(r.price)+' at '+r.book;list.append(item);}pin.append(list);}
+   else pin.append(document.createTextNode(' — No qualified singles at current verified prices.'));
+  }
   const byGame=new Map(games.map(g=>[g.id,g]));
   const supported=g=>g.forecast_available&&Number.isFinite(g.p_home)&&g.p_home>0&&g.p_home<1&&window.BetValue.fresh(g.publication_at,now,['ncaab','ncaaf'].includes(g.sport)?4:6);
   const gaps=games.filter(g=>!supported(g));
