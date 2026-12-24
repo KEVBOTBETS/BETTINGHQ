@@ -13,7 +13,8 @@
    &&(q.price_kind!=='model-fair'||(q.sport==='NHL'&&q.market==='Anytime goal'||q.sport==='NBA'&&q.model_version==='nba-milestones-v1'&&q.samples>=10)&&num(q.model_prob)>0&&num(q.model_prob)<1)
    &&(['ML','Anytime goal'].includes(q.market)||num(q.line)!==null)
    &&fresh(q.observed_at,now,q.price_kind==='model-fair'?6:1.5)&&!q.reference_only
-   &&!['out','inactive','questionable','doubtful','injured reserve','suspended'].includes(String(q.status||'').toLowerCase())&&!q.shadow?.questionable
+   &&!q.unavailable&&!q.held&&q.roster_verified!==false&&!q.shadow?.questionable
+   &&![q.status,q.injury_status,q.availability?.status,typeof q.availability==='string'?q.availability:''].some(v=>/\b(out|inactive|questionable|doubtful|injured|suspended|scratched|IR|GTD)\b|day.to.day/i.test(v||''))
    &&(!q.quote_status||q.quote_status==='observed')
    &&(q.price_kind==='model-fair'||!q.price_source||q.price_source!=='model');
  }

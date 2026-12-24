@@ -63,7 +63,7 @@ def build(root=ROOT,now=None,staged=None):
     selection_line=number(r.get('line'))
     if sport in ('nfl','ncaaf','mlb') and r.get('market')=='ATS' and r.get('side')=='away' and selection_line is not None:selection_line=-selection_line
     record={'market':r.get('market'),'side':r.get('side'),'line':selection_line,'pick':r.get('pick') or r.get('selection'),'price':price,'book':book,'observed_at':stamp,
-     'probability':number(r.get('model_prob',r.get('p_final'))),'push_prob':number(r.get('push_prob')) or 0,'edge':number(r.get('edge')),'tier':r.get('tier'),'qualified':bool(passed),'fresh':bool(quote_fresh and valid and fresh),
+     'probability':number(r.get('model_prob',r.get('p_final'))),'push_prob':number(r.get('push_prob')) or 0,'edge':number(r.get('edge')),'tier':r.get('tier'),'qualified':bool(passed),'held':bool(r.get('held') or r.get('filtered') or r.get('validation_policy',{}).get('paused')),'fresh':bool(quote_fresh and valid and fresh),
      'reasons':r.get('reasons') or [r.get('value_reason') or r.get('filtered') or ('Source model has not qualified this selection' if not passed else 'Source model qualified; confirm current book offer')],'model_version':r.get('model_version') or version}
     observed.append(record)
     if valid and quote_fresh:book_set.add(book)
@@ -84,6 +84,10 @@ def build(root=ROOT,now=None,staged=None):
    if sport in ('nfl','ncaaf','nba','ncaab') and fresh and not g.get('source_stale') and projection.get('ratings_known') is True:
     ph,pa,pt=[number(projection.get(k)) for k in ('proj_home_pts','proj_away_pts','proj_total')]
     if ph is not None and pa is not None and pt is not None and min(ph,pa,pt)>=0:score_projection={'home':ph,'away':pa,'total':pt,'basis':'Published source model scores; not bookmaker totals','observed_at':publication}
+   if sport=='nhl' and fresh and not g.get('source_stale') and projection.get('ratings_known') is True:
+    ph,pa,pt=[number(projection.get(k)) for k in ('home_goals','away_goals','total')]
+    if None not in (ph,pa,pt) and min(ph,pa,pt)>=0:
+     score_projection={'home':ph,'away':pa,'total':pt,'basis':'Model goal means; full game total includes overtime adjustment','observed_at':publication}
    ready=p is not None and fresh and not g.get('source_stale')
    priced+=bool(any(r['fresh'] for r in observed));qualified+=bool(any(r['qualified'] for r in observed));forecasts+=bool(ready)
    for r in observed:
@@ -99,7 +103,7 @@ def build(root=ROOT,now=None,staged=None):
    news=[{'title':n.get('headline') or n.get('title'),'url':n.get('url') or (n.get('links') or {}).get('web',{}).get('href'),'published_at':n.get('published') or n.get('published_at')} for n in news if isinstance(n,dict)] if isinstance(news,list) else []
    news=[n for n in news if n['title'] and str(n['url']).startswith('https://')][:5]
    context={k:g[k] for k in ['venue','broadcast','home_goalie','away_goalie','nhl_game_id'] if k in g}
-   if sport in ('ncaab','ncaaf','nfl') and ready:
+   if sport in ('ncaab','ncaaf','nfl','nba') and ready:
     from statistics import median
     pairs={}
     for q in observed:

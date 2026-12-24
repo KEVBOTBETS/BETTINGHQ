@@ -3,6 +3,7 @@
 (() => {
   "use strict";
   const configs = {
+    "bet-review":{title:"Bet Review",description:"Compare your line, projected score and risk limit. Browse same-game drafts.",url:"bet-review.html"},
     "daily-tickets":{title:"Daily ticket builder",description:"Performance-led singles, $5–$20 planning stakes, clear prices and a daily risk budget.",url:"daily-tickets.html"},
     "nba-stats":{title:"NBA player stats",description:"Daily starter and rotation stat outlooks, team and position filters, sortable predictions.",url:"nba-stats.html"},
     "nhl-stats":{title:"NHL player stats",description:"Daily skater and starting-goalie stat outlooks, with availability and saved pregame history.",url:"nhl-stats.html"},

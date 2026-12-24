@@ -201,7 +201,16 @@ def build() -> dict[str, Any]:
         injuries,
         grader.calibration(),
     )
-    parlays = build_parlays(legs, settings)
+    # Never let a price-only row qualify a player for an automated parlay.
+    active = {(str(p.event_id), p.team, p.player) for p in projections
+              if getattr(p, "roster_verified", False)
+              and (getattr(p, "current_season_samples", 0) or 0) >= 3
+              and str(getattr(p, "injury_status", "") or "").strip().lower() in ("", "active", "healthy")}
+    eligible = [l for l in legs if not l.get("held") and not l.get("reference_only")
+                and l.get("quote_status") in (None, "observed")
+                and str(l.get("status") or "").strip().lower() in ("", "healthy", "active")
+                and (str(l.get("event_id")), l.get("team"), l.get("player")) in active]
+    parlays = build_parlays(eligible, settings)
     # Every published leg is frozen, including unpriced research. Projections
     # and actual priced calls retain separate error/return metrics.
     grader.snapshot(legs)

@@ -1,0 +1,28 @@
+const assert=require('node:assert/strict');
+global.BetValue=require('../value-core.js');
+global.KevDailyTickets=require('../daily-tickets-core.js');
+require('../review-core.js');
+require('../market-fallback.js');
+const n=Date.parse('2026-12-24T18:00:00Z'),at=new Date(n).toISOString(),start=new Date(n+3600000).toISOString();
+const g={sport:'nfl',event_id:'42',id:'nfl|42',season:2026,home:'B',away:'A',start,publication_at:at,p_home:.65,forecast_available:true,
+ selections:[{market:'ML',side:'home',pick:'B ML',qualified:true,book:'Book',observed_at:at,price:-110,probability:.65,push_prob:.02,fresh:true,model_version:'v'}]};
+const h={generated_at:at,cohorts:[{sport:'nfl',season:2026,market:'ML',version:'v',preferred:{n:50,priced:50,dates:20,roi:.07}}]};
+const b={market:'ML',side:'home',price:-110,bank:9000,cap:50};
+const a=Review.assess(g,h,b,n);
+assert.equal(a.amount,50);
+assert.equal(a.win+a.loss+a.push,1);
+assert.equal(a.win,.65*.98);
+for(const cap of [15,20,25])assert.equal(Review.assess(g,h,{...b,cap},n).amount,cap);
+for(const change of [{bank:100},{price:-115},{side:'away'},{market:'ATS',line:-3}])assert.equal(Review.assess(g,h,{...b,...change},n).amount,0);
+assert.equal(Review.assess(g,h,b,n+3600000).amount,0);
+assert.equal(Review.assess({...g,publication_at:'2020-01-01T00:00Z'},h,b,n).amount,0);
+const r={team:'A',opponent:'B',player:'Test',player_id:'1',start,event_id:'42',samples:8,role_checked_at:at,last_played_at:at,availability:'Active',role_eligible:true,role:'Expected starter'};
+const leg={player:'Test',team:'A',sport:'NFL',event_id:'42',start_time:start,price_source:'book',price_american:-110,updated_at:at,model_prob:.60,samples:6,book:'Book',pick:'Test over'};
+assert.equal(Review.players(g,[r],[leg],n).length,1);
+for(const change of [{role_eligible:false},{availability:'Questionable'},{team:'C'},{event_id:'41'},{unavailable:true}])assert.equal(Review.players(g,[{...r,...change}],[leg],n).length,0);
+const c={status:{type:{state:'pre'}},competitors:[{homeAway:'home',team:{abbreviation:'B'}},{homeAway:'away',team:{abbreviation:'A'}}],odds:[{provider:{name:'DraftKings'},moneyline:{home:{close:{odds:'-120'}},away:{close:{odds:'+100'}}}}]};
+const body={events:[{id:'42',date:start,competitions:[c]}]};
+assert.equal(PublicLines.parse(g,body,at,n).length,2);
+assert.equal(PublicLines.parse({...g,home:'C'},body,at,n).length,0);
+assert.equal(PublicLines.parse(g,body,at,n+1000000).length,0);
+c.status.type.state='in';assert.equal(PublicLines.parse(g,body,at,n).length,0);
