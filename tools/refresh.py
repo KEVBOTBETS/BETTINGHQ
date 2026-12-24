@@ -80,4 +80,8 @@ for sport, feed in health.get('feeds',{}).items():
     if feed.get('warnings'):print(f'::warning::{sport.upper()}: '+ '; '.join(feed['warnings']))
 if os.environ.get('GITHUB_STEP_SUMMARY'):
     with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as report:report.write('\n'.join(summary)+'\n')
+try:
+    subprocess.run([sys.executable,'tools/period_history.py'],cwd=ROOT,check=True,timeout=210)
+except (subprocess.CalledProcessError,subprocess.TimeoutExpired):
+    print('::warning::Bet Review period scores unavailable; retaining previous dated samples.')
 subprocess.run([sys.executable,'tools/build_site.py'],cwd=ROOT,check=True)

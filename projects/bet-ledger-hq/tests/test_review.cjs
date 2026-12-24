@@ -30,3 +30,38 @@ const report={timestamp:at,injuries:[{injuries:[{athlete:{displayName:'D. Smith 
 assert.equal(PublicLines.injuryScreen(report,n)({player:'D Smith'}),false);
 assert.equal(PublicLines.injuryScreen(report,n)({player:'B Smith'}),true);
 assert.throws(()=>PublicLines.injuryScreen(report,n+7200001));
+
+require('../period-review.js');
+const P=PeriodReview;
+function samples(sport){
+ const rows=Array.from({length:36},(_,i)=>{
+  const scores=x=>sport==='nhl'?[x,2,0]:sport==='ncaab'?[x,44]:[x,7,28,21];
+  return [String(i),'A',scores(i%3),'B',scores(1)];
+ });
+ return {periods:{[sport]:{'2026-12-22':rows,'2026-12-25':[['new','A',[50,50],'B',[60,60]]]}}};
+}
+const checkPeriod=(sport,market,side,line,change={})=>P.assess({...g,sport,forecast_available:false,...change},samples(sport),{...b,market,side,line},n);
+const near=(x,y)=>assert.ok(Math.abs(x-y)<1e-8,x+' vs '+y);
+const tie=checkPeriod('nhl','P1_RESULT','tie');
+const zero=checkPeriod('nhl','P1_ATS','home',0);
+near(tie.win,zero.push);
+near(tie.push,0);
+near(zero.win+zero.loss+zero.push,1);
+near(checkPeriod('nhl','P1_ATS','home',.5).win,zero.win+tie.win);
+near(checkPeriod('nhl','P1_ATS','home',-.5).win,zero.win);
+near(checkPeriod('nhl','P1_HOME','under',.5).win,Math.exp(-1));
+near(checkPeriod('nhl','P1_TOTAL','under',.5).win,Math.exp(-2));
+assert.equal(zero.amount,0);
+for(const sport of ['nba','nfl','ncaaf','ncaab']){
+ const extra=sport==='ncaab'?0:7;
+ const over=checkPeriod(sport,'H1_TOTAL','over',2+2*extra);
+ near(over.projection.away,1+extra);
+ near(over.win,1/3);near(over.loss,1/3);near(over.push,1/3);
+ near(checkPeriod(sport,'H1_AWAY','under',1.5+extra).win,2/3);
+ near(checkPeriod(sport,'H1_ATS','away',-.5).win,1/3);
+ assert.equal(over.amount,0);
+ if(extra)near(checkPeriod(sport,'Q1_TOTAL','over',2.5).win,1/3);
+}
+for(const args of [['nhl','H1_TOTAL','over',1],['ncaab','Q1_TOTAL','over',1],['nba','H1_TOTAL','over',-1],['nhl','P1_ATS','home',-.25],['nhl','P1_ATS','home',0,{start:at}],['nhl','P1_ATS','home',0,{publication_at:'2026-12-22T00:00Z'}],['nhl','P1_ATS','home',0,{home:'Unknown'}]]){
+ assert.ok(checkPeriod(...args).error);
+}

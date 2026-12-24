@@ -1,6 +1,6 @@
 (()=>{
 'use strict';
-const $=id=>document.getElementById(id), C=KevDailyTickets,V=BetValue,R=Review;
+const $=id=>document.getElementById(id), C=KevDailyTickets,V=BetValue,R=Review,P=PeriodReview;
 const esc=v=>String(v??'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'})[c]);
 const pct=p=>(100*p).toFixed(1)+'%', odds=x=>x>0?'+'+x:String(x);
 const time=x=>new Date(x).toLocaleTimeString('en-CA',{hour:'numeric',minute:'2-digit',timeZone:'America/Toronto'});
@@ -23,10 +23,21 @@ function fallback(){
 }
 const game=()=>slate().find(g=>g.id===$('game').value);
 menu('sport',R.leagues.map(s=>[s,s.toUpperCase()]));
+const fullMarkets=[...$('market').options].map(o=>[o.value,o.text]);
+function assess(g,h,v,n){
+ return P.period(v.market)?P.assess(g,h,v,n):R.assess(g,h,v,n);
+}
 function reset(){
- const g=game(),m=$('market').value;
- menu('side',m==='TOTAL'?[['over','Over'],['under','Under']]:g?[['away',g.away],['home',g.home]]:[]);
- $('lineBox').hidden=m==='ML';$('line').value='';$('price').value='';checked=false;
+ const g=game();
+ menu('market',[...fullMarkets,...P.markets(sport(),g)],$('market').value);
+ const m=$('market').value;
+ const sides=g?[['away',g.away],['home',g.home]]:[];
+ if(m.endsWith('_RESULT'))sides.push(['tie','Tie']);
+ menu('side',P.total(m)?[['over','Over'],['under','Under']]:sides);
+ $('lineBox').hidden=P.noLine(m);
+ $('line').placeholder=P.total(m)?(sport()==='nhl'?'e.g. 1.5':'Enter total'):(sport()==='nhl'?'e.g. +0.5':'e.g. -3.5');
+ $('hint').textContent=(P.total(m)?'Use the total for the teams shown in the market.':m.endsWith('_RESULT')?'Tie is a separate selection. A tie loses for either team.':m==='ML'?'Choose the team to win.':'Enter the signed line for the selected team. A push returns your stake.')+(P.period(m)?' Enter your sportsbook price. Research only.':' Changing the market clears the old price.');
+ $('line').value='';$('price').value='';checked=false;
 }
 function match(keep){
  const id=$('game').value;
@@ -37,6 +48,13 @@ function dates(keep){
  const today=C.day(Date.now()),old=day(),ds=[...new Set([today,...upcoming().map(g=>C.day(g.start))])];
  menu('day',ds.map(d=>[d,d===today?'Today':d]),keep?old:upcoming().length?C.day(upcoming()[0].start):today);
  match(keep);
+}
+function projection(g,a,m){
+ if(!P.period(m))return R.live(g,Date.now())?score(g):'';
+ if(!a.projection)return '';
+ const {away,home,title}=a.projection,margin=home-away;
+ const spread=Math.abs(margin)<.05?'Even':esc(margin>0?g.home:g.away)+' −'+Math.abs(margin).toFixed(1);
+ return '<div class="grid"><div><small>'+title+' projection</small><strong class="num">'+esc(g.away)+' '+away.toFixed(1)+' · '+esc(g.home)+' '+home.toFixed(1)+'</strong></div><div><small>Combined total</small><strong class="num">'+(away+home).toFixed(1)+'</strong></div><div><small>Model spread</small><strong class="num">'+spread+'</strong></div></div>';
 }
 function score(g){
  const s=g.score_projection;
@@ -50,24 +68,32 @@ const verdict=a=>a.amount?'go':'pass';
 const badge=a=>'<span class="verdict">'+(a.amount?'✓ GO':'× PASS')+'</span>';
 function name(g,v){
  const team=g[v.side];
+ if(P.period(v.market)){
+  const label=P.markets(g.sport,g).find(([m])=>m===v.market)[1];
+  const side=P.total(v.market)?v.side:v.side==='tie'?'Tie':team;
+  return label+' · '+side+(P.noLine(v.market)?'':' '+(P.total(v.market)?v.line:odds(v.line)))+' at '+odds(v.price);
+ }
  return (v.market==='TOTAL'?v.side+' '+v.line:team+(v.market==='ML'?' ML':' '+odds(v.line)))+' at '+odds(v.price);
 }
 function compare(n){
  $('compare').hidden=!picks.length;
  $('saved').innerHTML=picks.map(({id,start,label,matchup,selection},i)=>{
   const g=data.games?.find(x=>x.id===id&&x.start===start);
-  const a=R.assess(g,history,{...selection,bank:values().bank,cap:values().cap},n);
+  const a=assess(g,history,{...selection,bank:values().bank,cap:values().cap},n);
   return '<article class="'+verdict(a)+'"><div class="line">'+badge(a)+'<b>Max $'+a.amount+'</b></div><small>'+esc(matchup)+'</small><h2>'+esc(label)+'</h2>'+
    (a.error?'':'<p>Win '+pct(a.win)+' · Loss '+pct(a.loss)+' · Push '+pct(a.push)+'</p>')+
-   '<p>'+esc(a.error||a.reason)+'</p>'+(R.live(g,n)?score(g):'')+'<button data-drop="'+i+'">Remove</button></article>';
+   '<p>'+esc(a.error||a.reason)+'</p>'+projection(g,a,selection.market)+'<button data-drop="'+i+'">Remove</button></article>';
  }).join('');
 }
 function result(g,n){
  $('result').className=checked?'pass':'';
- if(!R.live(g,n))return '<h2 class="verdict">× PASS · $0 maximum</h2><p>'+(!g?'No upcoming matchup selected.':esc(g.forecast_available?'The model has expired.':g.decision?.why||'Forecast unavailable.'))+'</p>';
- let out=score(g);
+ const partial=P.period($('market').value);
+ if(!g||(!partial&&!R.live(g,n)))return '<h2 class="verdict">× PASS · $0 maximum</h2><p>'+(!g?'No upcoming matchup selected.':esc(g.forecast_available?'The model has expired.':g.decision?.why||'Forecast unavailable.'))+'</p>';
+ if(partial&&!checked)return '<p>Enter the selection above and choose Review &amp; compare for a period estimate. Full-game prices below switch markets.</p>';
+ let out=partial?'':score(g);
  if(!checked)return out+'<p>Choose a line below or enter your own odds.</p>';
- const a=R.assess(g,history,values(),n);
+ const a=assess(g,history,values(),n);
+ if(partial)out=projection(g,a,values().market);
  $('result').className=verdict(a);
  if(a.error)return badge(a)+out+'<p class="warn">'+esc(a.error)+' · $0 maximum</p>';
  const title=a.win>a.loss?'Leans win':a.loss>a.win?'Leans loss':'Even';
@@ -134,9 +160,9 @@ async function refresh(){
  if(loading)return;loading=true;$('refresh').disabled=true;
  const keep=!!data.generated_at;
  try{
-  const [sys,h]=await Promise.all([get('data/system.json'),get('data/daily-performance.json').catch(()=>({}))]);
+  const [sys,h,periods]=await Promise.all([get('data/system.json'),get('data/daily-performance.json').catch(()=>({})),get('data/spreads/periods.json').catch(()=>({}))]);
   if(!Array.isArray(sys.games)||!Number.isFinite(Date.parse(sys.generated_at)))throw Error();
-  data=sys;history=h;failed=false;
+  data=sys;history={...h,periods};failed=false;
  }catch{data={};history={};failed=true;}
  fallbackKey='';dates(keep);loading=false;$('refresh').disabled=false;loadExtra();
 }
@@ -149,8 +175,8 @@ $('side').onchange=()=>{$('price').value='';$('line').value='';checked=false;ren
 for(const id of ['line','price','cap','bank'])$(id).oninput=()=>{checked=false;render()};
 $('check').onclick=()=>{
  const g=game(),v=values();checked=true;
- if(g&&Number.isSafeInteger(v.price)&&V.decimal(v.price)&&(v.market==='ML'||Number.isInteger(v.line*2)&&(v.market!=='TOTAL'||v.line>0))){
-  picks=picks.filter(x=>x.id!==g.id||x.selection.market!==v.market||x.selection.side!==v.side||v.market!=='ML'&&x.selection.line!==v.line);
+ if(g&&Number.isSafeInteger(v.price)&&V.decimal(v.price)&&(P.noLine(v.market)||Number.isInteger(v.line*2)&&(!P.total(v.market)||v.line>0))){
+  picks=picks.filter(x=>x.id!==g.id||x.selection.market!==v.market||x.selection.side!==v.side||!P.noLine(v.market)&&x.selection.line!==v.line);
   picks.unshift({id:g.id,start:g.start,label:name(g,v),matchup:g.sport.toUpperCase()+' · '+g.matchup+' · '+day(),selection:{market:v.market,side:v.side,price:v.price,line:v.line}});
  }
  render();$('result').scrollIntoView({block:'nearest'});
