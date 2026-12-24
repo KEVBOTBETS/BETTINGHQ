@@ -69,7 +69,7 @@ const parlays = {
   ],
 };
 const meta = {
-  generated_at: start,
+  generated_at: new Date(Date.parse(start) - 3600000).toISOString(),
   counts: {legs: legs.length, parlays: parlays.tickets.length, book_priced_legs: 0, legs_on_book_lines: legs.length, projections: 40},
   odds_feed: {line_source: 'DraftKings lines via ESPN', quota: {}, window: {NFL: {hours_to_kickoff: 12, inside_window: true, window_hours: 36}}},
   estimated_prices: true, source_by_sport: {NFL: {source: 'ESPN public statistics', projections: 40, errors: []}},
@@ -94,6 +94,8 @@ try {
   for (const width of [390, 1440]) {
     const context = await browser.newContext({viewport: {width, height: 900}, serviceWorkers: 'block'});
     const page = await context.newPage();
+    // Keep the pregame fixture open regardless of the calendar on the runner.
+    await page.clock.setFixedTime(new Date(Date.parse(start) - 3600000));
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     await page.route('https://**/*', route => route.abort());
@@ -102,7 +104,7 @@ try {
     await page.route('**/data/meta.json*', route => route.fulfill({contentType: 'application/json', body: JSON.stringify(meta)}));
     const nflGames=[{game_id:'401',date:start,week:4,season_type:2,away:'BUF',home:'HOU',away_name:'Buffalo Bills',home_name:'Houston Texans'}, {game_id:'499',date:start,week:4,season_type:2,away:'KC',home:'DEN'}, {game_id:'500',date:'2027-01-01T18:00Z',week:5,season_type:2,away:'DAL',home:'NYG'}];
     await page.route('**/nfl-edge-lab/data/games.json*',route=>route.fulfill({contentType:'application/json',body:JSON.stringify(nflGames)}));
-    await page.route('**/nfl-edge-lab/data/meta.json*',route=>route.fulfill({contentType:'application/json',body:JSON.stringify({season:2026,current_week:{season_type:2,week:4},generated_at:new Date().toISOString()})}));
+    await page.route('**/nfl-edge-lab/data/meta.json*',route=>route.fulfill({contentType:'application/json',body:JSON.stringify({season:2026,current_week:{season_type:2,week:4},generated_at:new Date(Date.parse(start) - 3600000).toISOString()})}));
     const archive={schema:1,generated_at:'2026-12-21T12:00:00Z',records:parlays.tickets.map(t=>({...t,captured_at:'2026-12-19T12:00:00Z',result:'Pending'}))};
     let finalResults=[];
     await page.route('**/data/parlay-history.json*',route=>route.fulfill({contentType:'application/json',body:JSON.stringify((()=>{const raw=Buffer.from(JSON.stringify(archive));return {encoding:'gzip-base64',sha256:createHash('sha256').update(raw).digest('hex'),uncompressed_bytes:raw.length,data:gzipSync(raw).toString('base64')};})())}));
