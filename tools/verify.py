@@ -26,6 +26,7 @@ run('wnba-edge-lab',[sys.executable,'-m','unittest','discover','-s','tests'])
 run('nba-edge-lab',[sys.executable,'-m','unittest','discover','-s','tests'])
 run('ncaab-edge-lab',[sys.executable,'-m','unittest','discover','-s','tests'])
 run('nba-edge-lab',['node','tests/test_bands.mjs'])
+run('bet-ledger-hq',['node','tests/test_review.cjs'])
 run('ladderbet',[sys.executable,'-m','pytest','-q','tests'])
 for repo in ['props-edge','wnba-edge-lab','nhl-edge-lab','ladderbet']:
     for test in sorted((ROOT/'projects'/repo/'tests').glob('test_*.mjs')):

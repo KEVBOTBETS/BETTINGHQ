@@ -37,5 +37,23 @@ async function load(sport,date,games){
  const stamp=new Date(at).toISOString();
  return new Map(games.map(g=>[g.id,parse(g,body,stamp,now)]));
 }
-root.PublicLines={load,parse};
+function normalize(name){
+ return String(name||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'').replace(/(jr|sr|iii|ii|iv)$/,'');
+}
+function injuryScreen(report,now){
+ if(!report.injuries?.length||!root.BetValue.fresh(report.timestamp,now,2))throw Error('Injury report unavailable');
+ const blocked=new Set();
+ for(const team of report.injuries)for(const entry of team.injuries||[]){
+  if(entry.status==='Active')continue;
+  const key=normalize(entry.athlete?.displayName);
+  if(key)blocked.add(key);
+ }
+ return player=>!!player.player&&!blocked.has(normalize(player.player));
+}
+async function injuries(sport){
+ const r=await fetch('https://site.api.espn.com/apis/site/v2/sports/'+paths[sport]+'/injuries?limit=1000',{cache:'no-store',signal:AbortSignal.timeout(9000)});
+ if(!r.ok)throw Error('Injury report unavailable');
+ return r.json();
+}
+root.PublicLines={load,parse,injuries,injuryScreen};
 })(globalThis);

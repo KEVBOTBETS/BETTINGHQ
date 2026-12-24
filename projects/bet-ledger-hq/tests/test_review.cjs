@@ -26,3 +26,7 @@ assert.equal(PublicLines.parse(g,body,at,n).length,2);
 assert.equal(PublicLines.parse({...g,home:'C'},body,at,n).length,0);
 assert.equal(PublicLines.parse(g,body,at,n+1000000).length,0);
 c.status.type.state='in';assert.equal(PublicLines.parse(g,body,at,n).length,0);
+const report={timestamp:at,injuries:[{injuries:[{athlete:{displayName:'D. Smith Jr.'},status:'Questionable'},{athlete:{displayName:'B. Smith'},status:'Active'}]}]};
+assert.equal(PublicLines.injuryScreen(report,n)({player:'D Smith'}),false);
+assert.equal(PublicLines.injuryScreen(report,n)({player:'B Smith'}),true);
+assert.throws(()=>PublicLines.injuryScreen(report,n+7200001));
