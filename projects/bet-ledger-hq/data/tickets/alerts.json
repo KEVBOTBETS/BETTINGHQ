@@ -1,29 +1,103 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-24T20:24:03.126Z",
+  "checked_at": "2026-12-24T20:33:02.995Z",
   "coverage": {
+    "mlb": {
+      "status": "empty",
+      "reports": 0,
+      "checked_at": "2026-12-24T20:33:02.995Z"
+    },
     "ncaaf": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2026-12-24T20:24:03.126Z"
+      "checked_at": "2026-12-24T20:33:02.995Z"
     },
     "nhl": {
       "status": "available",
       "reports": 28,
-      "checked_at": "2026-12-24T20:24:03.126Z"
+      "checked_at": "2026-12-24T20:33:02.995Z"
     },
     "nfl": {
       "status": "available",
-      "reports": 420,
-      "checked_at": "2026-12-24T20:24:03.126Z"
-    },
-    "mlb": {
-      "status": "empty",
-      "reports": 0,
-      "checked_at": "2026-12-24T20:24:03.126Z"
+      "reports": 421,
+      "checked_at": "2026-12-24T20:33:02.995Z"
     }
   },
   "events": [
+    {
+      "id": "odds|props|401873141|2026-12-25T18:00Z|Rushing yards|Jordan Love|over|Fanatics Sportsbook|2026-12-24T20:33:02.995Z",
+      "kind": "odds",
+      "observed_at": "2026-12-24T20:33:02.995Z",
+      "sport": "props",
+      "event": "Green Bay Packers @ Chicago Bears",
+      "start": "2026-12-25T18:00Z",
+      "pick": "Jordan Love — Over 5.5 Rushing yards",
+      "title": "Published odds changed",
+      "before": "+115 · line 5.5",
+      "after": "-105 · line 5.5",
+      "book": "Fanatics Sportsbook",
+      "source_quote_at": "2026-12-24T20:30:03.688891+00:00",
+      "source": "Existing Props board",
+      "note": "Your ticket keeps its original odds. Recheck the live book before placing a new wager."
+    },
+    {
+      "id": "price-limit|props|401873141|2026-12-25T18:00Z|Rushing yards|Jordan Love|over|Fanatics Sportsbook|2026-12-24T20:33:02.995Z",
+      "kind": "price-limit",
+      "observed_at": "2026-12-24T20:33:02.995Z",
+      "sport": "props",
+      "event": "Green Bay Packers @ Chicago Bears",
+      "start": "2026-12-25T18:00Z",
+      "pick": "Jordan Love — Over 5.5 Rushing yards",
+      "title": "Price below published minimum",
+      "before": "+115",
+      "after": "-105",
+      "book": "Fanatics Sportsbook",
+      "source_quote_at": "2026-12-24T20:30:03.688891+00:00",
+      "source": "Published price policy",
+      "note": "Minimum +105 at unchanged line 5.5. Uses the saved forecast, not a new model approval. Confirm current odds and qualification; scheduled observations can miss intervening moves."
+    },
+    {
+      "id": "injury|nfl:4:Samaje Perine|2026-12-24T20:33:02.995Z",
+      "kind": "injury",
+      "observed_at": "2026-12-24T20:33:02.995Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "Cincinnati Bengals",
+      "pick": "Samaje Perine",
+      "before": "Active",
+      "after": "Active · Perine (hip) does not have an injury designation for Saturday's game against the Colts.",
+      "source_quote_at": "2026-12-24T20:11Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nfl:34:Josh Pitsenberger|2026-12-24T20:33:02.995Z",
+      "kind": "injury",
+      "observed_at": "2026-12-24T20:33:02.995Z",
+      "sport": "nfl",
+      "title": "New availability report",
+      "event": "Houston Texans",
+      "pick": "Josh Pitsenberger",
+      "before": "Not in the previous dated report",
+      "after": "Active · The Texans elevated Pitsenberger from the practice squad to the active roster ahead of Thursday's game against the Eagles.",
+      "source_quote_at": "2026-12-24T20:25Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nfl:18:Jonas Sanker|2026-12-24T20:33:02.995Z",
+      "kind": "injury",
+      "observed_at": "2026-12-24T20:33:02.995Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "New Orleans Saints",
+      "pick": "Jonas Sanker",
+      "before": "Active · Sanker (hamstring) was a limited participant at practice Wednesday.",
+      "after": "Active · Sanker (hamstring) was a full practice participant Thursday.",
+      "source_quote_at": "2026-12-24T20:07Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
     {
       "id": "injury|nfl:29:Jalen Coker|2026-12-24T20:24:03.126Z",
       "kind": "injury",
@@ -2751,76 +2825,6 @@
       "before": "Questionable · Back",
       "after": "Active · Hansen (back) was listed as a full participant in the Texans' walkthrough practice Monday.",
       "source_quote_at": "2026-12-22T01:08Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:34:Dominique Robinson|2026-12-24T18:38:38.022Z",
-      "kind": "injury",
-      "observed_at": "2026-12-24T18:38:38.022Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Houston Texans",
-      "pick": "Dominique Robinson",
-      "before": "Not in the previous dated report",
-      "after": "Injured Reserve · Knee",
-      "source_quote_at": "2026-12-22T00:59Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:11:Justin Walley|2026-12-24T18:38:38.022Z",
-      "kind": "injury",
-      "observed_at": "2026-12-24T18:38:38.022Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Indianapolis Colts",
-      "pick": "Justin Walley",
-      "before": "Not in the previous dated report",
-      "after": "Out · Concussion",
-      "source_quote_at": "2026-12-24T18:09Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:11:Drew Ogletree|2026-12-24T18:38:38.022Z",
-      "kind": "injury",
-      "observed_at": "2026-12-24T18:38:38.022Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "Indianapolis Colts",
-      "pick": "Drew Ogletree",
-      "before": "Questionable · Knee",
-      "after": "Active · Ogletree (knee) was listed as a full participant in practice Wednesday.",
-      "source_quote_at": "2026-12-23T21:58Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:11:Arden Key|2026-12-24T18:38:38.022Z",
-      "kind": "injury",
-      "observed_at": "2026-12-24T18:38:38.022Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "Indianapolis Colts",
-      "pick": "Arden Key",
-      "before": "Questionable · Ankle",
-      "after": "Active · Key (ankle) was listed as a full participant in practice Wednesday.",
-      "source_quote_at": "2026-12-23T21:52Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:11:Anthony Gould|2026-12-24T18:38:38.022Z",
-      "kind": "injury",
-      "observed_at": "2026-12-24T18:38:38.022Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Indianapolis Colts",
-      "pick": "Anthony Gould",
-      "before": "Not in the previous dated report",
-      "after": "Questionable · Knee",
-      "source_quote_at": "2026-12-23T20:56Z",
       "source": "ESPN injuries",
       "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
     }
