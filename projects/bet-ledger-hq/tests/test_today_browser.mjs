@@ -77,10 +77,14 @@ try{
     await frame.getByRole("button",{name:"Exposure",exact:true}).click();
     await frame.getByText("Connect and sync in Ledger").waitFor();
     assert.deepEqual(await page.locator(".board-link").evaluateAll(links=>links.map(a=>a.hash).sort()),
-      ["#daily-tickets","#moneyline-records","#ncaaf-parlays","#thursday-night","#sunday-night","#monday-night","#model-lab","#opportunities","#desk","#today","#ledger","#accuracy","#football","#moneyline","#mlb","#nfl","#nfl-stats","#nba-stats","#nhl-stats","#ncaaf","#nhl","#wnba","#nba","#nba-bands","#ncaab-bands","#nba-props","#ncaab","#props","#ladder","#archive","#nfl-newsletter","#ncaaf-newsletter","#ncaaf-props","#nhl-props","#all-spreads","#spread-accuracy"].sort());
+      ["#bet-review","#daily-tickets","#moneyline-records","#ncaaf-parlays","#thursday-night","#sunday-night","#monday-night","#model-lab","#opportunities","#desk","#today","#ledger","#accuracy","#football","#moneyline","#mlb","#nfl","#nfl-stats","#nba-stats","#nhl-stats","#ncaaf","#nhl","#wnba","#nba","#nba-bands","#ncaab-bands","#nba-props","#ncaab","#props","#ladder","#archive","#nfl-newsletter","#ncaaf-newsletter","#ncaaf-props","#nhl-props","#all-spreads","#spread-accuracy"].sort());
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
     const child=page.frames().find(f=>f.url().endsWith("today.html"));
     assert.ok(await child.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    const reviewLink=page.getByRole("link",{name:"Bet Review",exact:true});
+    await reviewLink.click();
+    await page.frameLocator("#frame-bet-review").getByRole("button",{name:"Review & compare",exact:true}).waitFor();
+    assert.equal(await reviewLink.getAttribute("aria-current"),"page");
     await page.getByRole("link",{name:"Ledger",exact:true}).click();
     await page.locator("#frame-ledger").waitFor({state:"visible"});
     await page.getByRole("link",{name:"Today",exact:true}).click();
