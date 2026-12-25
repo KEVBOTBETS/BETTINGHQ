@@ -1,77 +1,77 @@
 {
  "schema": 1,
- "generated_at": "2026-12-25T18:58:25.297869+00:00",
+ "generated_at": "2026-12-25T21:33:09.965889+00:00",
  "label": "Ladder screened-option accuracy",
  "method": "Every screened option is saved before the event, whether or not you choose it. Probabilities here are de-vigged market estimates, not an independent sports model. First pre-event snapshot, frozen line and price. All model picks, including PASS/AVOID and unstaked picks. One preferred side per event/market in pick statistics; the complete priced-side audit is separate. One hypothetical unit per pick; no actual wagers are created. Missing results remain pending.",
  "overall": {
-  "logged": 884,
-  "wins": 293,
+  "logged": 887,
+  "wins": 295,
   "losses": 159,
   "pushes": 1,
   "voids": 0,
-  "settled": 453,
-  "pending": 431,
-  "win_rate": 0.6482300884955752,
-  "units": -0.618,
-  "roi": -0.0013637417218543032,
-  "brier": 0.22856
+  "settled": 455,
+  "pending": 432,
+  "win_rate": 0.6497797356828194,
+  "units": 0.47,
+  "roi": 0.0010339868131868143,
+  "brier": 0.22819
  },
  "all_calls": {
-  "logged": 884,
-  "wins": 293,
+  "logged": 887,
+  "wins": 295,
   "losses": 159,
   "pushes": 1,
   "voids": 0,
-  "settled": 453,
-  "pending": 431,
-  "win_rate": 0.6482300884955752,
-  "units": -0.618,
-  "roi": -0.0013637417218543032,
-  "brier": 0.22856
+  "settled": 455,
+  "pending": 432,
+  "win_rate": 0.6497797356828194,
+  "units": 0.47,
+  "roi": 0.0010339868131868143,
+  "brier": 0.22819
  },
  "by_tier": {
   "SCREENED": {
-   "logged": 884,
-   "wins": 293,
+   "logged": 887,
+   "wins": 295,
    "losses": 159,
    "pushes": 1,
    "voids": 0,
-   "settled": 453,
-   "pending": 431,
-   "win_rate": 0.6482300884955752,
-   "units": -0.618,
-   "roi": -0.0013637417218543032,
-   "brier": 0.22856
+   "settled": 455,
+   "pending": 432,
+   "win_rate": 0.6497797356828194,
+   "units": 0.47,
+   "roi": 0.0010339868131868143,
+   "brier": 0.22819
   }
  },
  "by_market": {
   "ML": {
-   "logged": 884,
-   "wins": 293,
+   "logged": 887,
+   "wins": 295,
    "losses": 159,
    "pushes": 1,
    "voids": 0,
-   "settled": 453,
-   "pending": 431,
-   "win_rate": 0.6482300884955752,
-   "units": -0.618,
-   "roi": -0.0013637417218543032,
-   "brier": 0.22856
+   "settled": 455,
+   "pending": 432,
+   "win_rate": 0.6497797356828194,
+   "units": 0.47,
+   "roi": 0.0010339868131868143,
+   "brier": 0.22819
   }
  },
  "by_version": {
   "2026-09-06-ev2": {
-   "logged": 884,
-   "wins": 293,
+   "logged": 887,
+   "wins": 295,
    "losses": 159,
    "pushes": 1,
    "voids": 0,
-   "settled": 453,
-   "pending": 431,
-   "win_rate": 0.6482300884955752,
-   "units": -0.618,
-   "roi": -0.0013637417218543032,
-   "brier": 0.22856
+   "settled": 455,
+   "pending": 432,
+   "win_rate": 0.6497797356828194,
+   "units": 0.47,
+   "roi": 0.0010339868131868143,
+   "brier": 0.22819
   }
  },
  "calibration": [
@@ -83,9 +83,9 @@
   },
   {
    "bucket": "60\u201370%",
-   "n": 290,
-   "predicted": 0.6414,
-   "actual": 0.67931
+   "n": 292,
+   "predicted": 0.64127,
+   "actual": 0.68151
   }
  ],
  "games": {
@@ -123,6 +123,69 @@
  },
  "props": {},
  "records": [
+  {
+   "kind": "call",
+   "league": "nfl",
+   "event_id": "401873153",
+   "start": "2026-12-27T21:25Z",
+   "matchup": "San Francisco 49ers @ Kansas City Chiefs",
+   "pick": "San Francisco 49ers",
+   "market": "ML",
+   "side": "away",
+   "price": -170.0,
+   "probability": 0.6047,
+   "tier": "SCREENED",
+   "edge": 0,
+   "book": "DraftKings",
+   "three_way": false,
+   "selected": true,
+   "id": "call:nfl:401873153::ML:away",
+   "captured_at": "2026-12-25T21:32:48.507687+00:00",
+   "result": "Pending",
+   "version": "2026-09-06-ev2"
+  },
+  {
+   "kind": "call",
+   "league": "nfl",
+   "event_id": "401873152",
+   "start": "2026-12-27T21:05Z",
+   "matchup": "Tennessee Titans @ Las Vegas Raiders",
+   "pick": "Las Vegas Raiders",
+   "market": "ML",
+   "side": "home",
+   "price": -154.0,
+   "probability": 0.5824,
+   "tier": "SCREENED",
+   "edge": 0,
+   "book": "DraftKings",
+   "three_way": false,
+   "selected": true,
+   "id": "call:nfl:401873152::ML:home",
+   "captured_at": "2026-12-25T21:32:48.507687+00:00",
+   "result": "Pending",
+   "version": "2026-09-06-ev2"
+  },
+  {
+   "kind": "call",
+   "league": "epl",
+   "event_id": "401878735",
+   "start": "2026-12-27T19:00Z",
+   "matchup": "Arsenal @ Crystal Palace",
+   "pick": "Arsenal",
+   "market": "ML",
+   "side": "away",
+   "price": -240.0,
+   "probability": 0.6705,
+   "tier": "SCREENED",
+   "edge": 0,
+   "book": "DraftKings",
+   "three_way": true,
+   "selected": true,
+   "id": "call:epl:401878735::ML:away",
+   "captured_at": "2026-12-25T21:32:48.507687+00:00",
+   "result": "Pending",
+   "version": "2026-09-06-ev2"
+  },
   {
    "kind": "call",
    "league": "nfl",
@@ -645,8 +708,13 @@
    "selected": true,
    "id": "call:nfl:401873141::ML:home",
    "captured_at": "2026-12-24T18:35:39.342295+00:00",
-   "result": "Pending",
-   "version": "2026-09-06-ev2"
+   "result": "Win",
+   "version": "2026-09-06-ev2",
+   "units": 0.578035,
+   "actual": null,
+   "final_home": 21.0,
+   "final_away": 19.0,
+   "graded_at": "2026-12-25T21:33:09.954198+00:00"
   },
   {
    "kind": "call",
@@ -666,8 +734,13 @@
    "selected": true,
    "id": "call:nba:401909097::ML:away",
    "captured_at": "2026-12-24T18:35:39.342295+00:00",
-   "result": "Pending",
-   "version": "2026-09-06-ev2"
+   "result": "Win",
+   "version": "2026-09-06-ev2",
+   "units": 0.510204,
+   "actual": null,
+   "final_home": 91.0,
+   "final_away": 93.0,
+   "graded_at": "2026-12-25T21:33:09.954198+00:00"
   },
   {
    "kind": "call",
