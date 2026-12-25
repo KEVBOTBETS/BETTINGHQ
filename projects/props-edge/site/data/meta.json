@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:34:38.254949+00:00",
+  "generated_at": "2026-12-25T03:04:08.349724+00:00",
   "provider_priority": [
     "Covers public comparison (no key)",
     "DraftKings Network public reference (no key)",
@@ -16,32 +16,30 @@
     "draftkings_network_keyless": true
   },
   "counts": {
-    "priced_quotes": 403,
-    "eligible_priced_quotes": 403,
-    "qualified_options": 0,
-    "held_options": 0,
-    "board": 191,
-    "actionable": 0,
+    "priced_quotes": 405,
+    "eligible_priced_quotes": 405,
+    "qualified_options": 51,
+    "held_options": 43,
+    "board": 173,
+    "actionable": 8,
     "best": 0,
     "good": 0,
-    "leans": 0,
+    "leans": 51,
     "projections": 7146,
     "injury_report": 756,
     "ruled_out": 115,
-    "book_lines": 2222,
-    "legs_on_book_lines": 1407,
-    "legs": 4113,
-    "book_priced_legs": 191,
-    "parlays": 204
+    "book_lines": 2226,
+    "legs_on_book_lines": 1436,
+    "legs": 4124,
+    "book_priced_legs": 173,
+    "parlays": 216
   },
   "source_by_sport": {
     "NFL": {
-      "source": "DraftKings Network public reference + ESPN regular-season projections",
-      "priced_quotes": 38,
+      "source": "Covers public comparison + DraftKings Network public reference + ESPN regular-season projections",
+      "priced_quotes": 405,
       "projections": 7146,
-      "errors": [
-        "Covers public prop comparison request failed (no matchable NFL prop prices (100 cards, 90 recognized prop cards, 90 scheduled-player matches))"
-      ]
+      "errors": []
     }
   },
   "workflow_url": "https://github.com/KEVBOTBETS/BETTINGHQ/actions/workflows/release.yml",
@@ -54,7 +52,7 @@
     "window": {
       "NFL": {
         "next_kickoff": "2026-12-25T18:00Z",
-        "hours_to_kickoff": 16.5,
+        "hours_to_kickoff": 15.0,
         "window_hours": 36.0,
         "inside_window": true
       }
@@ -71,7 +69,7 @@
     "line_source": "DraftKings lines via ESPN"
   },
   "accuracy": {
-    "legs": 22523,
+    "legs": 22526,
     "settled": 15185,
     "record": "10517-4668-18",
     "hit_rate": 0.6926,
@@ -203,10 +201,10 @@
     },
     "calibration_shrink": 1.0,
     "calibration_active": false,
-    "updated_at": "2026-12-25T01:34:03.343894+00:00",
+    "updated_at": "2026-12-25T03:03:35.703316+00:00",
     "calibration_note": "Calibration is diagnostic only; no automatic refit.",
-    "total_logged": 143763,
-    "pending": 7320,
+    "total_logged": 143788,
+    "pending": 7323,
     "independent_events": 208,
     "legacy_excluded": 17,
     "method": "One first pregame preferred leg per event/player/market. Full side/line audit retained separately. No wager ROI at estimated prices."
@@ -214,43 +212,45 @@
   "parlay_record": {
     "Win": 1877,
     "Loss": 50051,
-    "Pending": 2858,
+    "Pending": 2972,
     "Void": 0,
     "Review": 0,
-    "total": 54786,
+    "total": 54900,
     "hit_rate": 0.03614620243413958
   },
   "max_odds_age_hours": 12,
-  "price_source_status": "retained",
+  "price_source_status": "available",
   "quote_health": {
-    "observed": 0,
-    "retained": 365,
-    "reference": 38,
+    "observed": 402,
+    "retained": 0,
+    "reference": 3,
     "expired": 0,
-    "rejected": 44,
+    "rejected": 0,
     "max_age_hours": 4,
     "sources": {
       "Covers public prop comparison": {
-        "status": "unavailable",
-        "error": "Covers public prop comparison request failed (no matchable NFL prop prices (100 cards, 90 recognized prop cards, 90 scheduled-player matches))",
-        "shape": "100 cards, 90 recognized prop cards, 90 scheduled-player matches",
-        "quotes": 0,
-        "checked_at": "2026-12-25T01:33:21.261962+00:00",
+        "status": "available",
+        "quotes": 402,
+        "shape": "100 cards, 98 recognized prop cards, 98 scheduled-player matches",
+        "checked_at": "2026-12-25T03:02:40.094962+00:00",
         "source_url": "https://www.covers.com/sport/football/nfl/player-props"
       },
       "DraftKings Network public reference": {
         "status": "reference",
-        "quotes": 38,
+        "quotes": 3,
         "tables": 1,
         "rows": 50,
         "unsupported": 5,
-        "unmatched": 7,
+        "unmatched": 42,
         "source_url": "https://dknetwork.draftkings.com/draftkings-sportsbook-player-props/"
       }
     },
     "board_reasons": {
-      "reference / confirmation": 38,
-      "retained / confirmation": 153
+      "qualified": 8,
+      "portfolio hold": 43,
+      "insufficient edge / model filters": 118,
+      "reference / confirmation": 3,
+      "insufficient sample": 1
     },
     "markets": {
       "Sacks": {
@@ -321,7 +321,7 @@
         "projections": 427,
         "observed": 0,
         "retained": 0,
-        "reference": 38,
+        "reference": 3,
         "expired": 0,
         "qualified": 0
       },
@@ -383,8 +383,8 @@
       },
       "Passing yards": {
         "projections": 59,
-        "observed": 0,
-        "retained": 45,
+        "observed": 54,
+        "retained": 0,
         "reference": 0,
         "expired": 0,
         "qualified": 0
@@ -423,11 +423,11 @@
       },
       "Rushing yards": {
         "projections": 197,
-        "observed": 0,
-        "retained": 170,
+        "observed": 188,
+        "retained": 0,
         "reference": 0,
         "expired": 0,
-        "qualified": 0
+        "qualified": 6
       },
       "Touchdowns scored": {
         "projections": 427,
@@ -447,11 +447,11 @@
       },
       "Receiving yards": {
         "projections": 353,
-        "observed": 0,
-        "retained": 150,
+        "observed": 160,
+        "retained": 0,
         "reference": 0,
         "expired": 0,
-        "qualified": 0
+        "qualified": 2
       },
       "Receptions": {
         "projections": 353,
@@ -474,7 +474,7 @@
   "estimated_prices": false,
   "weekly_nfl": {
     "status": "published",
-    "generated_at": "2026-12-25T01:32:56.929934+00:00",
+    "generated_at": "2026-12-25T03:02:37.419707+00:00",
     "rostered_players": 2613,
     "verified_roster_teams": 32,
     "missing_roster_teams": []
