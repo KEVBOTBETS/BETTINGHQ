@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:12:00.393132+00:00",
+  "generated_at": "2026-12-26T01:29:36.481815+00:00",
   "model_version": "nhl-poisson-1.0",
   "season": 2027,
   "timezone": "America/Toronto",
@@ -26,22 +26,22 @@
     },
     "nhl-schedule-2026-12-25": {
       "status": "ok",
-      "observed_at": "2026-12-26T00:12:00.393132+00:00",
+      "observed_at": "2026-12-26T01:29:36.481815+00:00",
       "url": "https://api-web.nhle.com/v1/schedule/2026-12-25"
     },
     "nhl-schedule-2026-12-11": {
       "status": "ok",
-      "observed_at": "2026-12-26T00:12:00.393132+00:00",
+      "observed_at": "2026-12-26T01:29:36.481815+00:00",
       "url": "https://api-web.nhle.com/v1/schedule/2026-12-11"
     },
     "nhl-schedule-2026-12-18": {
       "status": "ok",
-      "observed_at": "2026-12-26T00:12:00.393132+00:00",
+      "observed_at": "2026-12-26T01:29:36.481815+00:00",
       "url": "https://api-web.nhle.com/v1/schedule/2026-12-18"
     },
     "nhl-schedule-2027-01-01": {
       "status": "ok",
-      "observed_at": "2026-12-26T00:12:00.393132+00:00",
+      "observed_at": "2026-12-26T01:29:36.481815+00:00",
       "url": "https://api-web.nhle.com/v1/schedule/2027-01-01"
     },
     "standings-2027": {
@@ -58,7 +58,7 @@
     },
     "nhl-official": {
       "status": "ok",
-      "observed_at": "2026-12-26T00:12:00.393132+00:00",
+      "observed_at": "2026-12-26T01:29:36.481815+00:00",
       "url": "https://api-web.nhle.com/v1/standings/now"
     },
     "nhl-team-summary-2026": {
@@ -87,22 +87,22 @@
     },
     "public-book-odds": {
       "status": "ok",
-      "observed_at": "2026-12-26T00:12:00+00:00",
+      "observed_at": "2026-12-26T01:29:00+00:00",
       "url": "https://www.covers.com/sport/hockey/nhl/odds?countrycode=ca",
-      "quotes": 524,
+      "quotes": 536,
       "attempts": [
         {
           "url": "https://www.covers.com/sport/hockey/nhl/odds?countrycode=ca",
-          "checked_at": "2026-12-26T00:12:00.393132+00:00",
-          "observed_at": "2026-12-26T00:12:00+00:00",
+          "checked_at": "2026-12-26T01:29:36.481815+00:00",
+          "observed_at": "2026-12-26T01:29:00+00:00",
           "game_pages_checked": 0,
           "status": "ok",
-          "quotes": 524,
-          "matched_games": 16
+          "quotes": 536,
+          "matched_games": 17
         },
         {
           "url": "https://www.vegasinsider.com/nhl/odds/las-vegas/",
-          "checked_at": "2026-12-26T00:12:00.393132+00:00",
+          "checked_at": "2026-12-26T01:29:36.481815+00:00",
           "observed_at": null,
           "status": "no matched prices",
           "quotes": 0,
@@ -110,7 +110,7 @@
         },
         {
           "url": "https://www.scoresandodds.com/nhl/odds",
-          "checked_at": "2026-12-26T00:12:00.393132+00:00",
+          "checked_at": "2026-12-26T01:29:36.481815+00:00",
           "observed_at": null,
           "status": "no matched prices",
           "quotes": 0,
@@ -132,11 +132,11 @@
     }
   },
   "odds_health": {
-    "status": "ok",
+    "status": "partial",
     "upcoming_games": 68,
-    "priced_games": 16,
+    "priced_games": 17,
     "window_hours": 24,
-    "window_games": 7,
+    "window_games": 8,
     "window_priced_games": 7,
     "window_complete_games": 7,
     "window_markets": {
@@ -144,9 +144,20 @@
       "ATS": 7,
       "TOTAL": 7
     },
-    "later_games": 61,
-    "later_unpriced_games": 52,
-    "missing_games": []
+    "later_games": 60,
+    "later_unpriced_games": 50,
+    "missing_games": [
+      {
+        "game_id": "nhl:2026020605",
+        "matchup": "CBJ @ WSH",
+        "start": "2026-12-27T01:00:00+00:00",
+        "missing_markets": [
+          "ATS",
+          "ML",
+          "TOTAL"
+        ]
+      }
+    ]
   },
   "counts": {
     "games": 68,
