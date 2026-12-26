@@ -1,29 +1,113 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-26T19:18:42.826Z",
+  "checked_at": "2026-12-26T19:27:52.111Z",
   "coverage": {
-    "nfl": {
-      "status": "available",
-      "reports": 374,
-      "checked_at": "2026-12-26T19:18:42.826Z"
-    },
-    "ncaaf": {
+    "mlb": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2026-12-26T19:18:42.826Z"
+      "checked_at": "2026-12-26T19:27:52.111Z"
     },
     "nhl": {
       "status": "available",
       "reports": 16,
-      "checked_at": "2026-12-26T19:18:42.826Z"
+      "checked_at": "2026-12-26T19:27:52.111Z"
     },
-    "mlb": {
+    "ncaaf": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2026-12-26T19:18:42.826Z"
+      "checked_at": "2026-12-26T19:27:52.111Z"
+    },
+    "nfl": {
+      "status": "available",
+      "reports": 373,
+      "checked_at": "2026-12-26T19:27:52.111Z"
     }
   },
   "events": [
+    {
+      "id": "starter|nhl:nhl:2026020611:home|2026-12-26T19:27:52.111Z",
+      "kind": "starter",
+      "observed_at": "2026-12-26T19:27:52.111Z",
+      "sport": "nhl",
+      "event": "VGK @ SJ",
+      "start": "2026-12-27T03:00:00+00:00",
+      "title": "NHL starting goalie updated",
+      "before": "Alex Nedeljkovic",
+      "after": "Alex Nedeljkovic · confirmed",
+      "source_quote_at": "2026-12-26T19:24:56.777348+00:00",
+      "source": "NHL board",
+      "note": "Review the matchup after a starter change; the baseline does not price individual goalie talent."
+    },
+    {
+      "id": "injury|nhl:18:Ivar Stenberg|2026-12-26T19:27:52.111Z",
+      "kind": "injury",
+      "observed_at": "2026-12-26T19:27:52.111Z",
+      "sport": "nhl",
+      "title": "Player availability changed",
+      "event": "San Jose Sharks",
+      "pick": "Ivar Stenberg",
+      "before": "Day-To-Day · Lower Body",
+      "after": "Day-To-Day · Stenberg (lower body) is not expected to miss much more time, Sheng Peng of San Jose Hockey Now reports Wednesday.",
+      "source_quote_at": "2026-12-23T23:18Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nfl:33:Nate Wiggins|2026-12-26T19:27:52.111Z",
+      "kind": "injury",
+      "observed_at": "2026-12-26T19:27:52.111Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "Baltimore Ravens",
+      "pick": "Nate Wiggins",
+      "before": "Doubtful · Concussion",
+      "after": "Out · Concussion",
+      "source_quote_at": "2026-12-26T19:25Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nfl:33:Jaylinn Hawkins|2026-12-26T19:27:52.111Z",
+      "kind": "injury",
+      "observed_at": "2026-12-26T19:27:52.111Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "Baltimore Ravens",
+      "pick": "Jaylinn Hawkins",
+      "before": "Active",
+      "after": "Out · Back",
+      "source_quote_at": "2026-12-26T19:25Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nfl:6:Camden Brown|2026-12-26T19:27:52.111Z",
+      "kind": "injury",
+      "observed_at": "2026-12-26T19:27:52.111Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "Dallas Cowboys",
+      "pick": "Camden Brown",
+      "before": "Out · Collarbone",
+      "after": "Injured Reserve · Collarbone",
+      "source_quote_at": "2026-12-26T19:13Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nfl:6:Tyler Goodson|2026-12-26T19:27:52.111Z",
+      "kind": "injury",
+      "observed_at": "2026-12-26T19:27:52.111Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "Dallas Cowboys",
+      "pick": "Tyler Goodson",
+      "before": "Injured Reserve · Knee - ACL + MCL",
+      "after": "Questionable · Knee - ACL + MCL",
+      "source_quote_at": "2026-12-26T00:32Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
     {
       "id": "odds|nfl|401873147|2026-12-27T01:00Z|ML||home|DraftKings|2026-12-26T19:18:42.826Z",
       "kind": "odds",
@@ -2801,90 +2885,6 @@
       "before": "Doubtful · Wrist",
       "after": "Out · Wrist",
       "source_quote_at": "2026-12-25T21:35Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:17:Morgan Moses|2026-12-25T22:04:25.598Z",
-      "kind": "injury",
-      "observed_at": "2026-12-25T22:04:25.598Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "New England Patriots",
-      "pick": "Morgan Moses",
-      "before": "Questionable · Knee",
-      "after": "Active",
-      "source_quote_at": "2026-12-25T21:35Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:23:Chris Boswell|2026-12-25T22:04:25.598Z",
-      "kind": "injury",
-      "observed_at": "2026-12-25T22:04:25.598Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "Pittsburgh Steelers",
-      "pick": "Chris Boswell",
-      "before": "Active · Boswell (back) was a full participant in Thursday's practice, Mike DeFabo of The Athletic reports.",
-      "after": "Questionable · Back",
-      "source_quote_at": "2026-12-25T21:58Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:23:Sean Murphy-Bunting|2026-12-25T22:04:25.598Z",
-      "kind": "injury",
-      "observed_at": "2026-12-25T22:04:25.598Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Pittsburgh Steelers",
-      "pick": "Sean Murphy-Bunting",
-      "before": "Not in the previous dated report",
-      "after": "Out · Quadriceps",
-      "source_quote_at": "2026-12-25T21:57Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:25:Dre Greenlaw|2026-12-25T22:04:25.598Z",
-      "kind": "injury",
-      "observed_at": "2026-12-25T22:04:25.598Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "San Francisco 49ers",
-      "pick": "Dre Greenlaw",
-      "before": "Not in the previous dated report",
-      "after": "Questionable · Neck",
-      "source_quote_at": "2026-12-25T21:59Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:25:Upton Stout|2026-12-25T22:04:25.598Z",
-      "kind": "injury",
-      "observed_at": "2026-12-25T22:04:25.598Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "San Francisco 49ers",
-      "pick": "Upton Stout",
-      "before": "Questionable · Shoulder",
-      "after": "Active",
-      "source_quote_at": "2026-12-25T21:58Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:25:Dominick Puni|2026-12-25T22:04:25.598Z",
-      "kind": "injury",
-      "observed_at": "2026-12-25T22:04:25.598Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "San Francisco 49ers",
-      "pick": "Dominick Puni",
-      "before": "Questionable · Knee",
-      "after": "Out · Knee",
-      "source_quote_at": "2026-12-25T21:57Z",
       "source": "ESPN injuries",
       "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
     }
