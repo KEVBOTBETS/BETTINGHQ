@@ -1,29 +1,75 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-26T23:17:17.137Z",
+  "checked_at": "2026-12-26T23:29:04.952Z",
   "coverage": {
-    "ncaaf": {
-      "status": "empty",
-      "reports": 0,
-      "checked_at": "2026-12-26T23:17:17.137Z"
-    },
     "nhl": {
       "status": "available",
       "reports": 22,
-      "checked_at": "2026-12-26T23:17:17.137Z"
-    },
-    "nfl": {
-      "status": "available",
-      "reports": 373,
-      "checked_at": "2026-12-26T23:17:17.137Z"
+      "checked_at": "2026-12-26T23:29:04.952Z"
     },
     "mlb": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2026-12-26T23:17:17.137Z"
+      "checked_at": "2026-12-26T23:29:04.952Z"
+    },
+    "ncaaf": {
+      "status": "empty",
+      "reports": 0,
+      "checked_at": "2026-12-26T23:29:04.952Z"
+    },
+    "nfl": {
+      "status": "available",
+      "reports": 370,
+      "checked_at": "2026-12-26T23:29:04.952Z"
     }
   },
   "events": [
+    {
+      "id": "odds|nfl|401873148|2026-12-27T18:00Z|ML||home|Draft Kings|2026-12-26T23:29:04.952Z",
+      "kind": "odds",
+      "observed_at": "2026-12-26T23:29:04.952Z",
+      "sport": "nfl",
+      "event": "ARI @ NO",
+      "start": "2026-12-27T18:00Z",
+      "pick": "NO ML",
+      "title": "Published odds changed",
+      "before": "-275",
+      "after": "-272",
+      "book": "Draft Kings",
+      "source_quote_at": "2026-12-26T23:23:57.689891+00:00",
+      "source": "Existing NFL board",
+      "note": "Your ticket keeps its original odds. Recheck the live book before placing a new wager."
+    },
+    {
+      "id": "price-limit|nfl|401873148|2026-12-27T18:00Z|ML||home|Draft Kings|2026-12-26T23:29:04.952Z",
+      "kind": "price-limit",
+      "observed_at": "2026-12-26T23:29:04.952Z",
+      "sport": "nfl",
+      "event": "ARI @ NO",
+      "start": "2026-12-27T18:00Z",
+      "pick": "NO ML",
+      "title": "Price back above published minimum",
+      "before": "-275",
+      "after": "-272",
+      "book": "Draft Kings",
+      "source_quote_at": "2026-12-26T23:23:57.689891+00:00",
+      "source": "Published price policy",
+      "note": "Minimum -274 at unchanged line none. Uses the saved forecast, not a new model approval. Confirm current odds and qualification; scheduled observations can miss intervening moves."
+    },
+    {
+      "id": "injury|nfl:11:Tanor Bortolini|2026-12-26T23:29:04.952Z",
+      "kind": "injury",
+      "observed_at": "2026-12-26T23:29:04.952Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "Indianapolis Colts",
+      "pick": "Tanor Bortolini",
+      "before": "Questionable · Ankle",
+      "after": "Active",
+      "source_quote_at": "2026-12-26T23:14Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
     {
       "id": "starter|nhl:nhl:2026020607:away|2026-12-26T23:17:17.137Z",
       "kind": "starter",
@@ -2855,48 +2901,6 @@
       "before": "Not in the previous dated report",
       "after": "Active · Williams completed 17 of 28 passes for 120 yards and a touchdown in Friday's 21-19 win over the Packers. He also gained six yards on five carries and lost a fumble.",
       "source_quote_at": "2026-12-25T22:14Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:3:D'Andre Swift|2026-12-26T00:15:14.509Z",
-      "kind": "injury",
-      "observed_at": "2026-12-26T00:15:14.509Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Chicago Bears",
-      "pick": "D'Andre Swift",
-      "before": "Not in the previous dated report",
-      "after": "Active · Swift carried the ball 19 times for 63 yards and two touchdowns in Friday's 21-19 win over the Packers. He also caught both his targets for 17 yards.",
-      "source_quote_at": "2026-12-25T22:10Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:4:Kendall Milton|2026-12-26T00:15:14.509Z",
-      "kind": "injury",
-      "observed_at": "2026-12-26T00:15:14.509Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Cincinnati Bengals",
-      "pick": "Kendall Milton",
-      "before": "Not in the previous dated report",
-      "after": "Active · The Bengals elevated Milton from the practice squad to the active roster Friday.",
-      "source_quote_at": "2026-12-25T23:37Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:4:Kyle Dugger|2026-12-26T00:15:14.509Z",
-      "kind": "injury",
-      "observed_at": "2026-12-26T00:15:14.509Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "Cincinnati Bengals",
-      "pick": "Kyle Dugger",
-      "before": "Out · Ankle",
-      "after": "Injured Reserve · Ankle",
-      "source_quote_at": "2026-12-25T23:03Z",
       "source": "ESPN injuries",
       "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
     }
