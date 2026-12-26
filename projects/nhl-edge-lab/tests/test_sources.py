@@ -19,6 +19,28 @@ class FrozenDateTime(datetime):
     def now(cls, tz=None): return NOW
 
 class NHLSourcesTests(unittest.TestCase):
+    def test_current_only_forecast_excludes_expired_prior_and_stays_research(self):
+        game = official.normalize(GAME, PARTNERS, STAMP, IDENTITIES)
+        for side in ('home','away'):
+            game[side+'_stats']={'current':{'gp':34,'gf_pg':3.3,'ga_pg':2.6,'observed_at':STAMP},
+                                'prior':{'gp':82,'gf_pg':4.8,'ga_pg':1.3,'observed_at':'2026-07-01T00:00Z'}}
+            game[side+'_rest']=1
+            game[side+'_goalie']={'confirmed':True}
+        game['projection']=build.pregame_projection(game,NOW)
+        self.assertTrue(game['projection']['current_only'])
+        self.assertTrue(game['projection']['ratings_known'])
+        rows=build.candidates(game,NOW)
+        self.assertEqual(len(rows),2)
+        self.assertTrue(all(r['held'] and r['stake']==0 and r['model_prob'] for r in rows))
+        self.assertFalse(build.update_accuracy({},[game],rows,STAMP))
+        game['home_stats']['prior']['gf_pg']=1
+        self.assertEqual(game['projection'],build.pregame_projection(game,NOW))
+        game['home_stats']['current']['gp']=19
+        self.assertFalse(build.pregame_projection(game,NOW)['ratings_known'])
+        game['home_stats']['current']['gp']=34
+        game['away_stats']['current']['observed_at']='2026-10-08T00:00Z'
+        self.assertFalse(build.pregame_projection(game,NOW)['ratings_known'])
+
     def test_only_complete_named_american_prices(self):
         quotes = official.quotes(GAME, PARTNERS, STAMP)
         self.assertEqual(len(quotes), 2)

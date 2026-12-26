@@ -4,7 +4,7 @@
   "use strict";
   const configs = {
     "bet-review":{title:"Bet Review",description:"Compare your line, projected score and risk limit. Browse same-game drafts.",url:"bet-review.html"},
-    "daily-tickets":{title:"Daily ticket builder",description:"Performance-led singles, $5–$20 planning stakes, clear prices and a daily risk budget.",url:"daily-tickets.html"},
+    "daily-tickets":{title:"Daily ticket builder",description:"Model edges and $15 single previews within your daily budget.",url:"daily-tickets.html"},
     "nba-stats":{title:"NBA player stats",description:"Daily starter and rotation stat outlooks, team and position filters, sortable predictions.",url:"nba-stats.html"},
     "nhl-stats":{title:"NHL player stats",description:"Daily skater and starting-goalie stat outlooks, with availability and saved pregame history.",url:"nhl-stats.html"},
     "nfl-stats":{title:"NFL weekly player stats",description:"Weekly passing, rushing, receiving, defensive and specialist projections. All positions, team filters and sortable statistics.",url:"nfl-stats.html"},
@@ -42,7 +42,7 @@
     ncaaf:{title:"NCAAF Edge Lab",description:"College football schedules, edges and simulations.",url:"../ncaaf-edge-lab/"},
     props:{title:"NFL Props",description:"NFL player props, the parlay lab and your props ledger.",url:"../props-edge/"},
   };
-  for(const sport of ["nfl","ncaaf","nba","ncaab","nhl","mlb","wnba"])configs["daily-"+sport]={title:sport.toUpperCase()+" daily tickets",description:"Compare performance and prices, then plan separate singles within your $5–$20 limit.",url:"daily-tickets.html?sport="+sport};
+  for(const sport of ["nfl","ncaaf","nba","ncaab","nhl","mlb","wnba"])configs["daily-"+sport]={title:sport.toUpperCase()+" daily tickets",description:"Compare 5+ point edges, current prices and qualified singles.",url:"daily-tickets.html?sport="+sport};
   const links=[...document.querySelectorAll(".board-link")];
   const navGroups=[...document.querySelectorAll('.nav-group')],navEntries=navGroups.map(group=>({group,links:[...group.querySelectorAll('.board-link')]})),narrowNav=matchMedia('(max-width:760px)');function arrangeNav(){for(const entry of navEntries){const {group,links}=entry;if(narrowNav.matches){for(const link of links)group.before(link);group.open=false;}else{for(const link of links)group.append(link);group.hidden=false;group.open=!!group.querySelector('[aria-current=page]');}}}arrangeNav();narrowNav.addEventListener('change',arrangeNav);for(const group of navGroups)group.addEventListener('toggle',()=>{if(!narrowNav.matches&&group.open&&!document.querySelector('#kb-nav-search')?.value)for(const other of navGroups)if(other!==group)other.open=false;});
   const workspace=document.querySelector("#workspace"), frames=new Map();

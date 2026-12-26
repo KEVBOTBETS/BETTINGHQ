@@ -25,7 +25,9 @@ const game=()=>slate().find(g=>g.id===$('game').value);
 menu('sport',R.leagues.map(s=>[s,s.toUpperCase()]));
 const fullMarkets=[...$('market').options].map(o=>[o.value,o.text]);
 function assess(g,h,v,n){
- return P.period(v.market)?P.assess(g,h,v,n):R.assess(g,h,v,n);
+ const a=P.period(v.market)?P.assess(g,h,v,n):R.assess(g,h,v,n);
+ if(!a.error&&P.period(v.market))Object.assign(a,C.signal(a.win/(1-a.push),v.price));
+ return a;
 }
 function reset(){
  const g=game();
@@ -64,8 +66,13 @@ function score(g){
 }
 let picks=[];
 const values=()=>({market:$('market').value,side:$('side').value,line:$('line').valueAsNumber,price:$('price').valueAsNumber,bank:$('bank').valueAsNumber,cap:Number($('cap').value)});
-const verdict=a=>a.amount?'go':'pass';
-const badge=a=>'<span class="verdict">'+(a.amount?'✓ GO':'× PASS')+'</span>';
+const verdict=a=>a.amount?'go':a.gap>0?'idea':'pass';
+const gapText=a=>(a.gap>=0?'+':'')+(a.gap*100).toFixed(2)+' pp';
+const badge=a=>'<span class="verdict">'+(a.amount?'✓ GO':a.error?'NO ESTIMATE':a.meets?'MODEL EDGE':a.gap>0?'SMALL EDGE':'× PASS')+'</span>';
+function edgeInfo(a){
+ if(a.error)return '';
+ return '<p class="edge">'+gapText(a)+' vs break-even (pushes excluded)'+(a.target5?' · 5-point target: '+odds(a.target5)+' or better':'')+'</p>';
+}
 function name(g,v){
  const team=g[v.side];
  if(P.period(v.market)){
@@ -82,13 +89,13 @@ function compare(n){
   const a=assess(g,history,{...selection,bank:values().bank,cap:values().cap},n);
   return '<article class="'+verdict(a)+'"><div class="line">'+badge(a)+'<b>Max $'+a.amount+'</b></div><small>'+esc(matchup)+'</small><h2>'+esc(label)+'</h2>'+
    (a.error?'':'<p>Win '+pct(a.win)+' · Loss '+pct(a.loss)+' · Push '+pct(a.push)+'</p>')+
-   '<p>'+esc(a.error||a.reason)+'</p>'+projection(g,a,selection.market)+'<button data-drop="'+i+'">Remove</button></article>';
+   edgeInfo(a)+'<p>'+esc(a.error||a.reason)+'</p>'+projection(g,a,selection.market)+'<button data-drop="'+i+'">Remove</button></article>';
  }).join('');
 }
 function result(g,n){
  $('result').className=checked?'pass':'';
  const partial=P.period($('market').value);
- if(!g||(!partial&&!R.live(g,n)))return '<h2 class="verdict">× PASS · $0 maximum</h2><p>'+(!g?'No upcoming matchup selected.':esc(g.forecast_available?'The model has expired.':g.decision?.why||'Forecast unavailable.'))+'</p>';
+ if(!g||(!partial&&!R.live(g,n)))return '<h2 class="verdict">NO FORECAST · $0 maximum</h2><p>'+(!g?'No upcoming matchup selected.':esc(g.forecast_available?'The model has expired.':g.decision?.why||'Forecast unavailable.'))+'</p>';
  if(partial&&!checked)return '<p>Enter the selection above and choose Review &amp; compare for a period estimate. Full-game prices below switch markets.</p>';
  let out=partial?'':score(g);
  if(!checked)return out+'<p>Choose a line below or enter your own odds.</p>';
@@ -97,14 +104,14 @@ function result(g,n){
  $('result').className=verdict(a);
  if(a.error)return badge(a)+out+'<p class="warn">'+esc(a.error)+' · $0 maximum</p>';
  const title=a.win>a.loss?'Leans win':a.loss>a.win?'Leans loss':'Even';
- return '<div class="line">'+badge(a)+'<strong>'+esc(name(g,values()))+'</strong></div><div class="line"><h2>'+title+' · '+pct(a.win)+' win</h2><b>Max $'+a.amount+'</b></div><div class="bar"><i style="width:'+a.win*100+'%"></i><em style="width:'+a.push*100+'%"></em></div><div class="line"><span>Loss '+pct(a.loss)+' · Push '+pct(a.push)+'</span><span>Break-even '+pct(a.breakEven)+'</span></div><p>'+esc(a.basis)+' · Model return per $1: '+(a.ev>=0?'+':'')+a.ev.toFixed(3)+'</p><p class="warn">'+esc(a.reason)+'</p>'+(a.q?'<small>Reference: '+esc(a.q.book)+' '+odds(a.q.price)+' · '+time(a.q.observed_at)+' ET</small>':'')+out;
+ return '<div class="line">'+badge(a)+'<strong>'+esc(name(g,values()))+'</strong></div><div class="line"><h2>'+title+' · '+pct(a.win)+' win</h2><b>Max $'+a.amount+'</b></div><div class="bar"><i style="width:'+a.win*100+'%"></i><em style="width:'+a.push*100+'%"></em></div><div class="line"><span>Loss '+pct(a.loss)+' · Push '+pct(a.push)+'</span><span>Break-even '+pct(a.breakEven)+'</span></div>'+edgeInfo(a)+'<p>'+esc(a.basis)+' · Model return per $1: '+(a.ev>=0?'+':'')+a.ev.toFixed(3)+'</p><p class="warn">'+esc(a.reason)+'</p>'+(a.q?'<small>Reference: '+esc(a.q.book)+' '+odds(a.q.price)+' · '+time(a.q.observed_at)+' ET</small>':'')+out;
 }
 function lines(g,rows){
- return rows.map(q=>'<button class="offer" data-row="'+(buttons.push([g,q])-1)+'"><span>'+esc(q.pick)+'<br><small>'+esc(q.book)+' · '+time(q.observed_at)+' ET · '+(q.reference_only?'Reference only':q.qualified?'Qualified':'Research')+'</small></span><strong>'+odds(q.price)+'<br><small>'+(q.reference_only?'Check at book':pct(q.probability*(1-q.push))+' win')+'</small></strong></button>').join('')||'<p class="muted">No current quoted selections.</p>';
+ return rows.map(q=>'<button class="offer" data-row="'+(buttons.push([g,q])-1)+'"><span>'+esc(q.pick)+'<br><small>'+esc(q.book)+' · '+time(q.observed_at)+' ET · '+(q.reference_only?'Reference only':q.qualified?'Qualified':q.held?'Research · source hold':'Research')+'</small></span><strong>'+odds(q.price)+'<br><small>'+(q.reference_only?'Check at book':pct(q.probability*(1-q.push))+' win · '+gapText(q))+'</small></strong></button>').join('')||'<p class="muted">No current quoted selections.</p>';
 }
 function draft(g,rows,n){
  if(!R.live(g,n))return '<p>Waiting for a fresh forecast.</p>';
- const picks=R.players(g,V.fresh(extra.reportAt,n,2)?extra.roles:[],extra.props||[],n),pair=R.pair(rows.filter(x=>!x.reference_only),picks);
+ const picks=R.players(g,V.fresh(extra.reportAt,n,2)?extra.roles:[],extra.props||[],n),pair=R.pair(rows.filter(x=>!x.reference_only&&!x.held),picks);
  const note=extra.pending?'Checking roles…':extra.error?'Player or injury feed unavailable. Team lines only.':!picks.length?'No eligible player with a recent role check.':'';
  return (pair.length?'<p class="tag">'+(pair.some(x=>x.id)?'Projected roles':'Team markets only')+'</p>'+pair.map(x=>'<p>'+esc(x.pick)+' · <b>'+pct(x.p)+'</b><br><small>'+esc(x.role||x.book)+'</small></p>').join(''):'<p>No compatible pair yet.</p>')+'<small>'+note+'</small>';
 }
@@ -112,15 +119,25 @@ function render(){
  const games=slate(),n=Date.now(),rows=games.map(g=>fill(g,R.offers(g,history,n),n));buttons=[];
  const current=games.filter(g=>R.live(g,n)).length;
  $('status').textContent=failed?'Unable to load model data. All reviews paused.':!data.generated_at?'Loading current games…':
- games.length+' upcoming · '+current+' current forecasts · '+rows.flat().filter(q=>!q.reference_only).length+' model lines · '+rows.flat().filter(q=>q.reference_only).length+' reference prices · '+rows.flat().filter(q=>q.qualified).length+' qualified · Updated '+new Date(data.generated_at).toLocaleString('en-CA',{timeZone:'America/Toronto'})+' ET'+(!V.fresh(data.generated_at,n,6)?' · Stale schedule — some games may be missing.':'');
+ games.length+' upcoming · '+current+' current forecasts · '+rows.flat().filter(q=>!q.reference_only).length+' model lines · '+rows.flat().filter(q=>q.reference_only).length+' reference prices · '+rows.flat().filter(q=>q.qualified).length+' qualified · '+rows.flat().filter(r=>r.meets).length+' at 5+ points · Updated '+new Date(data.generated_at).toLocaleString('en-CA',{timeZone:'America/Toronto'})+' ET'+(!V.fresh(data.generated_at,n,6)?' · Stale schedule — some games may be missing.':'');
  $('single').hidden=$('match').hidden=mode!=='review';$('multi').hidden=mode==='review';
- for(const id of ['review','find','sgp'])$(id).setAttribute('aria-pressed',String(id===mode));
+ for(const id of ['review','edges','find','sgp'])$(id).setAttribute('aria-pressed',String(id===mode));
  $('sgp').hidden=!['nba','nhl','nfl'].includes(sport());
  if(mode==='review'){
   compare(n);
   const g=game();$('title').textContent=g?g.away_name+' at '+g.home_name:'No upcoming game';
   $('check').disabled=!g;$('result').innerHTML=result(g,n);
   $('quotes').innerHTML=g?lines(g,rows[games.indexOf(g)]):'Choose another date or league.';return;
+ }
+ if(mode==='edges'){
+  const ideas=rows.flat().filter(r=>r.meets&&!r.reference_only).sort(C.rank);
+  $('heading').textContent=ideas.length+' prices with a 5+ point model edge';
+  $('explain').textContent='Model chance minus break-even, excluding pushes. Tap a line to see the risk limit and any source hold. Research prices are not qualified bets.';
+  $('list').innerHTML=ideas.map(r=>{
+   const g=games.find(x=>x.id===r.game_id);
+   return '<article><small>'+time(g.start)+' ET</small><h2>'+esc(g.matchup)+'</h2>'+lines(g,[r])+'</article>';
+  }).join('')||'<p>No current prices clear five points. Check All lines or enter your own price.</p>';
+  return;
  }
  const sg=mode==='sgp';
  $('heading').textContent=sg?'Two-leg drafts by matchup':'All current prices';
@@ -167,7 +184,7 @@ async function refresh(){
  fallbackKey='';dates(keep);loading=false;$('refresh').disabled=false;loadExtra();
 }
 function view(v){mode=v;loadExtra();}
-for(const id of ['review','find','sgp'])$(id).onclick=()=>view(id);
+for(const id of ['review','edges','find','sgp'])$(id).onclick=()=>view(id);
 $('sport').onchange=()=>{if(mode==='sgp'&&['ncaab','ncaaf'].includes(sport()))mode='find';dates(false);loadExtra()};
 $('day').onchange=()=>{match(false);loadExtra()};
 $('game').onchange=$('market').onchange=()=>{reset();render()};

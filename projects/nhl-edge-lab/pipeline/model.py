@@ -108,7 +108,8 @@ def candidates(game, now):
         if not start or not (0 < (start-now).total_seconds() <= 24*3600) or game['state']!='pre': reasons.append('Outside the pregame 24-hour window')
         if game['season_type'] not in (2,3): reasons.append('Preseason / exhibition')
         if not all(game.get(side+'_goalie',{}).get('confirmed') for side in ('home','away')): reasons.append('Starting goalies not both confirmed')
-        if game.get('stats_stale'): reasons.append('Team statistics are stale or unavailable')
+        if proj.get('current_only'): reasons.append('Current season only; prior stats missing. Research only.')
+        elif game.get('stats_stale'): reasons.append('Team statistics are stale or unavailable')
         fair=(1/dec)/(1/dec+1/opposite) if dec and opposite else None
         raw_p=p/(1-push) if p is not None else None
         # New model: shrink priced probability 75% toward the same-book no-vig market.
@@ -127,7 +128,7 @@ def candidates(game, now):
           'market_fair_prob':fair,'edge':round(ev,6) if ev is not None else None,'tier':tier,
           'stake':1 if not reasons else 0,'held':bool(reasons),'reasons':reasons,
           'odds_verified':bool(dec and opposite),'odds_observed_at':quote['observed_at'],
-          'model_version':VERSION,'season_type':game['season_type']})
+          'model_version':VERSION+'-current-only' if proj.get('current_only') else VERSION,'season_type':game['season_type']})
     # At most one qualified recommendation per game avoids opposing/correlated ticket legs.
     qualified=sorted([r for r in result if not r['held']],key=lambda r:-r['edge'])
     for row in qualified[1:]:
@@ -153,7 +154,7 @@ def update_accuracy(records, games, board, stamp):
     now=instant(stamp)
     for game in games:
         key=str(game['game_id']);start=instant(game['date'])
-        if key not in records and game['season_type'] in (2,3) and game['state']=='pre' and start and start>now and game['projection'].get('ratings_known'):
+        if key not in records and game['season_type'] in (2,3) and game['state']=='pre' and start and start>now and game['projection'].get('ratings_known') and not game['projection'].get('current_only'):
             records[key]={'game_id':key,'season':game['season'],'season_type':game['season_type'],'start':game['date'],
                'frozen_at':stamp,'home':game['home'],'away':game['away'],'p_home':game['p_home'],
                'projection':deepcopy(game['projection']),'model_version':VERSION,'market_snapshot':market_snapshot(game,stamp),'challenger':deepcopy(game.get('challenger')),'result':None}

@@ -9,11 +9,7 @@ const same=(q,m,s,l)=>q.market===m&&q.side===s&&(m==='ML'||V.number(q.line)===l)
 const valid=p=>Number.isFinite(p)&&p>0&&p<1;
 function offers(g,h,n){
  if(!live(g,n))return [];
- const cfg={date:C.day(g.start),sport:g.sport,now:n,allMarkets:true};
- const system={games:[g]},eligible=new Set(C.options(system,h,cfg).filter(q=>q.qualified).map(q=>q.id));
- return C.options(system,h,{...cfg,quoted:true,minDecimal:1,maxDecimal:Infinity}).filter(q=>
-  !q.held&&!q.filtered&&!q.validation_policy?.paused&&q.odds_verified!==false&&
-  (g.sport!=='ncaaf'||V.fresh(q.observed_at,n,3))).map(q=>({...q,qualified:eligible.has(q.id)}));
+ return C.board({games:[g]},h,{date:C.day(g.start),sport:g.sport,now:n}).prices;
 }
 // Normal approximation only where the publisher provides an explicit dispersion.
 function cdf(x){
@@ -49,13 +45,13 @@ function assess(g,h,{market,side,line,price,bank,cap},now=Date.now()){
  if(!valid(p)||push<0||push>=1)return {amount:0,error:'No reliable probability for that selection.'};
  const win=p*(1-push),loss=(1-p)*(1-push),ev=win*(d-1)-loss;
  const exact=q&&price===Number(q.price);
- const reason=!exact?'No independently matched price. Research only.':!q.qualified?'Does not pass Daily Tickets qualification.':
+ const info=C.signal(p,price);
+ const reason=!exact?'No independently matched price. Research only.':!q.qualified?(q.held?'Source hold · '+(q.reasons?.[0]||'Research only.'):'Research only · qualification history or source approval missing.'):
  !V.fresh(h?.generated_at,now,24)?'Performance history is stale.':!Number.isFinite(bank)||bank<=0?'Enter a bankroll to see the risk ceiling.':'';
  // Quarter Kelly on the existing stress probability; additionally limit to 1% per single.
- const fraction=reason?0:Math.max(0,Math.min(.01,(q.stressed*d-1)/(4*(d-1))));
- const limit=reason?0:Math.min(50,[15,20,25,50].includes(cap)?cap:15,bank*fraction);
- const amount=[50,25,20,15].find(v=>v<=limit)||0;
- return {win,loss,push,basis,ev,breakEven:1/d,amount,q,reason:reason||(!amount?'Risk ceiling is below $15. Pass.':'Qualified at the matched price. Check the book before betting.')};
+ const amount=reason?0:C.riskLimit(bank,[15,20,25,50].includes(cap)?cap:15,d,q.stressed);
+ return {win,loss,push,basis,ev,breakEven:1/d,amount,q,...info,exact:!!exact,
+  reason:reason||(!amount?'Risk limit below $15. No suggested stake.':'Qualified at the matched price. Check the book before betting.')};
 }
 function role(g,r,n){
  if(!live(g,n)||!r.player_id||!r.player||String(r.event_id)!==String(g.event_id)||Date.parse(r.start)!==Date.parse(g.start)||

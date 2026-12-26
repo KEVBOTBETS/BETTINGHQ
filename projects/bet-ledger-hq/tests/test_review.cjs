@@ -65,3 +65,13 @@ for(const sport of ['nba','nfl','ncaaf','ncaab']){
 for(const args of [['nhl','H1_TOTAL','over',1],['ncaab','Q1_TOTAL','over',1],['nba','H1_TOTAL','over',-1],['nhl','P1_ATS','home',-.25],['nhl','P1_ATS','home',0,{start:at}],['nhl','P1_ATS','home',0,{publication_at:'2026-12-22T00:00Z'}],['nhl','P1_ATS','home',0,{home:'Unknown'}]]){
  assert.ok(checkPeriod(...args).error);
 }
+
+const defaultPick=Review.assess(g,h,{...b,bank:1500},n);
+assert.equal(defaultPick.amount,15);
+assert.equal(defaultPick.meets,true);
+assert.equal(Review.assess(g,h,{...b,bank:1499},n).amount,0);
+const held=Review.assess({...g,selections:[{...g.selections[0],held:true,reasons:['Not calibrated']}]},h,b,n);
+assert.equal(held.meets,true);assert.equal(held.amount,0);assert.match(held.reason,/Not calibrated/);
+near(held.gap,.65-110/210);
+const entered=Review.assess(g,h,{...b,price:110},n);
+assert.equal(entered.meets,true);assert.equal(entered.amount,0);

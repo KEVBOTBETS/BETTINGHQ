@@ -110,6 +110,31 @@ def odds_coverage(games,now):
         'later_games':len(rows)-len(near),'later_unpriced_games':sum(not markets[g['game_id']] for g in rows if g not in near),
         'missing_games':[{'game_id':g['game_id'],'matchup':g['away']+' @ '+g['home'],'start':g['date'],'missing_markets':sorted({'ML','ATS','TOTAL'}-markets[g['game_id']])} for g in near if markets[g['game_id']]!={'ML','ATS','TOTAL'}]}
 
+def pregame_projection(game, now):
+    teams = [game[side+'_stats'] for side in ('home','away')]
+    def recent(team, period, hours):
+        row = team.get(period, {})
+        stamp = instant(row.get('observed_at'))
+        return stamp and 0 <= (now-stamp).total_seconds() <= hours*3600
+    current = all(recent(t,'current',24) for t in teams)
+    prior = all(recent(t,'prior',24*30) for t in teams)
+    game['stats_stale'] = not (current and prior)
+    if not current or game['source_stale']:
+        return {'ratings_known':False,'reason':'Source data stale or unavailable'}
+    if not prior:
+        # Keep a separately labelled forecast when historical services are down.
+        # Never feed expired prior rates into the model, or allow a stake.
+        if not all((number(t['current'].get('gp')) or 0) >= 20 and
+                   all((number(t['current'].get(k)) or 0)>0 for k in ('gf_pg','ga_pg'))
+                   for t in teams):
+            return {'ratings_known':False,'reason':'Insufficient current NHL goal rates'}
+        teams = [dict(current=t['current']) for t in teams]
+    result = project(*teams, game['home_rest'], game['away_rest'], game['neutral'])
+    if not prior:
+        result.update(current_only=True, reason='Current season only; prior stats missing. Research only.')
+    return result
+
+
 def main():
     now=datetime.now(timezone.utc);stamp=now.isoformat();today=now.astimezone(TORONTO).date()
     STATE.mkdir(exist_ok=True);OUT.mkdir(exist_ok=True)
@@ -165,7 +190,10 @@ def main():
         goalie_url='https://api.nhle.com/stats/rest/en/goalie/summary?isAggregate=false&isGame=false&start=0&limit=1000&cayenneExp=seasonId='+season_id+'%20and%20gameTypeId=2'
         goalie_raw=source(goalie_key,goalie_url,ttl=6*3600 if stats_year==season else 7*86400)
         goalie_data[stats_year]=challenger.goalie_index(goalie_raw,health[goalie_key]['observed_at'],stats_year) if health[goalie_key]['status']!='unavailable' else {}
-        if stats_year==season-1 and health[key]['status']!='unavailable':
+        # A failed refetch does not invalidate a recent, completed-season cache.
+        # Preserve the actual observation date and enforce the same 30-day limit.
+        seen=instant(health[key]['observed_at'])
+        if stats_year==season-1 and seen and 0 <= (now-seen).total_seconds() <= 30*86400:
             mapped=nhl.summary_teams(raw,{**prior,**current})
             for t in mapped.values():t['observed_at']=health[key]['observed_at']
             prior.update(mapped)
@@ -234,10 +262,7 @@ def main():
             previous=[p for p in ordered if p['date']<g['date'] and tid in (p['home_id'],p['away_id']) and p['state'] in ('pre','in','post') and not re.search('postpon|cancel|suspend',p['status'],re.I)]
             rest=max(0,(instant(g['date']).astimezone(TORONTO).date()-instant(previous[-1]['date']).astimezone(TORONTO).date()).days-1) if previous else None
             g[side+'_rest']=rest;g[side+'_stats']=t
-        g['projection']=project(g['home_stats'],g['away_stats'],g['home_rest'],g['away_rest'],g['neutral'])
-        timestamps=[(g[side+'_stats'].get(period,{}).get('observed_at'),limit) for side in ('home','away') for period,limit in [('current',24*3600),('prior',30*86400)]]
-        g['stats_stale']=any(not instant(t) or not -300<=(now-instant(t)).total_seconds()<=limit for t,limit in timestamps)
-        if g['stats_stale'] or g['source_stale']:g['projection']={'ratings_known':False,'reason':'Source data stale or unavailable'}
+        g['projection']=pregame_projection(g,now)
         g['challenger']=challenger.project(g,goalie_data,season,now) if g['state']=='pre' and instant(g['date'])>now else None
         if g['state']!='pre' or instant(g['date'])<=now:
             g['projection']=records.get(g['game_id'],{}).get('projection',{'ratings_known':False,'reason':'No frozen pregame forecast for this game'})
