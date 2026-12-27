@@ -1,29 +1,119 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-27T02:31:19.908Z",
+  "checked_at": "2026-12-27T03:03:35.942Z",
   "coverage": {
+    "nhl": {
+      "status": "available",
+      "reports": 30,
+      "checked_at": "2026-12-27T03:03:35.942Z"
+    },
     "ncaaf": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2026-12-27T02:31:19.908Z"
-    },
-    "nfl": {
-      "status": "available",
-      "reports": 371,
-      "checked_at": "2026-12-27T02:31:19.908Z"
-    },
-    "nhl": {
-      "status": "available",
-      "reports": 27,
-      "checked_at": "2026-12-27T02:31:19.908Z"
+      "checked_at": "2026-12-27T03:03:35.942Z"
     },
     "mlb": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2026-12-27T02:31:19.908Z"
+      "checked_at": "2026-12-27T03:03:35.942Z"
+    },
+    "nfl": {
+      "status": "available",
+      "reports": 371,
+      "checked_at": "2026-12-27T03:03:35.942Z"
     }
   },
   "events": [
+    {
+      "id": "odds|nfl|401873154|2026-12-28T01:20Z|TOTAL||under|Draft Kings|2026-12-27T03:03:35.942Z",
+      "kind": "odds",
+      "observed_at": "2026-12-27T03:03:35.942Z",
+      "sport": "nfl",
+      "event": "JAX @ DAL",
+      "start": "2026-12-28T01:20Z",
+      "pick": "Under 55.5",
+      "title": "Published odds changed",
+      "before": "-118 · line 55.5",
+      "after": "-108 · line 54.5",
+      "book": "Draft Kings",
+      "source_quote_at": "2026-12-27T02:58:29.522019+00:00",
+      "source": "Existing NFL board",
+      "note": "Your ticket keeps its original odds. Recheck the live book before placing a new wager."
+    },
+    {
+      "id": "odds|nfl|401873148|2026-12-27T18:00Z|ML||home|Draft Kings|2026-12-27T03:03:35.942Z",
+      "kind": "odds",
+      "observed_at": "2026-12-27T03:03:35.942Z",
+      "sport": "nfl",
+      "event": "ARI @ NO",
+      "start": "2026-12-27T18:00Z",
+      "pick": "NO ML",
+      "title": "Published odds changed",
+      "before": "-272",
+      "after": "-327",
+      "book": "Draft Kings",
+      "source_quote_at": "2026-12-27T02:58:29.521849+00:00",
+      "source": "Existing NFL board",
+      "note": "Your ticket keeps its original odds. Recheck the live book before placing a new wager."
+    },
+    {
+      "id": "price-limit|nfl|401873148|2026-12-27T18:00Z|ML||home|Draft Kings|2026-12-27T03:03:35.942Z",
+      "kind": "price-limit",
+      "observed_at": "2026-12-27T03:03:35.942Z",
+      "sport": "nfl",
+      "event": "ARI @ NO",
+      "start": "2026-12-27T18:00Z",
+      "pick": "NO ML",
+      "title": "Price below published minimum",
+      "before": "-272",
+      "after": "-327",
+      "book": "Draft Kings",
+      "source_quote_at": "2026-12-27T02:58:29.521849+00:00",
+      "source": "Published price policy",
+      "note": "Minimum -274 at unchanged line none. Uses the saved forecast, not a new model approval. Confirm current odds and qualification; scheduled observations can miss intervening moves."
+    },
+    {
+      "id": "injury|nhl:2:Josh Norris|2026-12-27T03:03:35.942Z",
+      "kind": "injury",
+      "observed_at": "2026-12-27T03:03:35.942Z",
+      "sport": "nhl",
+      "title": "New availability report",
+      "event": "Buffalo Sabres",
+      "pick": "Josh Norris",
+      "before": "Not in the previous dated report",
+      "after": "Day-To-Day · Undisclosed",
+      "source_quote_at": "2026-12-27T02:55Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nhl:37:Victor Olofsson|2026-12-27T03:03:35.942Z",
+      "kind": "injury",
+      "observed_at": "2026-12-27T03:03:35.942Z",
+      "sport": "nhl",
+      "title": "New availability report",
+      "event": "Vegas Golden Knights",
+      "pick": "Victor Olofsson",
+      "before": "Not in the previous dated report",
+      "after": "Out · Undisclosed",
+      "source_quote_at": "2026-12-27T02:53Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nhl:37:Rasmus Andersson|2026-12-27T03:03:35.942Z",
+      "kind": "injury",
+      "observed_at": "2026-12-27T03:03:35.942Z",
+      "sport": "nhl",
+      "title": "New availability report",
+      "event": "Vegas Golden Knights",
+      "pick": "Rasmus Andersson",
+      "before": "Not in the previous dated report",
+      "after": "Out · Lower Body",
+      "source_quote_at": "2026-12-27T02:52Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
     {
       "id": "odds|props|401873155|2026-12-29T01:15Z|Rushing yards|Jared Goff|over|BetMGM|2026-12-27T02:31:19.908Z",
       "kind": "odds",
@@ -2811,90 +2901,6 @@
       "before": "Active",
       "after": "Active · Rosengarten (concussion) doesn't have an injury designation for Sunday's Week 16 matchup against the Browns.",
       "source_quote_at": "2026-12-26T04:04Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:2:Dalton Kincaid|2026-12-26T06:08:32.269Z",
-      "kind": "injury",
-      "observed_at": "2026-12-26T06:08:32.269Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Buffalo Bills",
-      "pick": "Dalton Kincaid",
-      "before": "Not in the previous dated report",
-      "after": "Questionable · Leg",
-      "source_quote_at": "2026-12-26T05:33Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:2:DJ Moore|2026-12-26T06:08:32.269Z",
-      "kind": "injury",
-      "observed_at": "2026-12-26T06:08:32.269Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Buffalo Bills",
-      "pick": "DJ Moore",
-      "before": "Not in the previous dated report",
-      "after": "Questionable · Knee",
-      "source_quote_at": "2026-12-26T03:44Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:2:Khalil Shakir|2026-12-26T06:08:32.269Z",
-      "kind": "injury",
-      "observed_at": "2026-12-26T06:08:32.269Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Buffalo Bills",
-      "pick": "Khalil Shakir",
-      "before": "Not in the previous dated report",
-      "after": "Active · Shakir caught seven of 10 targets for 103 yards and a touchdown in Friday's 24-20 win over the Broncos.",
-      "source_quote_at": "2026-12-26T02:59Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:6:Shavon Revel Jr.|2026-12-26T06:08:32.269Z",
-      "kind": "injury",
-      "observed_at": "2026-12-26T06:08:32.269Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "Dallas Cowboys",
-      "pick": "Shavon Revel Jr.",
-      "before": "Active",
-      "after": "Active · Revel (finger/ribs) does not have an injury designation for Sunday's matchup against Jacksonville, Patrik Walker of the Cowboys' official site reports.",
-      "source_quote_at": "2026-12-26T05:25Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:7:RJ Harvey|2026-12-26T06:08:32.269Z",
-      "kind": "injury",
-      "observed_at": "2026-12-26T06:08:32.269Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Denver Broncos",
-      "pick": "RJ Harvey",
-      "before": "Not in the previous dated report",
-      "after": "Active · Harvey carried the ball eight times for 33 yards and caught five of six targets for 49 yards in Friday's 24-20 loss to Buffalo.",
-      "source_quote_at": "2026-12-26T03:21Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:7:Jonah Coleman|2026-12-26T06:08:32.269Z",
-      "kind": "injury",
-      "observed_at": "2026-12-26T06:08:32.269Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Denver Broncos",
-      "pick": "Jonah Coleman",
-      "before": "Not in the previous dated report",
-      "after": "Active · Coleman carried the ball 10 times for 30 yards and caught all three of his targets for 22 yards in Friday's 24-20 loss to the Bills.",
-      "source_quote_at": "2026-12-26T03:17Z",
       "source": "ESPN injuries",
       "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
     }
