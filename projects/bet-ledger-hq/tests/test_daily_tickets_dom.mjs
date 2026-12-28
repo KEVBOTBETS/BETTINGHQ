@@ -14,7 +14,19 @@ try{for(const file of ['value-core.js','daily-tickets-core.js','betsync.js','dai
  change('#daily-budget','45');$('#daily-top').click();assert.equal(w.document.querySelectorAll('.daily-slip-row').length,3);assert.match($('#daily-totals').textContent,/\$45.00/);assert.equal($('#daily-image').disabled,false);
  change('[data-daily-amount="0"]','20');assert.equal($('#daily-image').disabled,true);change('[data-daily-amount="0"]','15');$('#daily-save').click();$('#daily-clear').click();assert.equal(w.document.querySelectorAll('.daily-slip-row').length,0);$('#daily-restore').click();assert.equal(w.document.querySelectorAll('.daily-slip-row').length,3);$('#daily-image').click();assert.match(download,/daily-singles.*png/);
  for(const sport of sports){$('#daily-clear').click();change('#daily-sport',sport);assert.equal(w.document.querySelectorAll('.daily-option').length,4);assert.match($('#daily-history').textContent,/40–20–0/);}
- fail=true;$('#daily-refresh').click();await new Promise(r=>setTimeout(r,20));assert.equal(w.document.querySelectorAll('.daily-option').length,0);fail=false;$('#daily-refresh').click();await new Promise(r=>setTimeout(r,20));assert.equal(w.document.querySelectorAll('.daily-option').length,4);
+ // A price request for the old publication can complete after a failed reload.
+ let finishPrices;
+ w.PublicLines={refresh:()=>new Promise(resolve=>{finishPrices=resolve})};
+ change('#daily-sport','nba');
+ fail=true;$('#daily-refresh').click();await new Promise(r=>setTimeout(r,0));
+ const failedStatus=$('#daily-status').textContent;
+ assert.match(failedStatus,/publication is unavailable/);
+ finishPrices({unavailable:1,updated:0});
+ await new Promise(r=>setTimeout(r,0));
+ assert.equal($('#daily-status').textContent,failedStatus);
+ assert.equal(w.document.querySelectorAll('.daily-option').length,0);
+ delete w.PublicLines;
+ fail=false;$('#daily-refresh').click();await new Promise(r=>setTimeout(r,20));assert.equal(w.document.querySelectorAll('.daily-option').length,4);
  $('#daily-clear').click();for(const g of system.games){g.forecast_available=true;g.p_home=.64;g.home='Home';g.away='Away';for(const q of g.selections)q.fresh=false;}
  $('#daily-refresh').click();await new Promise(r=>setTimeout(r,20));assert.equal(w.document.querySelectorAll('.daily-option').length,4);assert.match($('#daily-options').textContent,/Forecast only/);assert.match($('#daily-options').textContent,/stake \$0/);$('#daily-top').click();assert.equal(w.document.querySelectorAll('.daily-slip-row').length,0);
  console.log('Daily ticket DOM: seven leagues, populated choices, research/ROI labels, capped budget, private save/restore, PNG export and unavailable-feed recovery passed');

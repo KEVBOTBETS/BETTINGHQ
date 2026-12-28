@@ -173,7 +173,8 @@
   if(!source||state.failed||!window.PublicLines)return;
   const sport=params().sport,date=params().date;
   const stats=await window.PublicLines.refresh(source,sport,date);
-  if(source===state.system&&sport===params().sport&&date===params().date){
+  // A slow price check must not replace a newer loading or failure message.
+  if(!state.busy&&!state.failed&&source===state.system&&sport===params().sport&&date===params().date){
    $('#daily-status').textContent='Game publication '+new Date(source.generated_at).toLocaleString('en-CA',{timeZone:'America/Toronto'})+' ET'+
     (stats.updated?' · '+stats.updated+' exact prices refreshed':'')+(stats.unavailable?' · Live check incomplete. Original timestamps retained.':'');
    render();
