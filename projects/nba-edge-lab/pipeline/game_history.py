@@ -42,7 +42,7 @@ def game(row, league):
             "start": row.get("date_utc") or row.get("tipoff") or row.get("date"),
             "completed": row.get("completed"),
             "matchup": row.get("matchup") or f'{away.get("abbr")} @ {home.get("abbr")}',
-            "version":p.get("model_version") or A.VERSION, "raw_margin":p.get("raw_mu"), "margin": p.get("mu", p.get("margin")), "total": p.get("proj_total", p.get("total")),
+            "version":p.get("model_version") or A.VERSION, "raw_margin":p.get("raw_mu"), "raw_total":p.get("team_total",p.get("total")), "margin": p.get("mu", p.get("margin")), "total": p.get("proj_total", p.get("total")),
             "probability": row.get("p_home"), "market_snapshot": market_snapshot(row),
             "market_spread": o.get("spread_home", -p["market_margin"] if p.get("market_margin") is not None else None),
             "market_total": o.get("total", p.get("market_total")),

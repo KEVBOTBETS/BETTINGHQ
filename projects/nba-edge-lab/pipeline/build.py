@@ -112,15 +112,16 @@ def main(argv=None, root=None):
     BASE='https://site.api.espn.com/apis/site/v2/sports/basketball/'+route+'/'
     now=datetime.now(timezone.utc);stamp=now.isoformat();today=now.astimezone(ET).date();season=today.year+(today.month>=8)
     cache=read(STATE/'sources.json',{});health={}
-    def source(key,url,ttl=0):
+    def source(key,url,ttl=0,parser=None):
         old=cache.get(key) or {};at=model.instant(old.get('observed_at'))
         if at and 0<=(now-at).total_seconds()<ttl:
             health[key]={'status':'cached','observed_at':old['observed_at'],'url':url};return old['data']
         if not args.offline:
             try:
-                data=fetch(url);cache[key]={'data':data,'observed_at':stamp};health[key]={'status':'ok','observed_at':stamp,'url':url};return data
+                data=parser(public_odds.download(url)) if parser else fetch(url);cache[key]={'data':data,'observed_at':stamp};health[key]={'status':'ok','observed_at':stamp,'url':url};return data
             except (OSError,ValueError) as exc:error=type(exc).__name__+': '+str(exc)[:160]
         else:error='Offline'
+        if parser and (not at or not 0<=(now-at).total_seconds()<=6*3600):old={}
         health[key]={'status':'retained' if old else 'unavailable','observed_at':old.get('observed_at'),'url':url,'error':error};return old.get('data',{})
     dates={today+timedelta(days=i) for i in range(-10,9)}
     pending=read(STATE/'model_accuracy.json',{'records':{}})
@@ -200,19 +201,32 @@ def main(argv=None, root=None):
         fit=fit_margins(pending,now,season)
         from .college_history import fit as fit_college_history
         college_history=fit_college_history(pending,now,season)
+        from .college_market import check_totals
+        totals=check_totals(pending,now,season)
+        from .college_context import collect, recent, profile, lean
+        feeds=collect(source,season,now)
+        last,margins=recent(ordered,teams,now)
     else:fit=residual_fit(pending,now)
     board=[]
     for g in ordered:
         if g in upcoming and not g['source_stale']:
-            g['projection']=model.project(teams.get(g['home']['id'],{}),teams.get(g['away']['id'],{}),now,g['neutral'],fit=fit,college=college)
+            context=None
+            if college:
+                context={side:profile(g,side,teams.get(g[side]['id'],{}),feeds,last) for side in ('home','away')}
+                g['college_context']=context
+            g['projection']=model.project(teams.get(g['home']['id'],{}),teams.get(g['away']['id'],{}),now,g['neutral'],fit=fit,college=college,context=context)
+            if college and not g['projection']['ratings_known']:
+                g['watch_lean']=lean(g,teams,margins,now)
         else:g['projection']={'ratings_known':False,'reason':'No new forecast after tipoff'}
         if college:
             from .college_market import project_market
-            g['projection']=project_market(g,now,college_history)
+            g['projection']=project_market(g,now,college_history,totals)
         g['p_home']=g['projection'].get('p_home')
         g['team_model_inputs']={side:{'name':g[side].get('name'),'current':teams.get(g[side]['id'],{}).get('current',{}),'prior':teams.get(g[side]['id'],{}).get('prior',{})} for side in ('home','away')}
         if college:
-            for offer in g['quotes']:offer.setdefault('source_url','https://www.espn.com/mens-college-basketball/odds')
+            for offer in g['quotes']:
+                if offer.get('source')=='ESPN public odds':
+                    offer['source_url']='https://www.espn.com/mens-college-basketball/scoreboard/_/date/'+g['day'].replace('-','')
         board.extend(model.candidates(g,now))
         # One original named-book bundle for independent market comparison history.
         ml=[q for q in g['quotes'] if q['market']=='ML']
@@ -245,15 +259,18 @@ def main(argv=None, root=None):
             if not at or not 0<=(now-at).total_seconds()<=72*3600:continue
             injuries.append({'team':t.get('displayName') or t.get('team',{}).get('displayName'),'name':a.get('athlete',{}).get('displayName'),
                 'position':a.get('athlete',{}).get('position',{}).get('abbreviation'),'status':a.get('status'),'reported_at':a['date'],'detail':a.get('shortComment'),'source':'ESPN'})
+    if college:
+        injuries.extend(row for group in feeds['reports'].values() for row in group)
     near=[g for g in upcoming if model.instant(g['tipoff'])<=now+timedelta(hours=24)]
     coverage={g['game_id']:public_odds.covered_markets(g,now) for g in upcoming}
     priced=sum(bool(coverage[g['game_id']]) for g in near)
-    meta={'generated_at':stamp,'season':season,'season_label':f'{season-1}-{str(season)[-2:]}','league':league,'model_version':(('ncaab-scoring-research-1.1' if fit and fit.get('active') else 'ncaab-scoring-research-1.0') if college else model.VERSION),
+    meta={'generated_at':stamp,'season':season,'season_label':f'{season-1}-{str(season)[-2:]}','league':league,'model_version':('ncaab-context-2.0' if college else model.VERSION),
         'model_mode':'research','automatic_qualification':False,'residual_fit':fit,'database':{'player_game_rows':len(players),'completed_games':sum(g['completed'] for g in ordered),'current_team_games':{t['abbr']:t.get('games') for t in current.values()}},'college':college,'timezone':'America/Toronto','max_odds_age_hours':1.5,
         'source_status':'partial' if any(s['status'] in ('retained','unavailable') for s in health.values()) else 'live-data','sources':health,
         'public_odds_attempts':attempts,'counts':{'games':len(upcoming),'teams':len(teams),'qualified':0,'players':len(players),'forecast_games':sum(g['projection'].get('ratings_known',False) for g in upcoming)},
         'odds_health':{'status':'ok' if all(coverage[g['game_id']]=={'ML','ATS','TOTAL'} for g in near) else 'partial','window_hours':24,'window_games':len(near),'window_priced_games':priced,'upcoming_games':len(upcoming),'priced_games':sum(bool(v) for v in coverage.values()),'later_unpriced_games':sum(not coverage[g['game_id']] for g in upcoming if g not in near)},
-        'limitations':['Scoring-rate research baseline; probabilities are not calibrated or promoted to automatic bets.','Prior-year scoring has limited roster continuity. No player injury adjustment.','All observed markets remain research selections; no automatic BEST BET labels.','Prices are snapshots. Stats and standings are season-labeled. Missing source fields remain missing.']}
+        'limitations':['Scoring-rate research baseline; probabilities are not calibrated or promoted to automatic bets.','Injury reports widen uncertainty; missing reports do not confirm availability.' if college else 'Prior-year scoring has limited roster continuity. No player injury adjustment.','All observed markets remain research selections; no automatic BEST BET labels.','Prices are snapshots. Stats and standings are season-labeled. Missing source fields remain missing.']}
+    if college:meta['total_check']=totals
     outputs={'meta':meta,'games':ordered,'board':board,'standings':{'season':season,'generated_at':stamp,'teams':list(current.values())},'teams':{'season':season,'generated_at':stamp,'teams':list(teams.values())},'players':{'season':season,'generated_at':stamp,'players':players},'leaders':leader_data,'news':news,'injuries':injuries,'results':[g for g in ordered if g['completed']]}
     for name,data in outputs.items():write(OUT/(name+'.json'),data)
     # Only public statistics/observations are stored; never browser wager state.

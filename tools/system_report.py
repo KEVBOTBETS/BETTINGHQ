@@ -103,6 +103,8 @@ def build(root=ROOT,now=None,staged=None):
    news=[{'title':n.get('headline') or n.get('title'),'url':n.get('url') or (n.get('links') or {}).get('web',{}).get('href'),'published_at':n.get('published') or n.get('published_at')} for n in news if isinstance(n,dict)] if isinstance(news,list) else []
    news=[n for n in news if n['title'] and str(n['url']).startswith('https://')][:5]
    context={k:g[k] for k in ['venue','broadcast','home_goalie','away_goalie','nhl_game_id'] if k in g}
+   if sport=='ncaab' and fresh and not g.get('source_stale'):
+    context.update(college=g.get('college_context'),watch_lean=g.get('watch_lean') if not ready else None)
    if sport in ('ncaab','ncaaf','nfl','nba') and ready:
     from statistics import median
     pairs={}
