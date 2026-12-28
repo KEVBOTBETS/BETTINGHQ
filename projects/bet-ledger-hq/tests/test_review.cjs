@@ -75,3 +75,40 @@ assert.equal(held.meets,true);assert.equal(held.amount,0);assert.match(held.reas
 near(held.gap,.65-110/210);
 const entered=Review.assess(g,h,{...b,price:110},n);
 assert.equal(entered.meets,true);assert.equal(entered.amount,0);
+
+c.status.type.state='pre';
+for(const sport of ['nfl','ncaaf','nba','nhl','ncaab','mlb','wnba']){
+ const game={...g,sport,id:sport+'|42',selections:[{...g.selections[0],book:'DraftKings',price:-113,observed_at:new Date(n-600000).toISOString()}]};
+ const rows=PublicLines.parse(game,body,at,n);
+ assert.equal(rows.length,2);
+ PublicLines.merge(game,rows,n);
+ const quotes=KevDailyTickets.board({games:[game]},h,{now:n}).prices;
+ assert.equal(quotes.length,1);
+ assert.equal(quotes[0].price,-120);
+ assert.ok(!quotes[0].qualified&&quotes[0].held);
+ assert.equal(Review.offers(game,h,n+16*60000).length,0);
+ assert.equal(game.publication_at,at);
+}
+{
+ const g2={...g,selections:[{...g.selections[0],market:'ATS',book:'DraftKings',line:-3,observed_at:new Date(n-600000).toISOString()}]};
+ const lines=PublicLines.parse(g2,body,at,n).map(q=>({...q,market:'ATS',line:q.side==='home'?-4:4}));
+ PublicLines.merge(g2,lines,n);
+ assert.ok(g2.selections.every(q=>q.reference_only&&!q.qualified));
+ assert.equal(Review.offers(g2,h,n).length,0);
+}
+
+// Scoreboards send HTTP timestamps (not ISO). Reject stale cached responses.
+(async()=>{
+ const old=global.fetch;
+ try{
+  const now=Date.now(),date=KevDailyTickets.day(now);
+  for(const [sport,age] of [['nfl',0],['ncaab',901]]){
+   const testGame={...g,sport,start:new Date(now+3600000).toISOString()};
+   global.fetch=async()=>({ok:true,headers:{get:k=>k==='date'?new Date(now).toUTCString():String(age)},
+    json:async()=>({events:[{...body.events[0],date:testGame.start}]})});
+   const quotes=PublicLines.load(sport,date,[testGame]);
+   if(age)await assert.rejects(quotes,/Unverified scoreboard/);
+   else assert.equal((await quotes).get(g.id).length,2);
+  }
+ }finally{global.fetch=old}
+})().catch(e=>{console.error(e);process.exitCode=1});

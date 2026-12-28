@@ -34,3 +34,10 @@ const forecastGame={...game,forecast_available:true,p_home:.72,home:'HOME',away:
 const forecasts=C.shortlist({games:[forecastGame]},evidence,{now});assert.equal(forecasts.length,1);assert.equal(forecasts[0].bettable,false);assert.equal(forecasts[0].price,null);assert.equal(C.stake(forecasts[0],{bankroll:5000}).amount,0);assert.ok(C.ticket(forecasts,{[forecasts[0].id]:5},{now}).errors.length);
 assert.equal(C.shortlist({games:[{...forecastGame,publication_at:'2026-11-17T08:00Z'}]},evidence,{now}).length,0);
 assert.equal(C.shortlist({games:Array.from({length:14},(_,i)=>({...forecastGame,id:'nba|'+i}))},evidence,{now}).length,10);
+
+{
+ const rows=[{...q,price:-125},{...q,price:105,side:'away'}, {...q,price:-105,book:'Second'}, {...q,price:-115,book:'Second',side:'away',observed_at:new Date(now-3000).toISOString()}];
+ const result=C.shop({...game,selections:rows},now).comparisons.get('ML|home|');
+ assert.equal(result.list.length,2);assert.equal(result.list[0].book,'Second');
+ assert.equal(result.paired,1);assert.ok(result.median>.53&&result.median<.54);
+}

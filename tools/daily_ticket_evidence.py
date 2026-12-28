@@ -17,6 +17,27 @@ def instant(v):
  except ValueError:return None
 def decimal(p):
  p=number(p);return 1+(p/100 if p>0 else 100/-p) if p is not None and abs(p)>=100 else None
+def check_confidence(values):
+ # Chronological comparison on a disjoint set of game dates. Only reduce
+ # confidence. Leave displayed probabilities and eligibility rules intact.
+ rows=[v for v in values if v['status'] in ('Win','Loss') and v['home_probability'] is not None and 0<v['home_probability']<1 and v['home_probability']!=.5]
+ zone=ZoneInfo('America/Toronto')
+ days=sorted({v['start'].astimezone(zone).date() for v in rows})
+ if len(days)<12:return None
+ cut=days[2*len(days)//3]
+ test=[v for v in rows if v['start'].astimezone(zone).date()>=cut]
+ cutoff=min(x['captured'] for x in test)
+ train=[v for v in rows if v['settled']<cutoff and v['start'].astimezone(zone).date()<cut]
+ if len(test)<30 or len(train)<60:return None
+ def delta(row):return abs(row['home_probability']-.5)
+ # Regularize the slope toward 1, restricting the correction to 30%.
+ slope=max(.7,min(1.,(2+sum(delta(v)*(.5 if v['status']=='Win' else -.5) for v in train))/(2+sum(delta(v)**2 for v in train))))
+ def loss(k):return sum((.5+k*delta(v)-int(v['status']=='Win'))**2 for v in test)/len(test)
+ base,trial=loss(1),loss(slope)
+ return dict(train=len(train),test=len(test),original_brier=round(base,5),trial_brier=round(trial,5),
+             scale=round(slope,4) if trial<base*.99 else 1,hit_rate=sum(v['status']=='Win' for v in test)/len(test),
+             expected=.5+sum(delta(v) for v in test)/len(test))
+
 def build(performance,moneyline,spreads,now=None):
  now=now or datetime.now(timezone.utc);samples={};seasons={}
  def add(r,market,status,price=None,quote=None):
@@ -28,7 +49,7 @@ def build(performance,moneyline,spreads,now=None):
   # No postgame prices, no historical quote backfills, no double-counted sides.
   priced=bool(d and qt and qt<=capture and qt<start and (capture-qt).total_seconds()<=5400)
   old=samples.get(key)
-  row=dict(sport=sport,version=version,season=season,market=market,status=status,price=price if priced else None,decimal=d if priced else None,start=start,captured=capture,home_probability=number(r.get("p")))
+  row=dict(sport=sport,version=version,season=season,market=market,status=status,price=price if priced else None,decimal=d if priced else None,start=start,captured=capture,settled=settled,home_probability=number(r.get("p")))
   if not old or priced and old['decimal'] is None or capture<old['captured'] and not(old['decimal'] and not priced):samples[key]=row
  for r in performance.get('records',[]):
   sport=r.get('sport');event=str(r.get('id'));version=r.get('version') or 'unversioned';seasons[(sport,event,version)]=r.get('season')
@@ -37,7 +58,10 @@ def build(performance,moneyline,spreads,now=None):
   for market,forecast,line,actual in [('ATS',r.get('margin'),r.get('market_margin'),r.get('actual_margin')),('TOTAL',r.get('total'),r.get('market_total'),r.get('actual_total'))]:
    f,l,a=number(forecast),number(line),number(actual)
    if None in (f,l,a) or f==l:continue
-   outcome=(1 if f>l else -1)*(a-l);add(r,market,'Win' if outcome>0 else 'Loss' if outcome<0 else 'Push')
+   outcome=(1 if f>l else -1)*(a-l)
+   pair=(r.get('frozen_prices') or {}).get(market) or {}
+   price=pair.get('positive' if f>l else 'negative') if pair.get('book') else None
+   add(r,market,'Win' if outcome>0 else 'Loss' if outcome<0 else 'Push',price,pair.get('at'))
  for r in moneyline.get('records',[]):add(r,'ML',(r.get('result') or {}).get('status'),r.get('price'),r.get('quote_at'))
  for r in spreads.get('records',[]):
   if r.get('cohort') not in ('prediction','recommended'):continue
@@ -60,5 +84,5 @@ def build(performance,moneyline,spreads,now=None):
     if hp is None or not 0<hp<1:continue
     bucket=str(int(max(hp,1-hp)*10))+':'+str(int(sample['decimal']*4))
     buckets.setdefault(bucket,[]).append(sample)
-  rows.append(dict(buckets={k:metrics(v) for k,v in buckets.items()},sport=sport,market=market,version=version,season=season,all=metrics(values),preferred=metrics(preferred)))
+  rows.append(dict(confidence=check_confidence(values) if market=='ML' else None,buckets={k:metrics(v) for k,v in buckets.items()},sport=sport,market=market,version=version,season=season,all=metrics(values),preferred=metrics(preferred)))
  return dict(schema=1,generated_at=now.isoformat(),cohorts=rows,policy='First pregame forecasts; one outcome per event, market, season and model version. ROI is simulated at original recorded prices, not actual wager returns. Preferred-price samples use -150 through +200. Missing prices cannot establish profitability. No automatic model promotion.')

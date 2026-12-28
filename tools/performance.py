@@ -53,10 +53,21 @@ def normalize(sport, row):
     margin=number((number(row.get('proj_home')) or 0)-(number(row.get('proj_away')) or 0)) if mlb and number(row.get('proj_home')) is not None and number(row.get('proj_away')) is not None else number(projection.get('mu')) if nhl else number(row.get('margin'))
     total=number(row.get('proj_total') if mlb else projection.get('total') if nhl else row.get('total'))
     spread=number(row.get('market_spread'))
+    # Only the pair frozen with this forecast can supply an historical price.
+    # In the basketball feed price is home/over and opposite_price is away/under.
+    offers={}
+    if sport in ('nba','ncaab'):
+        for key,market_name in [('market_spread_source','ATS'),('market_total_source','TOTAL')]:
+            src=row.get(key) or {}
+            at=instant(src.get('observed_at'))
+            prices=[number(src.get(k)) for k in ('price','opposite_price')]
+            if (src.get('book') and at and 0<=(captured-at).total_seconds()<=5400
+                    and all(x is not None and 100<=abs(x)<=100000 for x in prices)):
+                offers[market_name]={'positive':prices[0],'negative':prices[1],'book':src['book'],'at':at.isoformat()}
     return {'id':str(event),'sport':sport,'matchup':matchup,'start':start.isoformat(),'captured_at':captured.isoformat(),
         'season':row.get('season') or start.year,'version':row.get('model_version') or row.get('version') or row.get('snapshot_policy') or 'legacy',
         'p':p,'y':int(h>a),'market':market,'margin':margin,'total':total,
-        'market_margin':-spread if spread is not None else None,'market_total':number(row.get('market_total')),
+        'frozen_prices':offers,'market_margin':-spread if spread is not None else None,'market_total':number(row.get('market_total')),
         'actual_margin':h-a,'actual_total':h+a,'home_score':h,'away_score':a,
         'result_at':result.get('verified_at') if nhl else row.get('graded_at'),
         'challenger':row.get('challenger') if nhl else None},None

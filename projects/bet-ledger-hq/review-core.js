@@ -2,7 +2,7 @@
 (function(root){
 'use strict';
 const V=root.BetValue, C=root.KevDailyTickets;
-const leagues=['nfl','ncaaf','nba','ncaab','nhl'];
+const leagues=C.sports;
 const live=(g,n)=>!!g&&leagues.includes(g.sport)&&Date.parse(g.start)>n&&g.forecast_available===true&&
  Number.isFinite(g.p_home)&&g.p_home>0&&g.p_home<1&&V.fresh(g.publication_at,n,['ncaaf','ncaab'].includes(g.sport)?4:6);
 const same=(q,m,s,l)=>q.market===m&&q.side===s&&(m==='ML'||V.number(q.line)===l);

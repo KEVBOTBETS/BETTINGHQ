@@ -1,6 +1,38 @@
 (function(root,factory){const C=factory(typeof module==='object'?require('./value-core.js'):root.BetValue);if(typeof module==='object')module.exports=C;else root.KevDailyTickets=C;})(typeof globalThis==='undefined'?this:globalThis,function(V){
  'use strict';const sports=['nfl','ncaaf','nba','ncaab','nhl','mlb','wnba'];
  const day=t=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/Toronto',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(t));
+ const priceHours=s=>['nba','nhl','ncaab'].includes(s)?1.5:s==='ncaaf'?3:4;
+ const isCurrent=(q,g,now)=>q.fresh&&q.odds_verified!==false&&!q.reference_only&&q.price_source!=='model'&&
+  (!q.quote_status||q.quote_status==='observed')&&!q.filtered&&!q.validation_policy?.paused&&q.book&&
+  !/model|unknown|unavailable|unspecified/i.test(q.book)&&V.decimal(q.price)!==null&&
+  V.fresh(q.observed_at,now,q.refresh_only ? .25:priceHours(g.sport))&&Date.parse(q.observed_at)<Date.parse(g.start);
+ const bookKey=q=>q.book.toLowerCase().replace(/ via espn$/,'').replace(/[^a-z0-9]/g,'');
+ const contract=q=>[q.market,q.side,q.line??''].join('|');
+ function shop(g,now){
+  const prices=new Map();
+  for(const q of g.selections||[]){
+   if(!isCurrent(q,g,now))continue;
+   const k=contract(q),book=bookKey(q);if(!prices.has(k))prices.set(k,new Map());
+   const group=prices.get(k),old=group.get(book);
+   if(!old||Date.parse(q.observed_at)>Date.parse(old.observed_at))group.set(book,q);
+  }
+  const comparisons=new Map();
+  for(const [k,books] of prices){
+   const fair=[],list=[];
+   for(const [b,q] of books){
+    const side={home:'away',away:'home',over:'under',under:'over'}[q.side];
+    const other=prices.get(contract({...q,side,line:q.market==='ATS'?-q.line:q.line}))?.get(b);
+    list.push({book:q.book,price:q.price,observed_at:q.observed_at});
+    if(!other||Date.parse(q.observed_at)!==Date.parse(other.observed_at))continue;
+    const a=1/V.decimal(q.price),sum=a+1/V.decimal(other.price);
+    if(sum>=.98&&sum<=1.25)fair.push(a/sum);
+   }
+   fair.sort((a,b)=>a-b);const m=Math.floor(fair.length/2);
+   comparisons.set(k,{list:list.sort((a,b)=>V.decimal(b.price)-V.decimal(a.price)),paired:fair.length,
+    median:fair.length?(fair[m]+fair[Math.floor((fair.length-1)/2)])/2:null});
+  }
+  return {prices,comparisons};
+ }
  const key=r=>[r.game_id,r.market,r.side,r.line??'',r.book,r.price,r.model_version,r.probability,r.push_prob,r.qualified].join('|');
  function history(evidence,g,q){const version=q.model_version||'unversioned';return (evidence?.cohorts||[]).filter(r=>r.sport===g.sport&&r.market===q.market&&r.version===version&&(!g.season||Number(r.season)===Number(g.season))).sort((a,b)=>Number(b.season)-Number(a.season))[0]||null;}
  const evidenceRank=r=>{const h=r.history?.preferred;return h?.n>=30&&h?.dates>=10?(h.roi>0?1:-1):0;};
@@ -23,19 +55,20 @@
  }
  function options(system,evidence,{sport='all',now=Date.now(),date=day(now),allMarkets=false,quoted=false,minDecimal=1+100/150,maxDecimal=3}={}){
   const rows=[];for(const g of system?.games||[]){if(g.forecast_available===false||!Number.isFinite(Date.parse(g.start))||sport!=='all'&&g.sport!==sport||!sports.includes(g.sport)||Date.parse(g.start)<=now||day(g.start)!==date||!V.fresh(g.publication_at,now,['ncaaf','ncaab'].includes(g.sport)?4:6))continue;
-   const unique=new Map();for(const q of g.selections||[]){const d=V.decimal(q.price),p=V.number(q.probability),push=V.number(q.push_prob)??0;
-    if(q.odds_verified===false||q.filtered||q.validation_policy?.paused||!['ML','ATS','TOTAL'].includes(q.market)||q.market!=='ML'&&V.number(q.line)===null||!(['ML','ATS'].includes(q.market)?['home','away']:['over','under']).includes(q.side)||!q.fresh||!q.book||/model|unknown|unavailable|unspecified/i.test(q.book)||q.price_source==='model'||q.reference_only||q.quote_status&&q.quote_status!=='observed'||d===null||d<minDecimal-1e-9||d>maxDecimal||!V.fresh(q.observed_at,now,['nba','nhl','ncaab'].includes(g.sport)?1.5:g.sport==='ncaaf'?3:4)||Date.parse(q.observed_at)>=Date.parse(g.start)||p===null||p<=0||(!quoted&&p<=.5)||p>=1||push<0||push>=1)continue;
-    const h=history(evidence,g,q),stressed=Math.max(0,p-.03),ev=(1-push)*(p*d-1),stressEV=(1-push)*(stressed*d-1),target=stressed>0?V.american((1+.02/(1-push))/stressed):null;
+   const unique=new Map(),market=shop(g,now);for(const q of g.selections||[]){const d=V.decimal(q.price),p=V.number(q.probability),push=V.number(q.push_prob)??0;
+    if(!isCurrent(q,g,now)||market.prices.get(contract(q))?.get(bookKey(q))!==q||!['ML','ATS','TOTAL'].includes(q.market)||q.market!=='ML'&&V.number(q.line)===null||!(['ML','ATS'].includes(q.market)?['home','away']:['over','under']).includes(q.side)||d<minDecimal-1e-9||d>maxDecimal||p===null||p<=0||(!quoted&&p<=.5)||p>=1||push<0||push>=1)continue;
+    const h=history(evidence,g,q),scale=q.market==='ML'&&V.fresh(evidence?.generated_at,now,24)?h?.confidence?.scale:1,
+     reserve=scale>=.7&&scale<1&&p>.5?(p-.5)*(1-scale):0,stressed=Math.max(0,p-.03-reserve),ev=(1-push)*(p*d-1),stressEV=(1-push)*(stressed*d-1),target=stressed>0?V.american((1+.02/(1-push))/stressed):null;
     // The preferred list has model-positive research ideas, never invented offers.
     if(ev<=0&&!quoted)continue;
     const bucket=h?.buckets?.[Math.floor(p*10)+':'+Math.floor(d*4)],stamp=Date.parse(evidence?.generated_at);
-    const tracked=g.sport==='ncaab'&&q.market==='ML'&&q.tier==='RESEARCH'&&q.model_version&&g.season&&g.forecast_available&&Number.isFinite(g.p_home)&&Math.abs(p-(q.side==='home'?g.p_home:1-g.p_home))<.00001&&p>.5&&Number.isFinite(stamp)&&stamp<=now&&now-stamp<=24*3600000&&bucket?.priced>=100&&bucket.n>=100&&bucket.dates>=20&&bucket.roi>0&&bucket.lower*d>=1.02&&stressEV>=.02;
+    const tracked=!q.refresh_only&&g.sport==='ncaab'&&q.market==='ML'&&q.tier==='RESEARCH'&&q.model_version&&g.season&&g.forecast_available&&Number.isFinite(g.p_home)&&Math.abs(p-(q.side==='home'?g.p_home:1-g.p_home))<.00001&&p>.5&&Number.isFinite(stamp)&&stamp<=now&&now-stamp<=24*3600000&&bucket?.priced>=100&&bucket.n>=100&&bucket.dates>=20&&bucket.roi>0&&bucket.lower*d>=1.02&&stressEV>=.02;
     const priced=h?.preferred,qualified=tracked||!q.held&&!!q.qualified&&stressEV>=.02&&priced?.n>=30&&priced?.priced>=30&&priced?.dates>=10&&priced?.roi>0;
     const priority=['ncaab','ncaaf','nfl'].includes(g.sport),hist=h?.preferred;
     // A ranking sensitivity check only: shrink the estimated edge toward break-even when evidence is thin.
     const n=hist?.priced||0,weight=n/(n+50),minutes=Math.max(0,(now-Date.parse(q.observed_at))/60000),confidenceEV=stressEV*Math.max(.20,weight)-.01*Math.min(1,minutes/90);
-    const r={...q,...signal(p,q.price),priority,confidenceEV,minutes,game_id:g.id,event_id:g.event_id,sport:g.sport,matchup:g.matchup,start:g.start,publication_at:g.publication_at,decimal:d,push,probability:p,stressed:tracked?Math.min(stressed,bucket.lower):stressed,ev,stressEV,target,history:h,tracked:!!tracked,qualified,source_qualified:!!q.qualified};r.id=key(r);
-    const contract=[q.market,q.side,q.line??''].join('|'),prior=unique.get(contract);if(!prior||d>prior.decimal||d===prior.decimal&&Date.parse(r.observed_at)>Date.parse(prior.observed_at))unique.set(contract,r);
+    const r={...q,reserve,comparison:market.comparisons.get(contract(q)),...signal(p,q.price),priority,confidenceEV,minutes,game_id:g.id,event_id:g.event_id,sport:g.sport,matchup:g.matchup,start:g.start,publication_at:g.publication_at,decimal:d,push,probability:p,stressed:tracked?Math.min(stressed,bucket.lower):stressed,ev,stressEV,target,history:h,tracked:!!tracked,qualified,source_qualified:!!q.qualified};r.id=key(r);
+    const name=contract(q),prior=unique.get(name);if(!prior||d>prior.decimal||d===prior.decimal&&Date.parse(r.observed_at)>Date.parse(prior.observed_at))unique.set(name,r);
    }rows.push(...unique.values());}
   rows.sort((a,b)=>Number(b.qualified)-Number(a.qualified)||evidenceRank(b)-evidenceRank(a)||(b.history?.all?.n>=30?b.history.all.lower:0)-(a.history?.all?.n>=30?a.history.all.lower:0)||(b.priority?b.confidenceEV:b.stressEV)-(a.priority?a.confidenceEV:a.stressEV)||b.stressEV-a.stressEV||a.start.localeCompare(b.start)||a.id.localeCompare(b.id));
   // One option per game prevents opposite sides or duplicate correlated singles.
@@ -51,6 +84,17 @@
   const picks=prices.filter(r=>r.qualified||r.meets||r.ev>0&&r.probability>.5&&r.decimal>=1+100/150-1e-9&&r.decimal<=3);
   const seen=new Set(),best=picks.filter(r=>!seen.has(r.game_id)&&seen.add(r.game_id));
   return {prices,ideas,best,preferred};
+ }
+ // A shared order for the seven league boards and the daily desk. A negative
+ // comparison is still viewable but never suggested by automatic preview.
+ function perGame(system,evidence,config={},data=board(system,evidence,config)){
+  const seen=new Set(),rows=[];
+  const add=r=>{if(!seen.has(r.game_id)){seen.add(r.game_id);rows.push(r)}};
+  for(const r of data.best)add(r);
+  for(const r of data.prices)add(r);
+  for(const r of shortlist(system,evidence,{...config,limit:Infinity}))if(!r.bettable)add(r);
+  return rows;
+
  }
  function shortlist(system,evidence,config={}){
   const now=config.now??Date.now(),date=config.date||day(now),sport=config.sport||'all',limit=config.limit??10;
@@ -76,9 +120,9 @@
   rows.forEach(r=>{if(r.bettable===false||V.decimal(r.price)===null)errors.push('A forecast without a usable current price cannot enter a ticket.');const amount=Number(amounts[r.id]);if(amount!==minimum)errors.push('Use $15 per single.');else{
    risk+=amount;profit+=amount*(r.decimal-1);
    if(!stake(r,{bankroll,budget:minimum}).amount)errors.push('A single exceeds the bankroll or risk limit.');
-  }if(seen.has(r.game_id))errors.push('Only one single per game.');seen.add(r.game_id);if(Date.parse(r.start)<=now||!V.fresh(r.observed_at,now,['nba','nhl','ncaab'].includes(r.sport)?1.5:r.sport==='ncaaf'?3:4)||!V.fresh(r.publication_at,now,['ncaaf','ncaab'].includes(r.sport)?4:6))errors.push('A game started or its source/price expired. Refresh before exporting.');});
+  }if(seen.has(r.game_id))errors.push('Only one single per game.');seen.add(r.game_id);if(Date.parse(r.start)<=now||!V.fresh(r.observed_at,now,r.refresh_only ? .25:priceHours(r.sport))||!V.fresh(r.publication_at,now,['ncaaf','ncaab'].includes(r.sport)?4:6))errors.push('A game started or its source/price expired. Refresh before exporting.');});
   if(!rows.length)errors.push('Choose at least one single.');if(!Number.isFinite(Number(budget))||risk>Number(budget))errors.push('The selected stakes exceed the daily budget.');
   return {risk,profit,returnIfAllWin:risk+profit,errors:[...new Set(errors)],kind:'Separate singles, not a parlay'};
  }
- return {sports,day,signal,rank,board,defaultBank,minimum,riskLimit,options,shortlist,strong,stake,ticket,history};
+ return {sports,day,signal,rank,board,shop,perGame,defaultBank,minimum,riskLimit,options,shortlist,strong,stake,ticket,history};
 });

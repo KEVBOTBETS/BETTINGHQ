@@ -3,6 +3,7 @@
 'use strict';
 const V=root.BetValue,C=root.KevDailyTickets;
 function markets(sport,g){
+ if(!['nfl','ncaaf','nba','ncaab','nhl'].includes(sport))return [];
  const segments=sport==='nhl'?[['P1','1st period']]:[['H1','1st half']];
  if(['nba','nfl','ncaaf'].includes(sport))segments.push(['Q1','1st quarter']);
  return segments.flatMap(([key,title])=>[

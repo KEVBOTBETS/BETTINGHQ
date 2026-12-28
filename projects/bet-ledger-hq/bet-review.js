@@ -18,11 +18,12 @@ function fill(g,rows,n){
 function fallback(){
  const key=sport()+day();if(key===fallbackKey)return;
  publicLines=new Map();fallbackKey=key;
- const games=slate().filter(g=>R.offers(g,history,Date.now()).length<6);
- if(games.length)PublicLines.load(sport(),day(),games).then(m=>{if(key===fallbackKey){publicLines=m;render()}}).catch(()=>{});
+ const games=slate(),source=data;
+ if(games.length)PublicLines.load(sport(),day(),games).then(m=>{if(key===fallbackKey&&source===data){for(const g of games)PublicLines.merge(g,m.get(g.id));publicLines=m;render()}}).catch(()=>{});
 }
 const game=()=>slate().find(g=>g.id===$('game').value);
-menu('sport',R.leagues.map(s=>[s,s.toUpperCase()]));
+const inbound=new URLSearchParams(location.search);
+menu('sport',R.leagues.map(s=>[s,s.toUpperCase()]),inbound.get('sport'));
 const fullMarkets=[...$('market').options].map(o=>[o.value,o.text]);
 function assess(g,h,v,n){
  const a=P.period(v.market)?P.assess(g,h,v,n):R.assess(g,h,v,n);
@@ -181,11 +182,16 @@ async function refresh(){
   if(!Array.isArray(sys.games)||!Number.isFinite(Date.parse(sys.generated_at)))throw Error();
   data=sys;history={...h,periods};failed=false;
  }catch{data={};history={};failed=true;}
- fallbackKey='';dates(keep);loading=false;$('refresh').disabled=false;loadExtra();
+ fallbackKey='';dates(keep);
+ if(!keep&&inbound.get('game')){
+  const g=upcoming().find(g=>g.id===inbound.get('game'));
+  if(g){$('day').value=C.day(g.start);match(false);$('game').value=g.id;reset();}
+ }
+ loading=false;$('refresh').disabled=false;loadExtra();
 }
 function view(v){mode=v;loadExtra();}
 for(const id of ['review','edges','find','sgp'])$(id).onclick=()=>view(id);
-$('sport').onchange=()=>{if(mode==='sgp'&&['ncaab','ncaaf'].includes(sport()))mode='find';dates(false);loadExtra()};
+$('sport').onchange=()=>{if(mode==='sgp'&&!['nba','nhl','nfl'].includes(sport()))mode='find';dates(false);loadExtra()};
 $('day').onchange=()=>{match(false);loadExtra()};
 $('game').onchange=$('market').onchange=()=>{reset();render()};
 $('side').onchange=()=>{$('price').value='';$('line').value='';checked=false;render()};

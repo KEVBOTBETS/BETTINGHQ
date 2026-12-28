@@ -21,6 +21,8 @@
   const verdict=r.qualified?'This clears the desk’s qualification rules at the recorded price.':'This stays on the research list. A listed price and a model opinion are not enough to qualify it.';
   return '<details class="match-analysis" data-key="'+e(r.id)+'"><summary>Read the matchup and price analysis</summary><p>'+e(angle.trim())+'</p><p>'+e(price)+'</p><p>'+e(evidence+' '+verdict)+'</p><p>'+e('Recheck at the book: the model’s target is '+odd(r.target)+' or better for this exact selection. A different line needs a new projection.')+'</p><label>Your American odds at the same line <input type="number" data-check-price aria-label="Your American odds"></label><output aria-live="polite"></output></details>';
  }
+ $('#daily-search').addEventListener('input',render);
+ $('#daily-shortcuts').addEventListener('click',ev=>{const b=ev.target.closest('[data-mode]');if(b){$('#daily-view').value=b.dataset.mode;render()}});
  $('#daily-options').addEventListener('input',ev=>{if(!ev.target.matches('[data-check-price]'))return;const box=ev.target.closest('details'),r=state.displayRows.find(x=>x.id===box.dataset.key),a=Number(ev.target.value),d=window.BetValue.decimal(a);box.querySelector('output').textContent=!r||!Number.isInteger(a)||!d?' Enter valid American odds.':(r.stressed*d-1)*(1-r.push)>=.02?' Meets the model price buffer at the unchanged line; qualification is separate.':' Below the model price buffer.';});
  function render(){
   document.querySelectorAll('[data-daily-league]').forEach(a=>{if(a.dataset.dailyLeague===$('#daily-sport').value)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
@@ -29,19 +31,18 @@
   state.rows=board.prices;
   const games=(state.system?.games||[]).filter(g=>(selected.sport==='all'||g.sport===selected.sport)&&Date.parse(g.start)>now&&C.day(g.start)===selected.date);
   const mode=$('#daily-view').value,offers=board.preferred,marketRows=board.prices,qualified=marketRows.filter(r=>r.qualified);
-  const priced=new Set(board.best.map(r=>r.game_id));
+  const priced=new Set(board.prices.map(r=>r.game_id));
   const forecastRows=state.failed?[]:C.shortlist(state.system,state.evidence,{...selected,now,limit:Infinity}).filter(r=>r.bettable===false&&!priced.has(r.game_id));
-  if(!state.failed&&mode==='best'&&selected.sport==='ncaab'){
-   const seen=new Set();
-   const top=[...board.best,...marketRows].filter(r=>!seen.has(r.game_id)&&seen.add(r.game_id));
-   const unpriced=forecastRows.filter(r=>!seen.has(r.game_id)&&seen.add(r.game_id));
-   const watch=games.filter(g=>!seen.has(g.id)).map(g=>{
-    const lean=!state.failed&&window.BetValue.fresh(g.publication_at,now,4)&&g.context?.watch_lean;
-    return {game_id:g.id,watch:true,lean};
-   });
-   state.displayRows=[...top,...unpriced,...watch];
+  if(mode==='best'){
+   state.displayRows=state.failed?[]:C.perGame(state.system,state.evidence,{...selected,now},board);
+   const displayed=new Set(state.displayRows.map(r=>r.game_id));
+   if(!state.failed&&selected.sport!=='all'){
+    for(const g of games)if(!displayed.has(g.id)){
+     const lean=window.BetValue.fresh(g.publication_at,now,4)&&g.context?.watch_lean;
+     state.displayRows.push({game_id:g.id,watch:true,lean});
+    }
+   }
   }
-  else if(mode==='best')state.displayRows=board.best.concat(forecastRows).slice(0,10);
   else if(mode==='edges')state.displayRows=board.ideas;
   else if(mode==='qualified')state.displayRows=qualified;
   else if(mode==='forecast')state.displayRows=forecastRows;
@@ -66,13 +67,26 @@
    pin.append(' ',edgeButton);
   }
   const byGame=new Map(games.map(g=>[g.id,g]));
+  const term=$('#daily-search').value.trim().toLowerCase();
+  if(term)state.displayRows=state.displayRows.filter(r=>{
+   const g=byGame.get(r.game_id);
+   return [g?.matchup,g?.home_name,g?.away_name,r.pick,r.sport].join(' ').toLowerCase().includes(term);
+  });
+  const shortcuts=[['best','Best per game'],['quoted','All prices',marketRows.length],['edges','5+ pts',board.ideas.length],['qualified','Qualified',qualified.length]];
+  $('#daily-shortcuts').innerHTML=shortcuts.map(([k,t,n])=>'<button type="button" data-mode="'+k+'" aria-pressed="'+(mode===k)+'">'+t+(n==null?'':' · '+n)+'</button>').join('');
+  const references=state.failed?[]:games.filter(g=>!term||[g.matchup,g.home_name,g.away_name].join(' ').toLowerCase().includes(term)).flatMap(g=>
+    (g.selections||[]).filter(q=>q.refresh_only&&q.reference_only&&window.BetValue.fresh(q.observed_at,now,.25))
+     .map(q=>'<p><b>'+e(g.matchup)+'</b> · '+e(q.pick)+' '+odd(q.price)+' · '+e(q.book)+'</p>'));
+  $('#reference-panel').hidden=!references.length;
+  $('#reference-label').textContent=references.length+' reference prices · no matching forecast or stake';
+  $('#reference-lines').innerHTML=references.join('');
   const supported=g=>g.forecast_available&&Number.isFinite(g.p_home)&&g.p_home>0&&g.p_home<1&&window.BetValue.fresh(g.publication_at,now,['ncaab','ncaaf'].includes(g.sport)?4:6);
   const gaps=games.filter(g=>!supported(g));
   $('#daily-gaps').innerHTML=state.failed?'Coverage unavailable.':forecastRows.map(r=>'<p>'+e(r.pick)+' · watch for '+e(odd(r.target))+' or better. No current eligible price; $0 recommended.</p>').concat(gaps.map(g=>'<p>'+e(g.matchup)+' · '+e(g.forecast_available?'Published forecast expired or invalid.':g.decision?.why||'No supported probability published.')+'</p>')).join('')||'No missing forecasts or price targets on this slate.';
   $('#daily-coverage').textContent=state.failed?'Coverage unavailable.':`${games.length} upcoming games · ${games.filter(supported).length} supported winner forecasts · ${offers.length} fresh model-positive quoted options · ${qualified.length} qualified bets · ${board.ideas.length} with a 5+ point edge · ${marketRows.length} priced choices. One single per game. Research options carry no recommended stake.`;
   const reading=new Map(Array.from(document.querySelectorAll(".match-analysis[open]"),el=>[el.dataset.key,el.querySelector("input")?.value||""]));
   function gameRead(g){
-   if(g?.sport!=='ncaab')return '';
+   if(!g)return '';
    const score=g.score_projection,c=g.context?.college;
    const stats=['away','home'].map(side=>{
     const t=c?.[side];if(!t?.games||!Number.isFinite(t.points_for)||!Number.isFinite(t.points_against))return '';
@@ -83,12 +97,23 @@
    return (score?'<p>Projection: '+e(g.away)+' '+score.away.toFixed(1)+' · '+e(g.home)+' '+score.home.toFixed(1)+' · Total '+score.total.toFixed(1)+'</p>':'')+
      (stats?'<details><summary>Form &amp; lineup notes</summary>'+stats+'<small>Missing reports do not confirm availability.</small></details>':'');
   }
+  function comparison(r){
+   const c=r.comparison;if(!c?.list?.length)return '';
+   const shops=c.list.map(q=>'<span>'+e(q.book)+' <b>'+odd(q.price)+'</b></span>').join('');
+   const skill=r.history?.confidence;
+   const record=skill?'<p>Later '+skill.test+' games: predicted winners averaged '+pct(skill.expected)+' and won '+pct(skill.hit_rate)+'.</p>':'';
+   return '<details class="daily-shops"><summary>Compare '+c.list.length+' book'+(c.list.length===1?'':'s')+'</summary><div>'+shops+'</div>'+
+    (c.paired?'<p>Market chance after removing the book margin: '+pct(c.median)+' · '+c.paired+' paired books.</p>':'')+record+'</details>';
+  }
+  function review(g){
+   return '<a class="daily-review" href="bet-review.html?sport='+encodeURIComponent(g.sport)+'&amp;game='+encodeURIComponent(g.id)+'" target="_top">Review my line →</a>';
+  }
   $('#daily-options').innerHTML=state.displayRows.map((r,i)=>{
    if(r.watch){
     const g=byGame.get(r.game_id),lean=r.lean;
-    return `<article class="daily-option"><header><span>NCAAB · ${e(g.matchup)}</span><span class="daily-badge">${lean?'Comparison only':'Awaiting data'}</span></header><h3>${lean?'Lean: '+e(g[lean.side+'_name']||g[lean.side]):'No supported pick yet'}</h3><p>${e(lean?.basis||'Waiting for current matchup data.')}</p><p>No model stake · $0</p>${lean?gameRead(g):''}</article>`;
+    return `<article class="daily-option"><header><span>${e(g.sport.toUpperCase())} · ${e(g.matchup)}</span><span class="daily-badge">${lean?'Comparison only':'Awaiting data'}</span></header><h3>${lean?'Lean: '+e(g[lean.side+'_name']||g[lean.side]):'No supported pick yet'}</h3><p>${e(lean?.basis||'Waiting for current matchup data.')}</p><p>No model stake · $0</p>${lean?gameRead(g):''}</article>`;
    }
-   const h=r.history,all=h?.all,preferred=h?.preferred,s=C.stake(r,{bankroll:bank(),budget:Number($('#daily-budget').value)}),amount=s.amount||unit,g=byGame.get(r.game_id),winner=g?.forecast_available&&Number.isFinite(g.p_home)&&g.p_home!==.5?(g.p_home>.5?g.home:g.away):null;if(!r.bettable)return `<article class="daily-option"><header><span>${r.sport.toUpperCase()} · Winner forecast</span><span class="daily-badge">Forecast only</span></header><h3><button type="button" class="pick-to-ledger" data-record="${i}" title="Add to ledger" aria-label="Add ${e(r.pick)} to ledger">#${i+1} · ${e(r.pick)}</button></h3><p>${e(r.matchup)}</p><p><b>${pct(r.probability)}</b> model estimate · unvalidated</p>${gameRead(g)}<p>${e(r.reason)}</p><p>Model price target ${odd(r.target)} or better · recommended stake $0.</p><button disabled>Confirm current price first</button></article>`;return `<article class="daily-option"><header><span>${r.sport.toUpperCase()} · ${e(markets[r.market])}</span><span class="daily-badge ${r.qualified?'good':''}">${r.tracked?'Qualified · tracked college winners':r.qualified?'Source + history supported':r.meets?'5+ point edge · Research preview':r.ev<=0?'Book price only · no edge':r.probability<=.5?'Underdog · research only':'Research preview'}</span></header><h3><button type="button" class="pick-to-ledger" data-record="${i}" title="Add to ledger" aria-label="Add ${e(r.pick)} to ledger">#${i+1} · ${e(r.pick)}</button></h3><p>${e(r.matchup)} · ${new Date(r.start).toLocaleTimeString('en-CA',{timeZone:'America/Toronto',hour:'numeric',minute:'2-digit'})} ET</p><p><b>${r.gap>=0?'+':''}${(100*r.gap).toFixed(2)} pp</b> vs break-even${r.target5?' · 5-point target '+odd(r.target5):''}</p>${r.held?'<p class="daily-muted">Source hold: '+e(r.reasons?.[0]||'Research only')+'</p>':''}<p>Model winner: <b>${e(winner||"No call")}</b>${g?.context?.comparison?.fair_home!=null?" · Market home chance (vig removed): "+pct(g.context.comparison.fair_home):""}</p>${gameRead(g)}<dl><div><dt>Observed price · ${e(r.book)}</dt><dd class="daily-price">${odd(r.price)}</dd></div><div><dt>Profit if ${money(amount)} wins</dt><dd>${money(amount*(r.decimal-1))}</dd></div><div><dt>Break-even hit rate</dt><dd>${pct(1/r.decimal)}</dd></div><div><dt>Model estimate · unvalidated</dt><dd>${pct(r.probability)}</dd></div></dl><p><b>${r.qualified?"Suggested single":"Simulation only"}: ${s.amount?money(s.amount):'$0 · research only'}</b> · model price target ${odd(r.target)} or better.</p>${analysisCard(r,g)}<details class="daily-price-details"><summary>Price target &amp; stake evidence</summary><p class="daily-muted">Model price target: ${odd(r.target)} or better, assuming a 3-point probability reserve and 2% return buffer. This is a sensitivity test, not a profit guarantee.</p><div class="daily-evidence">${all?`${all.wins}–${all.losses}–${all.pushes} · ${pct(all.accuracy)} historical hit rate (${all.n} decisions).`:'No matching-version performance record.'}<br>${preferred?.priced?`Preferred-price sample: ${preferred.priced} priced outcomes · ${pct(preferred.roi)} simulated ROI.`:'No original preferred-price record to establish ROI.'}<br>${e(s.reason)}<small>Quote age: ${Math.floor(r.minutes)} min · Observed ${new Date(r.observed_at).toLocaleTimeString('en-CA',{timeZone:'America/Toronto',hour:'numeric',minute:'2-digit'})} ET</small></div></details><button data-daily-add="${i}" ${!s.amount||state.draft.has(r.id)?'disabled':''}>${state.draft.has(r.id)?'Added':!s.amount?'Below $15 limit':r.qualified?'Add '+money(s.amount)+' plan':'Add '+money(unit)+' research preview'}</button></article>`;}).join('')||`<p class="daily-note">${state.failed?'Published data unavailable. Refresh to recover.':!games.length?'No upcoming games for this sport on this date. Choose another sport or date.':'No matches in this view. Check all current prices or the forecast watchlist.'}</p>`;
+   const h=r.history,all=h?.all,preferred=h?.preferred,s=C.stake(r,{bankroll:bank(),budget:Number($('#daily-budget').value)}),amount=s.amount||unit,g=byGame.get(r.game_id),winner=g?.forecast_available&&Number.isFinite(g.p_home)&&g.p_home!==.5?(g.p_home>.5?g.home:g.away):null;if(!r.bettable)return `<article class="daily-option"><header><span>${r.sport.toUpperCase()} · Winner forecast</span><span class="daily-badge">Forecast only</span></header><h3><button type="button" class="pick-to-ledger" data-record="${i}" title="Add to ledger" aria-label="Add ${e(r.pick)} to ledger">#${i+1} · ${e(r.pick)}</button></h3><p>${e(r.matchup)}</p><p><b>${pct(r.probability)}</b> model estimate · unvalidated</p>${gameRead(g)}<p>${e(r.reason)}</p><p>Model price target ${odd(r.target)} or better · recommended stake $0.</p>${review(g)}</article>`;return `<article class="daily-option"><header><span>${r.sport.toUpperCase()} · ${e(markets[r.market])}</span><span class="daily-badge ${r.qualified?'good':''}">${r.tracked?'Qualified · tracked college winners':r.qualified?'Source + history supported':r.meets?'5+ point edge · Research preview':r.ev<=0?'Book price only · no edge':r.probability<=.5?'Underdog · research only':'Research preview'}</span></header><h3><button type="button" class="pick-to-ledger" data-record="${i}" title="Add to ledger" aria-label="Add ${e(r.pick)} to ledger">#${i+1} · ${e(r.pick)}</button></h3><p>${e(r.matchup)} · ${new Date(r.start).toLocaleTimeString('en-CA',{timeZone:'America/Toronto',hour:'numeric',minute:'2-digit'})} ET</p><p class="daily-margin"><b>${r.gap>=0?'+':''}${(100*r.gap).toFixed(2)} pp</b> vs break-even · ${Math.floor(r.minutes)} min ago</p><dl><div><dt>Observed price · ${e(r.book)}</dt><dd class="daily-price">${odd(r.price)}</dd></div><div><dt>Profit if ${money(amount)} wins</dt><dd>${money(amount*(r.decimal-1))}</dd></div><div><dt>Break-even hit rate</dt><dd>${pct(1/r.decimal)}</dd></div><div><dt>Model estimate · unvalidated</dt><dd>${pct(r.probability)}</dd></div></dl><p><b>${r.qualified?"Suggested single":"Simulation only"}: ${s.amount?money(s.amount):'$0 · research only'}</b> · model price target ${odd(r.target)} or better.</p>${review(g)}${comparison(r)}${analysisCard(r,g)}<details class="daily-price-details"><summary>Projection &amp; stake evidence</summary><p><b>${r.gap>=0?'+':''}${(100*r.gap).toFixed(2)} pp</b> vs break-even${r.target5?' · 5-point target '+odd(r.target5):''}</p>${r.held?'<p class="daily-muted">Source hold: '+e(r.reasons?.[0]||'Research only')+'</p>':''}<p>Model winner: <b>${e(winner||"No call")}</b>${g?.context?.comparison?.fair_home!=null?" · Market home chance (vig removed): "+pct(g.context.comparison.fair_home):""}</p>${gameRead(g)}<p class="daily-muted">Model price target: ${odd(r.target)} or better, assuming at least a 3-point probability reserve and 2% return buffer. This is a sensitivity test, not a profit guarantee.</p><div class="daily-evidence">${all?`${all.wins}–${all.losses}–${all.pushes} · ${pct(all.accuracy)} historical hit rate (${all.n} decisions).`:'No matching-version performance record.'}<br>${preferred?.priced?`Preferred-price sample: ${preferred.priced} priced outcomes · ${pct(preferred.roi)} simulated ROI.`:'No original preferred-price record to establish ROI.'}<br>${e(s.reason)}<small>Quote age: ${Math.floor(r.minutes)} min · Observed ${new Date(r.observed_at).toLocaleTimeString('en-CA',{timeZone:'America/Toronto',hour:'numeric',minute:'2-digit'})} ET</small></div></details><button data-daily-add="${i}" ${!s.amount||state.draft.has(r.id)?'disabled':''}>${state.draft.has(r.id)?'Added':!s.amount?'Below $15 limit':r.qualified?'Add '+money(s.amount)+' plan':'Add '+money(unit)+' research preview'}</button></article>`;}).join('')||`<p class="daily-note">${state.failed?'Published data unavailable. Refresh to recover.':!games.length?'No upcoming games for this sport on this date. Choose another sport or date.':'No matches. Clear your search or choose All prices.'}</p>`;
   document.querySelectorAll('.match-analysis').forEach(el=>{if(reading.has(el.dataset.key)){el.open=true;const input=el.querySelector('input');input.value=reading.get(el.dataset.key);if(input.value)input.dispatchEvent(new Event('input',{bubbles:true}));}});
   const versions=new Set(state.rows.map(r=>r.sport+'|'+r.model_version));const cohorts=(state.evidence?.cohorts||[]).filter(h=>(selected.sport==='all'||h.sport===selected.sport)&&(versions.size===0||versions.has(h.sport+'|'+h.version)));
   $('#daily-history').innerHTML=cohorts.map(h=>`<tr><td>${h.sport.toUpperCase()} · ${e(markets[h.market])}<small>${e(h.version)} · season ${h.season}</small></td><td>${h.all.wins}–${h.all.losses}–${h.all.pushes}</td><td>${pct(h.all.accuracy)}<small>${h.all.n} graded decisions</small></td><td>${h.preferred.priced}<small>at −150 to +200</small></td><td>${pct(h.preferred.roi)}</td></tr>`).join('')||'<tr><td colspan="5">No matching season/version history is available. More data is needed before ranking profitability.</td></tr>';
@@ -142,21 +167,18 @@
  $('#daily-save').addEventListener('click',()=>{try{text();localStorage.setItem('kevbot-daily-ticket-draft-v1',JSON.stringify({sport:$('#daily-sport').value,date:$('#daily-date').value,rows:[...state.draft.values()],amounts:state.amounts,saved_at:new Date().toISOString()}));$('#daily-message').textContent='Draft saved privately in this browser. It is not a wager record.';}catch(err){$('#daily-message').textContent=err.message;}});
  $('#daily-restore').addEventListener('click',()=>{try{const saved=JSON.parse(localStorage.getItem('kevbot-daily-ticket-draft-v1')||'null');if(!saved||!Array.isArray(saved.rows)||!saved.amounts)throw Error('No saved daily draft in this browser.');if(saved.sport==='all'||C.sports.includes(saved.sport))$('#daily-sport').value=saved.sport;if(/^\d{4}-\d{2}-\d{2}$/.test(saved.date)){$('#daily-date').value=saved.date;state.followToday=saved.date===C.day(Date.now());}state.draft.clear();state.amounts={};render();let omitted=0;for(const old of saved.rows){const row=state.rows.find(r=>r.id===old.id),amount=Number(saved.amounts[old.id]);if(row&&amount===C.minimum){state.draft.set(row.id,row);state.amounts[row.id]=amount;}else omitted++;}$('#daily-message').textContent='Restored '+state.draft.size+' current selections. '+omitted+' expired or changed selections were not restored.';render();}catch(err){$('#daily-message').textContent=err.message;}});
  $('#daily-clear').addEventListener('click',()=>{state.draft.clear();state.amounts={};$('#daily-message').textContent='Ticket cleared.';render();});
- for(const id of ['daily-view','daily-sport','daily-date','daily-budget','daily-bank'])$('#'+id).addEventListener('change',()=>{if(id==='daily-date')state.followToday=$('#daily-date').value===C.day(Date.now());render();});
- function matchTotals(system,feed,now,at,date){
-  const events=new Map((feed.events||[]).map(event=>[String(event.id),event]));
-  for(const g of system.games){if(g.sport!=='ncaab'||Date.parse(g.start)<=now||C.day(g.start)!==date||!window.BetValue.fresh(g.publication_at,now,4))continue;
-   const event=events.get(String(g.event_id)),c=event?.competitions?.[0];if(!c||c.status?.type?.state!=='pre'||Date.parse(event.date)!==Date.parse(g.start)||!['away','home'].every(s=>c.competitors?.find(t=>t.homeAway===s)?.team?.abbreviation===g[s]))continue;
-   const book=c.odds?.find(x=>x.provider?.name==='DraftKings'),total=book?.total;if(!total)continue;
-   for(const q of g.selections||[]){if(q.market!=='TOTAL'||!['over','under'].includes(q.side)||String(q.book).replace(/\s/g,'').toLowerCase()!=='draftkings'||!Number.isFinite(q.line)||q.reference_only||q.price_source==='model'||Date.parse(q.observed_at)>=Date.parse(at))continue;
-    const pair=['over','under'].map((s,i)=>{const v=total[s]?.close;return v&&v.line===(i?'u':'o')+q.line&&/^[+-]\d+$/.test(v.odds)&&Math.abs(Number(v.odds))>=100?Number(v.odds):null;});
-    if(pair.includes(null))continue;Object.assign(q,{price:pair[q.side==='over'?0:1],observed_at:at,fresh:true,qualified:false,quote_status:'observed'});
-   }
+ for(const id of ['daily-view','daily-sport','daily-date','daily-budget','daily-bank'])$('#'+id).addEventListener('change',()=>{if(id==='daily-date')state.followToday=$('#daily-date').value===C.day(Date.now());render();if(id==='daily-date'||id==='daily-sport')syncPrices();});
+ async function syncPrices(){
+  const source=state.system;
+  if(!source||state.failed||!window.PublicLines)return;
+  const sport=params().sport,date=params().date;
+  const stats=await window.PublicLines.refresh(source,sport,date);
+  if(source===state.system&&sport===params().sport&&date===params().date){
+   $('#daily-status').textContent='Game publication '+new Date(source.generated_at).toLocaleString('en-CA',{timeZone:'America/Toronto'})+' ET'+
+    (stats.updated?' · '+stats.updated+' exact prices refreshed':'')+(stats.unavailable?' · Live check incomplete. Original timestamps retained.':'');
+   render();
   }
  }
- async function refreshCollegeTotals(system){const now=Date.now(),date=C.day(now);if(params().sport!=='ncaab'||!system.games.some(g=>g.sport==='ncaab'&&Date.parse(g.start)>now&&C.day(g.start)===date&&window.BetValue.fresh(g.publication_at,now,4)&&(g.selections||[]).some(q=>q.market==='TOTAL'&&!window.BetValue.fresh(q.observed_at,now,1.5))))return;
-  try{const r=await fetch('https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?groups=50&limit=1000&dates='+date.replaceAll('-','')+'&_='+now,{cache:'no-store',signal:AbortSignal.timeout(5000)});if(!r.ok)return;const body=await r.json(),at=r.headers.get('date')||new Date(now).toUTCString();if(!Number.isFinite(Date.parse(at))||Math.abs(now-Date.parse(at))>5*60000)return;matchTotals(system,body,now,new Date(at).toISOString(),date);}catch{}
- }
- async function load(){if(state.busy)return;state.busy=true;state.lastLoad=Date.now();$('#daily-refresh').disabled=true;$('#daily-status').textContent='Reading published games and frozen performance…';try{const data=await Promise.all(['system','daily-performance'].map(async n=>{const r=await fetch('data/'+n+'.json',{cache:'no-store',signal:AbortSignal.timeout(20000)});if(!r.ok)throw Error('Publication unavailable');return r.json();}));if(data[0].schema!==1||!Array.isArray(data[0].games)||data[1].schema!==1||!Array.isArray(data[1].cohorts))throw Error('Invalid publication');await refreshCollegeTotals(data[0]);state.system=data[0];state.evidence=data[1];state.failed=false;$('#daily-status').textContent='Game publication '+new Date(data[0].generated_at).toLocaleString('en-CA',{timeZone:'America/Toronto'})+' ET · planning and personal wager log.';}catch{state.failed=true;$('#daily-status').textContent='The latest publication is unavailable. Existing draft amounts are retained; new recommendations and exports are paused.';}finally{state.busy=false;$('#daily-refresh').disabled=false;render();}}
+ async function load(){if(state.busy)return;state.busy=true;state.lastLoad=Date.now();$('#daily-refresh').disabled=true;$('#daily-status').textContent='Reading published games and frozen performance…';try{const data=await Promise.all(['system','daily-performance'].map(async n=>{const r=await fetch('data/'+n+'.json',{cache:'no-store',signal:AbortSignal.timeout(20000)});if(!r.ok)throw Error('Publication unavailable');return r.json();}));if(data[0].schema!==1||!Array.isArray(data[0].games)||data[1].schema!==1||!Array.isArray(data[1].cohorts))throw Error('Invalid publication');state.system=data[0];state.evidence=data[1];state.failed=false;$('#daily-status').textContent='Game publication '+new Date(data[0].generated_at).toLocaleString('en-CA',{timeZone:'America/Toronto'})+' ET';syncPrices().catch(()=>{});}catch{state.failed=true;$('#daily-status').textContent='The latest publication is unavailable. Existing draft amounts are retained; new recommendations and exports are paused.';}finally{state.busy=false;$('#daily-refresh').disabled=false;render();}}
  $('#daily-refresh').addEventListener('click',load);setInterval(()=>{if(!document.hidden)load();},300000);setInterval(()=>{if(!document.hidden)render();},30000);const wake=()=>{if(!document.hidden&&Date.now()-state.lastLoad>30000)load();};window.addEventListener('online',wake);document.addEventListener('visibilitychange',wake);window.addEventListener('message',ev=>{if(ev.origin===location.origin&&ev.data?.type==='kevbotbets:activate')wake();});load();
 })();

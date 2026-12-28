@@ -8,7 +8,9 @@
   const american=x=>x>=2?Math.round((x-1)*100):-Math.round(100/(x-1));
   const key=r=>[String(r.event_id??''),norm(r.player),norm(r.market),r.side,r.side==='yes'||r.side==='no'?'':r.line??''].join('|');
   function valid(q,leg,now=Date.now(),ageHours=12){
-    if(!q||!leg||!/^\d+$/.test(String(q.event_id))||String(q.event_id)!==String(leg.event_id))return false;
+    if(!q||!leg||q.reference_only||q.quote_status&&q.quote_status!=='observed'||
+      q.start_time&&instant(q.start_time)!==instant(leg.start_time)||q.sport&&leg.sport&&q.sport!==leg.sport||
+      q.team&&leg.team&&norm(q.team)!==norm(leg.team)||q.player_id&&leg.player_id&&String(q.player_id)!==String(leg.player_id)||!/^\d+$/.test(String(q.event_id))||String(q.event_id)!==String(leg.event_id))return false;
     const at=instant(q.observed_at),start=instant(leg.start_time);
     return key(q)===key(leg)&&validPrice(q.price)&&Boolean(String(q.book||'').trim())&&at<=now&&at<start&&now-at<=ageHours*3600000&&start>now;
   }
@@ -22,7 +24,9 @@
     const dec=legs.reduce((x,l)=>x*decimal(l.price_american),1);
     const independent=legs.reduce((x,l)=>x*Number(l.model_prob),1);
     const sameGame=new Set(legs.map(l=>String(l.event_id))).size<legs.length;
-    const estimated=legs.some(l=>l.price_source!=='book');
+    const estimated=legs.some(l=>l.price_source!=='book'||l.reference_only||l.quote_status&&l.quote_status!=='observed'||
+      !validPrice(l.price_american)||!(instant(l.start_time)>now)||!l.book||!(instant(l.updated_at)<=now&&now-instant(l.updated_at)<=ageHours*3600000))||
+      new Set(legs.map(l=>norm(l.book))).size!==1;
     return {legs,decimal:dec,american:american(dec),changed:legs.some(l=>l.imported),probability:sameGame?null:independent,independent,estimated,sameGame,payout:10*dec,ev:null,status:'research'};
   }
   const day=x=>Number.isFinite(Date.parse(x))?new Intl.DateTimeFormat('en-CA',{timeZone:'America/Toronto',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(x)):'';
