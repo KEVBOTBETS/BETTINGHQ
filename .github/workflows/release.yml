@@ -202,6 +202,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request' && steps.save.outputs.publish == 'true'
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: _site
           include-hidden-files: true
       - uses: actions/upload-artifact@v7
@@ -230,6 +231,8 @@ jobs:
       - uses: actions/configure-pages@v6
       - uses: actions/deploy-pages@v5
         id: deploy
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
 
   verify-public-tickets:
     needs: publish
