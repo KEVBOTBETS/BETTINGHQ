@@ -1,77 +1,77 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T01:03:00.931890+00:00",
+ "generated_at": "2026-12-29T07:19:33.136089+00:00",
  "label": "Ladder screened-option accuracy",
  "method": "Every screened option is saved before the event, whether or not you choose it. Probabilities here are de-vigged market estimates, not an independent sports model. First pre-event snapshot, frozen line and price. All model picks, including PASS/AVOID and unstaked picks. One preferred side per event/market in pick statistics; the complete priced-side audit is separate. One hypothetical unit per pick; no actual wagers are created. Missing results remain pending.",
  "overall": {
-  "logged": 922,
-  "wins": 309,
+  "logged": 924,
+  "wins": 310,
   "losses": 168,
   "pushes": 1,
   "voids": 0,
-  "settled": 478,
-  "pending": 444,
-  "win_rate": 0.6477987421383647,
-  "units": -0.284,
-  "roi": -0.0005950334728033459,
-  "brier": 0.22915
+  "settled": 479,
+  "pending": 445,
+  "win_rate": 0.6485355648535565,
+  "units": 0.15,
+  "roi": 0.00031389770354906183,
+  "brier": 0.2289
  },
  "all_calls": {
-  "logged": 922,
-  "wins": 309,
+  "logged": 924,
+  "wins": 310,
   "losses": 168,
   "pushes": 1,
   "voids": 0,
-  "settled": 478,
-  "pending": 444,
-  "win_rate": 0.6477987421383647,
-  "units": -0.284,
-  "roi": -0.0005950334728033459,
-  "brier": 0.22915
+  "settled": 479,
+  "pending": 445,
+  "win_rate": 0.6485355648535565,
+  "units": 0.15,
+  "roi": 0.00031389770354906183,
+  "brier": 0.2289
  },
  "by_tier": {
   "SCREENED": {
-   "logged": 922,
-   "wins": 309,
+   "logged": 924,
+   "wins": 310,
    "losses": 168,
    "pushes": 1,
    "voids": 0,
-   "settled": 478,
-   "pending": 444,
-   "win_rate": 0.6477987421383647,
-   "units": -0.284,
-   "roi": -0.0005950334728033459,
-   "brier": 0.22915
+   "settled": 479,
+   "pending": 445,
+   "win_rate": 0.6485355648535565,
+   "units": 0.15,
+   "roi": 0.00031389770354906183,
+   "brier": 0.2289
   }
  },
  "by_market": {
   "ML": {
-   "logged": 922,
-   "wins": 309,
+   "logged": 924,
+   "wins": 310,
    "losses": 168,
    "pushes": 1,
    "voids": 0,
-   "settled": 478,
-   "pending": 444,
-   "win_rate": 0.6477987421383647,
-   "units": -0.284,
-   "roi": -0.0005950334728033459,
-   "brier": 0.22915
+   "settled": 479,
+   "pending": 445,
+   "win_rate": 0.6485355648535565,
+   "units": 0.15,
+   "roi": 0.00031389770354906183,
+   "brier": 0.2289
   }
  },
  "by_version": {
   "2026-09-06-ev2": {
-   "logged": 922,
-   "wins": 309,
+   "logged": 924,
+   "wins": 310,
    "losses": 168,
    "pushes": 1,
    "voids": 0,
-   "settled": 478,
-   "pending": 444,
-   "win_rate": 0.6477987421383647,
-   "units": -0.284,
-   "roi": -0.0005950334728033459,
-   "brier": 0.22915
+   "settled": 479,
+   "pending": 445,
+   "win_rate": 0.6485355648535565,
+   "units": 0.15,
+   "roi": 0.00031389770354906183,
+   "brier": 0.2289
   }
  },
  "calibration": [
@@ -83,9 +83,9 @@
   },
   {
    "bucket": "60\u201370%",
-   "n": 303,
-   "predicted": 0.6413,
-   "actual": 0.67327
+   "n": 304,
+   "predicted": 0.6414,
+   "actual": 0.67434
   }
  ],
  "games": {
@@ -272,6 +272,27 @@
   },
   {
    "kind": "call",
+   "league": "nba",
+   "event_id": "401910215",
+   "start": "2026-12-30T01:00Z",
+   "matchup": "San Antonio Spurs @ Memphis Grizzlies",
+   "pick": "San Antonio Spurs",
+   "market": "ML",
+   "side": "away",
+   "price": -184.0,
+   "probability": 0.622,
+   "tier": "SCREENED",
+   "edge": 0,
+   "book": "Draft Kings",
+   "three_way": false,
+   "selected": true,
+   "id": "call:nba:401910215::ML:away",
+   "captured_at": "2026-12-29T07:19:00.806153+00:00",
+   "result": "Pending",
+   "version": "2026-09-06-ev2"
+  },
+  {
+   "kind": "call",
    "league": "nhl",
    "event_id": "401893023",
    "start": "2026-12-30T00:00Z",
@@ -372,6 +393,27 @@
    "selected": true,
    "id": "call:nba:401910211::ML:home",
    "captured_at": "2026-12-28T22:57:23.582495+00:00",
+   "result": "Pending",
+   "version": "2026-09-06-ev2"
+  },
+  {
+   "kind": "call",
+   "league": "ncaaf",
+   "event_id": "401874425",
+   "start": "2026-12-29T22:30Z",
+   "matchup": "Oklahoma State Cowboys @ Clemson Tigers",
+   "pick": "Clemson Tigers",
+   "market": "ML",
+   "side": "home",
+   "price": -155.0,
+   "probability": 0.583,
+   "tier": "SCREENED",
+   "edge": 0,
+   "book": "Draft Kings",
+   "three_way": false,
+   "selected": true,
+   "id": "call:ncaaf:401874425::ML:home",
+   "captured_at": "2026-12-29T07:19:00.806153+00:00",
    "result": "Pending",
    "version": "2026-09-06-ev2"
   },
@@ -540,8 +582,13 @@
    "selected": true,
    "id": "call:ncaaf:401915453::ML:home",
    "captured_at": "2026-12-26T23:14:27.673381+00:00",
-   "result": "Pending",
-   "version": "2026-09-06-ev2"
+   "result": "Win",
+   "version": "2026-09-06-ev2",
+   "units": 0.434783,
+   "actual": null,
+   "final_home": 24.0,
+   "final_away": 14.0,
+   "graded_at": "2026-12-29T07:19:33.125757+00:00"
   },
   {
    "kind": "call",
