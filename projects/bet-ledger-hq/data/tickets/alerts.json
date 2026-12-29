@@ -1,29 +1,101 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T17:10:27.712Z",
+  "checked_at": "2026-12-29T17:28:20.592Z",
   "coverage": {
-    "nhl": {
-      "status": "available",
-      "reports": 42,
-      "checked_at": "2026-12-29T17:10:27.712Z"
-    },
-    "nfl": {
-      "status": "available",
-      "reports": 548,
-      "checked_at": "2026-12-29T17:10:27.712Z"
-    },
     "ncaaf": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2026-12-29T17:10:27.712Z"
+      "checked_at": "2026-12-29T17:28:20.592Z"
     },
     "mlb": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2026-12-29T17:10:27.712Z"
+      "checked_at": "2026-12-29T17:28:20.592Z"
+    },
+    "nfl": {
+      "status": "available",
+      "reports": 546,
+      "checked_at": "2026-12-29T17:28:20.592Z"
+    },
+    "nhl": {
+      "status": "available",
+      "reports": 43,
+      "checked_at": "2026-12-29T17:28:20.592Z"
     }
   },
   "events": [
+    {
+      "id": "odds|nfl|401873169|2027-01-03T21:25Z|TOTAL||under|Draft Kings|2026-12-29T17:28:20.592Z",
+      "kind": "odds",
+      "observed_at": "2026-12-29T17:28:20.592Z",
+      "sport": "nfl",
+      "event": "DET @ CHI",
+      "start": "2027-01-03T21:25Z",
+      "pick": "Under 52.5",
+      "title": "Published odds changed",
+      "before": "-107 · line 50.5",
+      "after": "-112 · line 50.5",
+      "book": "Draft Kings",
+      "source_quote_at": "2026-12-29T17:23:01.016659+00:00",
+      "source": "Existing NFL board",
+      "note": "Your ticket keeps its original odds. Recheck the live book before placing a new wager."
+    },
+    {
+      "id": "injury|nfl:8:Cedrick Wilson Jr.|2026-12-29T17:28:20.592Z",
+      "kind": "injury",
+      "observed_at": "2026-12-29T17:28:20.592Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "Detroit Lions",
+      "pick": "Cedrick Wilson Jr.",
+      "before": "Active · The Lions elevated Wilson from the practice squad to the Active/Inactive list Monday.",
+      "after": "Active · The Lions elevated Wilson from the practice squad for Monday's game against the Giants.",
+      "source_quote_at": "2026-12-28T21:41Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nfl:28:Quan Martin|2026-12-29T17:28:20.592Z",
+      "kind": "injury",
+      "observed_at": "2026-12-29T17:28:20.592Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "Washington Commanders",
+      "pick": "Quan Martin",
+      "before": "Doubtful · Groin",
+      "after": "Questionable · Groin",
+      "source_quote_at": "2026-12-29T17:03Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nhl:4:Patrick Kane|2026-12-29T17:28:20.592Z",
+      "kind": "injury",
+      "observed_at": "2026-12-29T17:28:20.592Z",
+      "sport": "nhl",
+      "title": "Player availability changed",
+      "event": "Chicago Blackhawks",
+      "pick": "Patrick Kane",
+      "before": "Day-To-Day · Foot",
+      "after": "Out · Foot",
+      "source_quote_at": "2026-12-29T17:13Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nhl:27:Mavrik Bourque|2026-12-29T17:28:20.592Z",
+      "kind": "injury",
+      "observed_at": "2026-12-29T17:28:20.592Z",
+      "sport": "nhl",
+      "title": "New availability report",
+      "event": "Nashville Predators",
+      "pick": "Mavrik Bourque",
+      "before": "Not in the previous dated report",
+      "after": "Injured Reserve · Upper Body",
+      "source_quote_at": "2026-12-29T17:03Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
     {
       "id": "odds|nfl|401873169|2027-01-03T21:25Z|TOTAL||under|Draft Kings|2026-12-29T17:10:27.712Z",
       "kind": "odds",
@@ -2763,78 +2835,6 @@
       "source_quote_at": "2026-12-29T01:48Z",
       "source": "ESPN injuries",
       "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:23:Roman Wilson|2026-12-29T02:22:28.309Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T02:22:28.309Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Pittsburgh Steelers",
-      "pick": "Roman Wilson",
-      "before": "Not in the previous dated report",
-      "after": "Active · Wilson caught two passes for 18 yards on three targets in Sunday's 16-6 loss to the Panthers.",
-      "source_quote_at": "2026-12-29T01:47Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:25:Jordan Watkins|2026-12-29T02:22:28.309Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T02:22:28.309Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "San Francisco 49ers",
-      "pick": "Jordan Watkins",
-      "before": "Not in the previous dated report",
-      "after": "Active · Watkins failed to catch his lone target in Sunday's 20-9 loss to the Chiefs.",
-      "source_quote_at": "2026-12-29T01:56Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:25:Kaelon Black|2026-12-29T02:22:28.309Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T02:22:28.309Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "San Francisco 49ers",
-      "pick": "Kaelon Black",
-      "before": "Not in the previous dated report",
-      "after": "Active · Black rushed three times for 10 yards while also adding 23 yards as a kick returner during Sunday's 20-9 loss to the Chiefs.",
-      "source_quote_at": "2026-12-29T01:07Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:27:Josiah Trotter|2026-12-29T02:22:28.309Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T02:22:28.309Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "Tampa Bay Buccaneers",
-      "pick": "Josiah Trotter",
-      "before": "Questionable · Knee",
-      "after": "Out · Knee - ACL",
-      "source_quote_at": "2026-12-29T01:21Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "odds|props|401873155|2026-12-29T01:15Z|Rushing yards|Jared Goff|over|BetRivers|2026-12-29T01:05:19.567Z",
-      "kind": "odds",
-      "observed_at": "2026-12-29T01:05:19.567Z",
-      "sport": "props",
-      "event": "New York Giants @ Detroit Lions",
-      "start": "2026-12-29T01:15Z",
-      "pick": "Jared Goff — Over 2.5 Rushing yards",
-      "title": "Published odds changed",
-      "before": "-112 · line 3.5",
-      "after": "-113 · line 3.5",
-      "book": "BetRivers",
-      "source_quote_at": "2026-12-29T01:00:19.143182+00:00",
-      "source": "Existing Props board",
-      "note": "Your ticket keeps its original odds. Recheck the live book before placing a new wager."
     }
   ]
 }
