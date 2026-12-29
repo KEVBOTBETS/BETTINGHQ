@@ -407,15 +407,15 @@
       }
     },
     "wnba": {
-      "stamp": "2026-12-29T07:18:50+00:00",
+      "stamp": "2026-12-29T07:31:28+00:00",
       "rows": {}
     },
     "ncaaf": {
-      "stamp": "2026-12-29T07:17:04+00:00",
+      "stamp": "2026-12-29T07:30:21+00:00",
       "rows": {}
     },
     "nfl": {
-      "stamp": "2026-12-29T07:16:58+00:00",
+      "stamp": "2026-12-29T07:30:17+00:00",
       "rows": {
         "nfl|401873168|2027-01-03T21:05Z|ML||away": {
           "key": "nfl",
@@ -437,27 +437,27 @@
           "line": null,
           "sourceLine": null,
           "price": -272,
-          "book": "Draft Kings",
+          "book": "DraftKings",
           "tier": "GOOD",
-          "score": 0.037603472355941255,
-          "quote": "2026-12-29T07:16:51.676813+00:00",
+          "score": 0.03859112579159644,
+          "quote": "2026-12-29T07:30:12.685044+00:00",
           "review": [],
           "value": {
             "version": "price-stress-v1",
             "reserve": 0.03,
             "minReturn": 0.02,
-            "conditional": 0.7845,
+            "conditional": 0.7876,
             "push": 0.0082,
-            "stressed": 0.7545,
-            "ev": 0.07232118088235284,
-            "stressEV": 0.031628210294117554,
-            "worst": -284,
+            "stressed": 0.7575999999999999,
+            "ev": 0.07652612117647066,
+            "stressEV": 0.035833150588235156,
+            "worst": -288,
             "passes": true,
             "reasons": []
           },
-          "probability": 0.7845,
-          "fair": -364,
-          "worst": -284,
+          "probability": 0.7876,
+          "fair": -370,
+          "worst": -288,
           "minReturn": 0.02,
           "quoteStatus": "observed",
           "referenceOnly": false,
@@ -466,27 +466,109 @@
           "move": null,
           "source": "NFL",
           "rank": 1
+        },
+        "nfl|401873169|2027-01-03T21:25Z|ML||home": {
+          "key": "nfl",
+          "app": "nfl-lab",
+          "sport": "NFL",
+          "event": "DET @ CHI",
+          "eventId": "401873169",
+          "player": "",
+          "playerId": "",
+          "side": "home",
+          "home": "",
+          "away": "",
+          "version": "unversioned",
+          "start": "2027-01-03T21:25Z",
+          "when": 1799011500000,
+          "day": "2027-01-03",
+          "pick": "CHI ML",
+          "market": "ML",
+          "line": null,
+          "sourceLine": null,
+          "price": -217,
+          "book": "DraftKings",
+          "tier": "GOOD",
+          "score": 0.03606729717121303,
+          "quote": "2026-12-29T07:30:12.685068+00:00",
+          "review": [],
+          "value": {
+            "version": "price-stress-v1",
+            "reserve": 0.03,
+            "minReturn": 0.02,
+            "conditional": 0.7306,
+            "push": 0.0084,
+            "stressed": 0.7006,
+            "ev": 0.06671685861751159,
+            "stressEV": 0.023260102857142844,
+            "worst": -219,
+            "passes": true,
+            "reasons": []
+          },
+          "probability": 0.7306,
+          "fair": -271,
+          "worst": -219,
+          "minReturn": 0.02,
+          "quoteStatus": "observed",
+          "referenceOnly": false,
+          "sourceUrl": null,
+          "worstReached": false,
+          "move": null,
+          "source": "NFL",
+          "rank": 2
         }
       }
     },
     "mlb": {
-      "stamp": "2026-12-29T07:17:11+00:00",
+      "stamp": "2026-12-29T07:30:25+00:00",
       "rows": {}
     },
     "nhl": {
-      "stamp": "2026-12-29T07:18:55.290692+00:00",
+      "stamp": "2026-12-29T07:31:29.225483+00:00",
       "rows": {}
     },
     "nba": {
-      "stamp": "2026-12-29T07:16:40.130673+00:00",
+      "stamp": "2026-12-29T07:30:07.982747+00:00",
       "rows": {}
     },
     "ncaab": {
-      "stamp": "2026-12-29T07:16:28.617626+00:00",
+      "stamp": "2026-12-29T07:30:00.877341+00:00",
       "rows": {}
     }
   },
   "events": [
+    {
+      "id": "nfl|2026-12-29T07:30:17+00:00|nfl|401873169|2027-01-03T21:25Z|ML||home",
+      "sport": "nfl",
+      "observed_at": "2026-12-29T07:33:57.172Z",
+      "published_at": "2026-12-29T07:30:17+00:00",
+      "day": "2027-01-03",
+      "event": "DET @ CHI",
+      "pick": "CHI ML",
+      "changes": [
+        {
+          "field": "qualified list",
+          "from": "Not in previous snapshot",
+          "to": "Listed"
+        }
+      ]
+    },
+    {
+      "id": "nfl|2026-12-29T07:30:17+00:00|nfl|401873168|2027-01-03T21:05Z|ML||away",
+      "sport": "nfl",
+      "observed_at": "2026-12-29T07:33:57.172Z",
+      "published_at": "2026-12-29T07:30:17+00:00",
+      "day": "2027-01-03",
+      "event": "LV @ ARI",
+      "pick": "LV ML",
+      "changes": [
+        {
+          "field": "book",
+          "from": "Draft Kings",
+          "to": "DraftKings"
+        }
+      ]
+    },
     {
       "id": "nfl|2026-12-29T07:16:58+00:00|nfl|401873168|2027-01-03T21:05Z|ML||away",
       "sport": "nfl",
@@ -7521,5 +7603,5 @@
       ]
     }
   ],
-  "checked_at": "2026-12-29T07:21:43.996Z"
+  "checked_at": "2026-12-29T07:33:57.172Z"
 }
