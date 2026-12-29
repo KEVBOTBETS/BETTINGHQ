@@ -1,29 +1,133 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T21:27:25.842Z",
+  "checked_at": "2026-12-29T21:47:03.829Z",
   "coverage": {
-    "nhl": {
-      "status": "available",
-      "reports": 36,
-      "checked_at": "2026-12-29T21:27:25.842Z"
-    },
-    "nfl": {
-      "status": "available",
-      "reports": 550,
-      "checked_at": "2026-12-29T21:27:25.842Z"
+    "mlb": {
+      "status": "empty",
+      "reports": 0,
+      "checked_at": "2026-12-29T21:47:03.829Z"
     },
     "ncaaf": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2026-12-29T21:27:25.842Z"
+      "checked_at": "2026-12-29T21:47:03.829Z"
     },
-    "mlb": {
-      "status": "empty",
-      "reports": 0,
-      "checked_at": "2026-12-29T21:27:25.842Z"
+    "nhl": {
+      "status": "available",
+      "reports": 36,
+      "checked_at": "2026-12-29T21:47:03.829Z"
+    },
+    "nfl": {
+      "status": "available",
+      "reports": 550,
+      "checked_at": "2026-12-29T21:47:03.829Z"
     }
   },
   "events": [
+    {
+      "id": "odds|ncaaf|401874427|2026-12-30T16:30Z|ML||away|DraftKings|2026-12-29T21:47:03.829Z",
+      "kind": "odds",
+      "observed_at": "2026-12-29T21:47:03.829Z",
+      "sport": "ncaaf",
+      "event": "LOU @ AUB",
+      "start": "2026-12-30T16:30Z",
+      "pick": "LOU ML",
+      "title": "Published odds changed",
+      "before": "+320",
+      "after": "+370",
+      "book": "DraftKings",
+      "source_quote_at": "2026-12-29T21:42:04.142674+00:00",
+      "source": "Existing NCAAF board",
+      "note": "Your ticket keeps its original odds. Recheck the live book before placing a new wager."
+    },
+    {
+      "id": "odds|nfl|401873169|2027-01-03T21:25Z|ML||home|DraftKings|2026-12-29T21:47:03.829Z",
+      "kind": "odds",
+      "observed_at": "2026-12-29T21:47:03.829Z",
+      "sport": "nfl",
+      "event": "DET @ CHI",
+      "start": "2027-01-03T21:25Z",
+      "pick": "CHI ML",
+      "title": "Published odds changed",
+      "before": "-217",
+      "after": "-225",
+      "book": "DraftKings",
+      "source_quote_at": "2026-12-29T21:41:56.610075+00:00",
+      "source": "Existing NFL board",
+      "note": "Your ticket keeps its original odds. Recheck the live book before placing a new wager."
+    },
+    {
+      "id": "price-limit|nfl|401873169|2027-01-03T21:25Z|ML||home|DraftKings|2026-12-29T21:47:03.829Z",
+      "kind": "price-limit",
+      "observed_at": "2026-12-29T21:47:03.829Z",
+      "sport": "nfl",
+      "event": "DET @ CHI",
+      "start": "2027-01-03T21:25Z",
+      "pick": "CHI ML",
+      "title": "Price below published minimum",
+      "before": "-217",
+      "after": "-225",
+      "book": "DraftKings",
+      "source_quote_at": "2026-12-29T21:41:56.610075+00:00",
+      "source": "Published price policy",
+      "note": "Minimum -219 at unchanged line none. Uses the saved forecast, not a new model approval. Confirm current odds and qualification; scheduled observations can miss intervening moves."
+    },
+    {
+      "id": "injury|nhl:20:Sam O'Reilly|2026-12-29T21:47:03.829Z",
+      "kind": "injury",
+      "observed_at": "2026-12-29T21:47:03.829Z",
+      "sport": "nhl",
+      "title": "Player availability changed",
+      "event": "Tampa Bay Lightning",
+      "pick": "Sam O'Reilly",
+      "before": "Out · Upper Body",
+      "after": "Injured Reserve · Upper Body",
+      "source_quote_at": "2026-12-29T21:24Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nfl:3:Kyle Monangai|2026-12-29T21:47:03.829Z",
+      "kind": "injury",
+      "observed_at": "2026-12-29T21:47:03.829Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "Chicago Bears",
+      "pick": "Kyle Monangai",
+      "before": "Doubtful · Knee - MCL",
+      "after": "Out · Knee - MCL",
+      "source_quote_at": "2026-12-29T21:36Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nfl:8:Chris Hubbard|2026-12-29T21:47:03.829Z",
+      "kind": "injury",
+      "observed_at": "2026-12-29T21:47:03.829Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "Detroit Lions",
+      "pick": "Chris Hubbard",
+      "before": "Out · Knee",
+      "after": "Out · Knee - MCL",
+      "source_quote_at": "2026-12-29T20:20Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nfl:30:Dennis Gardeck|2026-12-29T21:47:03.829Z",
+      "kind": "injury",
+      "observed_at": "2026-12-29T21:47:03.829Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "Jacksonville Jaguars",
+      "pick": "Dennis Gardeck",
+      "before": "Questionable · Biceps",
+      "after": "Injured Reserve · Biceps",
+      "source_quote_at": "2026-12-29T21:20Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
     {
       "id": "odds|ncaaf|401874425|2026-12-29T22:30Z|ML||away|Draft Kings|2026-12-29T21:27:25.842Z",
       "kind": "odds",
@@ -2745,104 +2849,6 @@
       "before": "Not in the previous dated report",
       "after": "Active · LaPorta brought in three of four targets for 25 yards in the Lions' 17-10 win over the Giants on Monday night.",
       "source_quote_at": "2026-12-29T05:35Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:8:Brian Branch|2026-12-29T07:21:43.996Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T07:21:43.996Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Detroit Lions",
-      "pick": "Brian Branch",
-      "before": "Not in the previous dated report",
-      "after": "Questionable · Concussion",
-      "source_quote_at": "2026-12-29T05:30Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:8:Jahmyr Gibbs|2026-12-29T07:21:43.996Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T07:21:43.996Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Detroit Lions",
-      "pick": "Jahmyr Gibbs",
-      "before": "Not in the previous dated report",
-      "after": "Questionable · Hip",
-      "source_quote_at": "2026-12-29T05:15Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:8:Jared Goff|2026-12-29T07:21:43.996Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T07:21:43.996Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Detroit Lions",
-      "pick": "Jared Goff",
-      "before": "Not in the previous dated report",
-      "after": "Active · Goff was 24-for-32 passing for 275 yards, one touchdown and no interceptions and fumbled twice (one lost) during Monday's 17-10 win against the Giants.",
-      "source_quote_at": "2026-12-29T05:13Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:8:Jameson Williams|2026-12-29T07:21:43.996Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T07:21:43.996Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Detroit Lions",
-      "pick": "Jameson Williams",
-      "before": "Not in the previous dated report",
-      "after": "Active · Williams brought in all six targets for 94 yards and rushed once for six yards in the Lions' 17-10 win over the Giants on Monday night.",
-      "source_quote_at": "2026-12-29T05:08Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:8:Amon-Ra St. Brown|2026-12-29T07:21:43.996Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T07:21:43.996Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "Detroit Lions",
-      "pick": "Amon-Ra St. Brown",
-      "before": "Active · St. Brown (ribs) is listed as active Monday against the Giants, Eric Woodyard of ESPN.com reports.",
-      "after": "Active · St. Brown brought in five of nine targets for 104 yards in the Lions' 17-10 win over the Giants on Monday night.",
-      "source_quote_at": "2026-12-29T05:03Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:11:Deion Burks|2026-12-29T07:21:43.996Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T07:21:43.996Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Indianapolis Colts",
-      "pick": "Deion Burks",
-      "before": "Not in the previous dated report",
-      "after": "Active · Burks caught his lone target for 10 yards in Saturday's 41-23 loss to the Bengals.",
-      "source_quote_at": "2026-12-29T02:52Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:11:Ashton Dulin|2026-12-29T07:21:43.996Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T07:21:43.996Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Indianapolis Colts",
-      "pick": "Ashton Dulin",
-      "before": "Not in the previous dated report",
-      "after": "Active · Dulin caught two of five targets for 23 yards and rushed one time for seven yards in Saturday's 41-23 loss to the Bengals.",
-      "source_quote_at": "2026-12-29T02:47Z",
       "source": "ESPN injuries",
       "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
     }

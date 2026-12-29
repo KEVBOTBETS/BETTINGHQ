@@ -411,7 +411,7 @@
       "rows": {}
     },
     "ncaaf": {
-      "stamp": "2026-12-29T21:22:36+00:00",
+      "stamp": "2026-12-29T21:42:09+00:00",
       "rows": {
         "ncaaf|401874425|2026-12-29T22:30Z|ML||away": {
           "key": "ncaaf",
@@ -433,10 +433,10 @@
           "line": null,
           "sourceLine": null,
           "price": 180,
-          "book": "Draft Kings",
+          "book": "DraftKings",
           "tier": "GOOD",
           "score": 0.06653402165073585,
-          "quote": "2026-12-29T21:22:31.333430+00:00",
+          "quote": "2026-12-29T21:42:03.684389+00:00",
           "review": [
             "Availability reports not confirmed."
           ],
@@ -492,10 +492,10 @@
           "line": 14,
           "sourceLine": -14,
           "price": -110,
-          "book": "Draft Kings",
+          "book": "DraftKings",
           "tier": "GOOD",
           "score": 0.06603582838391898,
-          "quote": "2026-12-29T21:22:31.333430+00:00",
+          "quote": "2026-12-29T21:42:04.142674+00:00",
           "review": [
             "Availability reports not confirmed."
           ],
@@ -534,7 +534,7 @@
       }
     },
     "nfl": {
-      "stamp": "2026-12-29T21:22:28+00:00",
+      "stamp": "2026-12-29T21:42:02+00:00",
       "rows": {
         "nfl|401873168|2027-01-03T21:05Z|ML||away": {
           "key": "nfl",
@@ -555,28 +555,28 @@
           "market": "ML",
           "line": null,
           "sourceLine": null,
-          "price": -282,
-          "book": "Draft Kings",
+          "price": -281,
+          "book": "DraftKings",
           "tier": "GOOD",
-          "score": 0.03947871506422173,
-          "quote": "2026-12-29T21:22:16.793539+00:00",
+          "score": 0.039464103532153336,
+          "quote": "2026-12-29T21:41:56.610045+00:00",
           "review": [],
           "value": {
             "version": "price-stress-v1",
             "reserve": 0.03,
             "minReturn": 0.02,
-            "conditional": 0.7984,
+            "conditional": 0.7976,
             "push": 0.0081,
-            "stressed": 0.7684,
-            "ev": 0.08086025078014185,
-            "stressEV": 0.04055112312056729,
-            "worst": -305,
+            "stressed": 0.7676,
+            "ev": 0.0807837246975089,
+            "stressEV": 0.04043704498220631,
+            "worst": -303,
             "passes": true,
             "reasons": []
           },
-          "probability": 0.7984,
-          "fair": -396,
-          "worst": -305,
+          "probability": 0.7976,
+          "fair": -394,
+          "worst": -303,
           "minReturn": 0.02,
           "quoteStatus": "observed",
           "referenceOnly": false,
@@ -606,6 +606,59 @@
     }
   },
   "events": [
+    {
+      "id": "nfl|2026-12-29T21:42:02+00:00|nfl|401873168|2027-01-03T21:05Z|ML||away",
+      "sport": "nfl",
+      "observed_at": "2026-12-29T21:47:03.829Z",
+      "published_at": "2026-12-29T21:42:02+00:00",
+      "day": "2027-01-03",
+      "event": "LV @ ARI",
+      "pick": "LV ML",
+      "changes": [
+        {
+          "field": "price",
+          "from": -282,
+          "to": -281
+        },
+        {
+          "field": "book",
+          "from": "Draft Kings",
+          "to": "DraftKings"
+        }
+      ]
+    },
+    {
+      "id": "ncaaf|2026-12-29T21:42:09+00:00|ncaaf|401874427|2026-12-30T16:30Z|ATS||away",
+      "sport": "ncaaf",
+      "observed_at": "2026-12-29T21:47:03.829Z",
+      "published_at": "2026-12-29T21:42:09+00:00",
+      "day": "2026-12-30",
+      "event": "LOU @ AUB",
+      "pick": "LOU +14",
+      "changes": [
+        {
+          "field": "book",
+          "from": "Draft Kings",
+          "to": "DraftKings"
+        }
+      ]
+    },
+    {
+      "id": "ncaaf|2026-12-29T21:42:09+00:00|ncaaf|401874425|2026-12-29T22:30Z|ML||away",
+      "sport": "ncaaf",
+      "observed_at": "2026-12-29T21:47:03.829Z",
+      "published_at": "2026-12-29T21:42:09+00:00",
+      "day": "2026-12-29",
+      "event": "OKST @ CLEM",
+      "pick": "OKST ML",
+      "changes": [
+        {
+          "field": "book",
+          "from": "Draft Kings",
+          "to": "DraftKings"
+        }
+      ]
+    },
     {
       "id": "nfl|2026-12-29T21:22:28+00:00|nfl|401873168|2027-01-03T21:05Z|ML||away",
       "sport": "nfl",
@@ -7773,5 +7826,5 @@
       ]
     }
   ],
-  "checked_at": "2026-12-29T21:27:25.842Z"
+  "checked_at": "2026-12-29T21:47:03.829Z"
 }
