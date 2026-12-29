@@ -1,29 +1,75 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T17:28:20.592Z",
+  "checked_at": "2026-12-29T17:40:05.566Z",
   "coverage": {
+    "nhl": {
+      "status": "available",
+      "reports": 42,
+      "checked_at": "2026-12-29T17:40:05.566Z"
+    },
     "ncaaf": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2026-12-29T17:28:20.592Z"
+      "checked_at": "2026-12-29T17:40:05.566Z"
     },
     "mlb": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2026-12-29T17:28:20.592Z"
+      "checked_at": "2026-12-29T17:40:05.566Z"
     },
     "nfl": {
       "status": "available",
-      "reports": 546,
-      "checked_at": "2026-12-29T17:28:20.592Z"
-    },
-    "nhl": {
-      "status": "available",
-      "reports": 43,
-      "checked_at": "2026-12-29T17:28:20.592Z"
+      "reports": 544,
+      "checked_at": "2026-12-29T17:40:05.566Z"
     }
   },
   "events": [
+    {
+      "id": "odds|nfl|401873161|2027-01-03T18:00Z|ATS||home|Draft Kings|2026-12-29T17:40:05.566Z",
+      "kind": "odds",
+      "observed_at": "2026-12-29T17:40:05.566Z",
+      "sport": "nfl",
+      "event": "BUF @ MIA",
+      "start": "2027-01-03T18:00Z",
+      "pick": "MIA +15.5",
+      "title": "Published odds changed",
+      "before": "-118 · line 17.5",
+      "after": "-102 · line 16.5",
+      "book": "Draft Kings",
+      "source_quote_at": "2026-12-29T17:35:12.310651+00:00",
+      "source": "Existing NFL board",
+      "note": "Your ticket keeps its original odds. Recheck the live book before placing a new wager."
+    },
+    {
+      "id": "odds|nfl|401873168|2027-01-03T21:05Z|ML||away|Draft Kings|2026-12-29T17:40:05.566Z",
+      "kind": "odds",
+      "observed_at": "2026-12-29T17:40:05.566Z",
+      "sport": "nfl",
+      "event": "LV @ ARI",
+      "start": "2027-01-03T21:05Z",
+      "pick": "LV ML",
+      "title": "Published odds changed",
+      "before": "-272",
+      "after": "-273",
+      "book": "Draft Kings",
+      "source_quote_at": "2026-12-29T17:35:12.310823+00:00",
+      "source": "Existing NFL board",
+      "note": "Your ticket keeps its original odds. Recheck the live book before placing a new wager."
+    },
+    {
+      "id": "injury|nhl:20:Charle-Edouard D'Astous|2026-12-29T17:40:05.566Z",
+      "kind": "injury",
+      "observed_at": "2026-12-29T17:40:05.566Z",
+      "sport": "nhl",
+      "title": "Player availability changed",
+      "event": "Tampa Bay Lightning",
+      "pick": "Charle-Edouard D'Astous",
+      "before": "Day-To-Day · Undisclosed",
+      "after": "Out · Undisclosed",
+      "source_quote_at": "2026-12-29T17:34Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
     {
       "id": "odds|nfl|401873169|2027-01-03T21:25Z|TOTAL||under|Draft Kings|2026-12-29T17:28:20.592Z",
       "kind": "odds",
@@ -2791,48 +2837,6 @@
       "before": "Not in the previous dated report",
       "after": "Active · Douglas caught one of three targets for three yards in Sunday's 34-0 loss to the Jets.",
       "source_quote_at": "2026-12-29T01:09Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:18:Noah Fant|2026-12-29T02:22:28.309Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T02:22:28.309Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "New Orleans Saints",
-      "pick": "Noah Fant",
-      "before": "Not in the previous dated report",
-      "after": "Active · Fant caught his lone target for 36 yards in Sunday's 41-16 win over the Cardinals.",
-      "source_quote_at": "2026-12-29T01:06Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:18:Devaughn Vele|2026-12-29T02:22:28.309Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T02:22:28.309Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "New Orleans Saints",
-      "pick": "Devaughn Vele",
-      "before": "Not in the previous dated report",
-      "after": "Active · Vele caught both of his targets for 16 yards in Sunday's 41-16 win over the Cardinals.",
-      "source_quote_at": "2026-12-29T01:04Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:20:Isaiah Williams|2026-12-29T02:22:28.309Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T02:22:28.309Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "New York Jets",
-      "pick": "Isaiah Williams",
-      "before": "Not in the previous dated report",
-      "after": "Active · Williams reeled in his only target for a 22-yard touchdown during Sunday's 34-0 win over the Patriots.",
-      "source_quote_at": "2026-12-29T01:48Z",
       "source": "ESPN injuries",
       "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
     }
