@@ -1,29 +1,127 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T17:40:05.566Z",
+  "checked_at": "2026-12-29T17:58:03.616Z",
   "coverage": {
-    "nhl": {
-      "status": "available",
-      "reports": 42,
-      "checked_at": "2026-12-29T17:40:05.566Z"
+    "mlb": {
+      "status": "empty",
+      "reports": 0,
+      "checked_at": "2026-12-29T17:58:03.616Z"
     },
     "ncaaf": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2026-12-29T17:40:05.566Z"
-    },
-    "mlb": {
-      "status": "empty",
-      "reports": 0,
-      "checked_at": "2026-12-29T17:40:05.566Z"
+      "checked_at": "2026-12-29T17:58:03.616Z"
     },
     "nfl": {
       "status": "available",
       "reports": 544,
-      "checked_at": "2026-12-29T17:40:05.566Z"
+      "checked_at": "2026-12-29T17:58:03.616Z"
+    },
+    "nhl": {
+      "status": "available",
+      "reports": 40,
+      "checked_at": "2026-12-29T17:58:03.616Z"
     }
   },
   "events": [
+    {
+      "id": "starter|nhl:nhl:2026020626:away|2026-12-29T17:58:03.616Z",
+      "kind": "starter",
+      "observed_at": "2026-12-29T17:58:03.616Z",
+      "sport": "nhl",
+      "event": "CBJ @ MTL",
+      "start": "2026-12-30T00:00:00+00:00",
+      "title": "NHL starting goalie updated",
+      "before": "Jet Greaves",
+      "after": "Jet Greaves · confirmed",
+      "source_quote_at": "2026-12-29T17:54:56.421104+00:00",
+      "source": "NHL board",
+      "note": "Review the matchup after a starter change; the baseline does not price individual goalie talent."
+    },
+    {
+      "id": "starter|nhl:nhl:2026020627:away|2026-12-29T17:58:03.616Z",
+      "kind": "starter",
+      "observed_at": "2026-12-29T17:58:03.616Z",
+      "sport": "nhl",
+      "event": "DAL @ OTT",
+      "start": "2026-12-30T00:00:00+00:00",
+      "title": "NHL starting goalie updated",
+      "before": "Jake Oettinger",
+      "after": "Jake Oettinger · confirmed",
+      "source_quote_at": "2026-12-29T17:54:56.421104+00:00",
+      "source": "NHL board",
+      "note": "Review the matchup after a starter change; the baseline does not price individual goalie talent."
+    },
+    {
+      "id": "starter|nhl:nhl:2026020633:home|2026-12-29T17:58:03.616Z",
+      "kind": "starter",
+      "observed_at": "2026-12-29T17:58:03.616Z",
+      "sport": "nhl",
+      "event": "STL @ COL",
+      "start": "2026-12-30T02:00:00+00:00",
+      "title": "NHL starting goalie updated",
+      "before": "Ilya Nabokov",
+      "after": "Scott Wedgewood · confirmed",
+      "source_quote_at": "2026-12-29T17:54:56.421104+00:00",
+      "source": "NHL board",
+      "note": "Review the matchup after a starter change; the baseline does not price individual goalie talent."
+    },
+    {
+      "id": "starter|nhl:nhl:2026020635:home|2026-12-29T17:58:03.616Z",
+      "kind": "starter",
+      "observed_at": "2026-12-29T17:58:03.616Z",
+      "sport": "nhl",
+      "event": "PHI @ SEA",
+      "start": "2026-12-30T02:40:00+00:00",
+      "title": "NHL starting goalie updated",
+      "before": "Joey Daccord",
+      "after": "Philipp Grubauer · Likely",
+      "source_quote_at": "2026-12-29T17:54:56.421104+00:00",
+      "source": "NHL board",
+      "note": "Review the matchup after a starter change; the baseline does not price individual goalie talent."
+    },
+    {
+      "id": "injury|nfl:34:Tommy Togiai|2026-12-29T17:58:03.616Z",
+      "kind": "injury",
+      "observed_at": "2026-12-29T17:58:03.616Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "Houston Texans",
+      "pick": "Tommy Togiai",
+      "before": "Questionable · Hip",
+      "after": "Out · Hip",
+      "source_quote_at": "2026-12-29T17:33Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nfl:12:Xavier Worthy|2026-12-29T17:58:03.616Z",
+      "kind": "injury",
+      "observed_at": "2026-12-29T17:58:03.616Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "Kansas City Chiefs",
+      "pick": "Xavier Worthy",
+      "before": "Active · Worthy failed to catch either of his two targets in Sunday's 20-9 win over the 49ers. He added two rushing yards on one carry.",
+      "after": "Questionable · Shoulder",
+      "source_quote_at": "2026-12-29T17:53Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nfl:20:Dylan Parham|2026-12-29T17:58:03.616Z",
+      "kind": "injury",
+      "observed_at": "2026-12-29T17:58:03.616Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "New York Jets",
+      "pick": "Dylan Parham",
+      "before": "Doubtful · Knee",
+      "after": "Questionable · Knee",
+      "source_quote_at": "2026-12-29T17:31Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
     {
       "id": "odds|nfl|401873161|2027-01-03T18:00Z|ATS||home|Draft Kings|2026-12-29T17:40:05.566Z",
       "kind": "odds",
@@ -2739,104 +2837,6 @@
       "before": "Not in the previous dated report",
       "after": "Active · Allen caught one of two targets for seven yards and he rushed once for 13 yards during Sunday's 20-9 win over the 49ers.",
       "source_quote_at": "2026-12-29T01:01Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:12:Noah Gray|2026-12-29T02:22:28.309Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T02:22:28.309Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Kansas City Chiefs",
-      "pick": "Noah Gray",
-      "before": "Not in the previous dated report",
-      "after": "Active · Gray caught his only target for six yards during Sunday's 20-9 win over the 49ers.",
-      "source_quote_at": "2026-12-29T00:55Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:13:Dylan Laube|2026-12-29T02:22:28.309Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T02:22:28.309Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Las Vegas Raiders",
-      "pick": "Dylan Laube",
-      "before": "Not in the previous dated report",
-      "after": "Active · Laube caught his only target for nine yards during Sunday's 16-10 win over the Titans.",
-      "source_quote_at": "2026-12-29T01:58Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:24:David Njoku|2026-12-29T02:22:28.309Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T02:22:28.309Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "Los Angeles Chargers",
-      "pick": "David Njoku",
-      "before": "Active · Njoku (foot) is active for Sunday's Week 16 game against the Dolphins.",
-      "after": "Active · Njoku finished Sunday's 22-20 win over the Dolphins with two catches on five targets for 21 yards.",
-      "source_quote_at": "2026-12-29T01:10Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:24:Oronde Gadsden|2026-12-29T02:22:28.309Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T02:22:28.309Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Los Angeles Chargers",
-      "pick": "Oronde Gadsden",
-      "before": "Not in the previous dated report",
-      "after": "Active · Gadsden brought in his lone target for 38 yards during the Chargers' 22-20 win over the Dolphins on Sunday.",
-      "source_quote_at": "2026-12-29T01:04Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:15:Kevin Coleman Jr.|2026-12-29T02:22:28.309Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T02:22:28.309Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Miami Dolphins",
-      "pick": "Kevin Coleman Jr.",
-      "before": "Not in the previous dated report",
-      "after": "Active · Coleman caught one pass for nine yards on three targets in Sunday's 22-20 loss to the Chargers.",
-      "source_quote_at": "2026-12-29T01:39Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:17:Corey Kiner|2026-12-29T02:22:28.309Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T02:22:28.309Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "New England Patriots",
-      "pick": "Corey Kiner",
-      "before": "Not in the previous dated report",
-      "after": "Active · Kiner rushed nine times for 24 yards while adding 101 yards as a kick returner in Sunday's 34-0 loss to the Jets.",
-      "source_quote_at": "2026-12-29T01:42Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:17:DeMario Douglas|2026-12-29T02:22:28.309Z",
-      "kind": "injury",
-      "observed_at": "2026-12-29T02:22:28.309Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "New England Patriots",
-      "pick": "DeMario Douglas",
-      "before": "Not in the previous dated report",
-      "after": "Active · Douglas caught one of three targets for three yards in Sunday's 34-0 loss to the Jets.",
-      "source_quote_at": "2026-12-29T01:09Z",
       "source": "ESPN injuries",
       "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
     }
