@@ -1,85 +1,85 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T02:06:04.711786+00:00",
+ "generated_at": "2026-12-30T03:26:52.268122+00:00",
  "label": "Ladder screened-option accuracy",
  "method": "Every screened option is saved before the event, whether or not you choose it. Probabilities here are de-vigged market estimates, not an independent sports model. First pre-event snapshot, frozen line and price. All model picks, including PASS/AVOID and unstaked picks. One preferred side per event/market in pick statistics; the complete priced-side audit is separate. One hypothetical unit per pick; no actual wagers are created. Missing results remain pending.",
  "overall": {
-  "logged": 928,
+  "logged": 929,
   "wins": 310,
-  "losses": 169,
+  "losses": 170,
   "pushes": 1,
   "voids": 0,
-  "settled": 480,
+  "settled": 481,
   "pending": 448,
-  "win_rate": 0.6471816283924844,
-  "units": -0.85,
-  "roi": -0.0017700895833333322,
-  "brier": 0.2291
+  "win_rate": 0.6458333333333334,
+  "units": -1.85,
+  "roi": -0.003845411642411641,
+  "brier": 0.22934
  },
  "all_calls": {
-  "logged": 928,
+  "logged": 929,
   "wins": 310,
-  "losses": 169,
+  "losses": 170,
   "pushes": 1,
   "voids": 0,
-  "settled": 480,
+  "settled": 481,
   "pending": 448,
-  "win_rate": 0.6471816283924844,
-  "units": -0.85,
-  "roi": -0.0017700895833333322,
-  "brier": 0.2291
+  "win_rate": 0.6458333333333334,
+  "units": -1.85,
+  "roi": -0.003845411642411641,
+  "brier": 0.22934
  },
  "by_tier": {
   "SCREENED": {
-   "logged": 928,
+   "logged": 929,
    "wins": 310,
-   "losses": 169,
+   "losses": 170,
    "pushes": 1,
    "voids": 0,
-   "settled": 480,
+   "settled": 481,
    "pending": 448,
-   "win_rate": 0.6471816283924844,
-   "units": -0.85,
-   "roi": -0.0017700895833333322,
-   "brier": 0.2291
+   "win_rate": 0.6458333333333334,
+   "units": -1.85,
+   "roi": -0.003845411642411641,
+   "brier": 0.22934
   }
  },
  "by_market": {
   "ML": {
-   "logged": 928,
+   "logged": 929,
    "wins": 310,
-   "losses": 169,
+   "losses": 170,
    "pushes": 1,
    "voids": 0,
-   "settled": 480,
+   "settled": 481,
    "pending": 448,
-   "win_rate": 0.6471816283924844,
-   "units": -0.85,
-   "roi": -0.0017700895833333322,
-   "brier": 0.2291
+   "win_rate": 0.6458333333333334,
+   "units": -1.85,
+   "roi": -0.003845411642411641,
+   "brier": 0.22934
   }
  },
  "by_version": {
   "2026-09-06-ev2": {
-   "logged": 928,
+   "logged": 929,
    "wins": 310,
-   "losses": 169,
+   "losses": 170,
    "pushes": 1,
    "voids": 0,
-   "settled": 480,
+   "settled": 481,
    "pending": 448,
-   "win_rate": 0.6471816283924844,
-   "units": -0.85,
-   "roi": -0.0017700895833333322,
-   "brier": 0.2291
+   "win_rate": 0.6458333333333334,
+   "units": -1.85,
+   "roi": -0.003845411642411641,
+   "brier": 0.22934
   }
  },
  "calibration": [
   {
    "bucket": "50\u201360%",
-   "n": 175,
-   "predicted": 0.58713,
-   "actual": 0.6
+   "n": 176,
+   "predicted": 0.58711,
+   "actual": 0.59659
   },
   {
    "bucket": "60\u201370%",
@@ -162,6 +162,27 @@
    "selected": true,
    "id": "call:nhl:401893034::ML:home",
    "captured_at": "2026-12-29T17:07:12.059634+00:00",
+   "result": "Pending",
+   "version": "2026-09-06-ev2"
+  },
+  {
+   "kind": "call",
+   "league": "nba",
+   "event_id": "401910224",
+   "start": "2026-12-31T02:00Z",
+   "matchup": "New York Knicks @ Utah Jazz",
+   "pick": "New York Knicks",
+   "market": "ML",
+   "side": "away",
+   "price": -189.0,
+   "probability": 0.6279,
+   "tier": "SCREENED",
+   "edge": 0,
+   "book": "DraftKings",
+   "three_way": false,
+   "selected": true,
+   "id": "call:nba:401910224::ML:away",
+   "captured_at": "2026-12-30T03:26:28.857144+00:00",
    "result": "Pending",
    "version": "2026-09-06-ev2"
   },
@@ -498,8 +519,13 @@
    "selected": true,
    "id": "call:ncaaf:401874425::ML:home",
    "captured_at": "2026-12-29T07:19:00.806153+00:00",
-   "result": "Pending",
-   "version": "2026-09-06-ev2"
+   "result": "Loss",
+   "version": "2026-09-06-ev2",
+   "units": -1,
+   "actual": null,
+   "final_home": 21.0,
+   "final_away": 44.0,
+   "graded_at": "2026-12-30T03:26:52.257783+00:00"
   },
   {
    "kind": "call",
