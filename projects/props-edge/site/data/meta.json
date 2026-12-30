@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:58:02.639605+00:00",
+  "generated_at": "2026-12-30T21:09:47.727261+00:00",
   "provider_priority": [
     "Covers public comparison (no key)",
     "DraftKings Network public reference (no key)",
@@ -16,31 +16,31 @@
     "draftkings_network_keyless": true
   },
   "counts": {
-    "priced_quotes": 374,
-    "eligible_priced_quotes": 374,
-    "qualified_options": 62,
-    "held_options": 54,
-    "board": 177,
-    "actionable": 8,
+    "priced_quotes": 375,
+    "eligible_priced_quotes": 375,
+    "qualified_options": 0,
+    "held_options": 0,
+    "board": 178,
+    "actionable": 0,
     "best": 0,
     "good": 0,
-    "leans": 62,
-    "projections": 7101,
+    "leans": 0,
+    "projections": 7061,
     "injury_report": 759,
     "ruled_out": 103,
     "book_lines": 2022,
-    "legs_on_book_lines": 1251,
-    "legs": 4134,
+    "legs_on_book_lines": 1256,
+    "legs": 4158,
     "book_priced_legs": 176,
-    "parlays": 221
+    "parlays": 205
   },
   "source_by_sport": {
     "NFL": {
-      "source": "Covers public comparison + ESPN regular-season projections",
-      "priced_quotes": 369,
-      "projections": 7101,
+      "source": "DraftKings Network public reference + ESPN regular-season projections",
+      "priced_quotes": 6,
+      "projections": 7061,
       "errors": [
-        "DraftKings Network returned no exact scheduled supported offers"
+        "Covers public prop comparison request failed (no matchable NFL prop prices (100 cards, 94 recognized prop cards, 90 scheduled-player matches))"
       ]
     }
   },
@@ -54,7 +54,7 @@
     "window": {
       "NFL": {
         "next_kickoff": "2027-01-01T01:15Z",
-        "hours_to_kickoff": 28.3,
+        "hours_to_kickoff": 28.1,
         "window_hours": 36.0,
         "inside_window": true
       }
@@ -71,7 +71,7 @@
     "line_source": "DraftKings lines via ESPN"
   },
   "accuracy": {
-    "legs": 24126,
+    "legs": 24136,
     "settled": 16454,
     "record": "11257-5197-18",
     "hit_rate": 0.6841,
@@ -203,10 +203,10 @@
     },
     "calibration_shrink": 1.0,
     "calibration_active": false,
-    "updated_at": "2026-12-30T20:57:22.160889+00:00",
+    "updated_at": "2026-12-30T21:09:11.300269+00:00",
     "calibration_note": "Calibration is diagnostic only; no automatic refit.",
-    "total_logged": 155736,
-    "pending": 7654,
+    "total_logged": 155899,
+    "pending": 7664,
     "independent_events": 223,
     "legacy_excluded": 17,
     "method": "One first pregame preferred leg per event/player/market. Full side/line audit retained separately. No wager ROI at estimated prices."
@@ -214,50 +214,47 @@
   "parlay_record": {
     "Win": 2000,
     "Loss": 54177,
-    "Pending": 4150,
+    "Pending": 4316,
     "Void": 0,
     "Review": 0,
-    "total": 60327,
+    "total": 60493,
     "hit_rate": 0.03560175872688111
   },
   "max_odds_age_hours": 12,
-  "price_source_status": "available",
+  "price_source_status": "retained",
   "quote_health": {
-    "observed": 369,
-    "retained": 5,
-    "reference": 0,
+    "observed": 0,
+    "retained": 369,
+    "reference": 6,
     "expired": 0,
     "rejected": 0,
     "max_age_hours": 4,
     "sources": {
       "Covers public prop comparison": {
-        "status": "available",
-        "quotes": 369,
-        "shape": "100 cards, 96 recognized prop cards, 92 scheduled-player matches",
-        "checked_at": "2026-12-30T20:56:32.673232+00:00",
+        "status": "unavailable",
+        "error": "Covers public prop comparison request failed (no matchable NFL prop prices (100 cards, 94 recognized prop cards, 90 scheduled-player matches))",
+        "shape": "100 cards, 94 recognized prop cards, 90 scheduled-player matches",
+        "quotes": 0,
+        "checked_at": "2026-12-30T21:08:06.230690+00:00",
         "source_url": "https://www.covers.com/sport/football/nfl/player-props"
       },
       "DraftKings Network public reference": {
-        "status": "unavailable",
-        "error": "DraftKings Network returned no exact scheduled supported offers",
+        "status": "reference",
+        "quotes": 6,
         "tables": 1,
         "rows": 50,
-        "unsupported": 14,
-        "unmatched": 36,
-        "source_url": "https://dknetwork.draftkings.com/draftkings-sportsbook-player-props/",
-        "quotes": 0
+        "unsupported": 15,
+        "unmatched": 29,
+        "source_url": "https://dknetwork.draftkings.com/draftkings-sportsbook-player-props/"
       }
     },
     "board_reasons": {
-      "qualified": 8,
-      "portfolio hold": 54,
-      "insufficient edge / model filters": 104,
-      "retained / confirmation": 5,
-      "insufficient sample": 6
+      "retained / confirmation": 172,
+      "reference / confirmation": 6
     },
     "markets": {
       "Sacks": {
-        "projections": 940,
+        "projections": 931,
         "observed": 0,
         "retained": 0,
         "reference": 0,
@@ -265,7 +262,7 @@
         "qualified": 0
       },
       "Solo tackles": {
-        "projections": 940,
+        "projections": 931,
         "observed": 0,
         "retained": 0,
         "reference": 0,
@@ -273,7 +270,7 @@
         "qualified": 0
       },
       "Tackles + assists": {
-        "projections": 940,
+        "projections": 931,
         "observed": 0,
         "retained": 0,
         "reference": 0,
@@ -281,10 +278,10 @@
         "qualified": 0
       },
       "Anytime touchdown": {
-        "projections": 421,
-        "observed": 9,
-        "retained": 5,
-        "reference": 0,
+        "projections": 420,
+        "observed": 0,
+        "retained": 9,
+        "reference": 6,
         "expired": 0,
         "qualified": 0
       },
@@ -298,11 +295,11 @@
       },
       "Receiving yards": {
         "projections": 351,
-        "observed": 113,
-        "retained": 0,
+        "observed": 0,
+        "retained": 113,
         "reference": 0,
         "expired": 0,
-        "qualified": 3
+        "qualified": 0
       },
       "Receptions": {
         "projections": 351,
@@ -313,7 +310,7 @@
         "qualified": 0
       },
       "Rush + receiving touchdowns": {
-        "projections": 421,
+        "projections": 420,
         "observed": 0,
         "retained": 0,
         "reference": 0,
@@ -321,7 +318,7 @@
         "qualified": 0
       },
       "Rush + receiving yards": {
-        "projections": 421,
+        "projections": 420,
         "observed": 0,
         "retained": 0,
         "reference": 0,
@@ -329,7 +326,7 @@
         "qualified": 0
       },
       "Rush attempts": {
-        "projections": 198,
+        "projections": 195,
         "observed": 0,
         "retained": 0,
         "reference": 0,
@@ -337,7 +334,7 @@
         "qualified": 0
       },
       "Rushing touchdowns": {
-        "projections": 198,
+        "projections": 195,
         "observed": 0,
         "retained": 0,
         "reference": 0,
@@ -345,12 +342,12 @@
         "qualified": 0
       },
       "Rushing yards": {
-        "projections": 198,
-        "observed": 187,
-        "retained": 0,
+        "projections": 195,
+        "observed": 0,
+        "retained": 187,
         "reference": 0,
         "expired": 0,
-        "qualified": 5
+        "qualified": 0
       },
       "Targets": {
         "projections": 351,
@@ -361,7 +358,7 @@
         "qualified": 0
       },
       "Touchdowns scored": {
-        "projections": 421,
+        "projections": 420,
         "observed": 0,
         "retained": 0,
         "reference": 0,
@@ -466,8 +463,8 @@
       },
       "Passing yards": {
         "projections": 53,
-        "observed": 60,
-        "retained": 0,
+        "observed": 0,
+        "retained": 60,
         "reference": 0,
         "expired": 0,
         "qualified": 0
@@ -477,7 +474,7 @@
   "estimated_prices": false,
   "weekly_nfl": {
     "status": "published",
-    "generated_at": "2026-12-30T20:56:31.149999+00:00",
+    "generated_at": "2026-12-30T21:07:48.593832+00:00",
     "rostered_players": 2625,
     "verified_roster_teams": 32,
     "missing_roster_teams": []
