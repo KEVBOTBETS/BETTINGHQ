@@ -407,35 +407,111 @@
       }
     },
     "wnba": {
-      "stamp": "2026-12-31T03:36:57+00:00",
+      "stamp": "2026-12-31T07:01:19+00:00",
       "rows": {}
     },
     "ncaaf": {
-      "stamp": "2026-12-31T03:35:36+00:00",
-      "rows": {}
+      "stamp": "2026-12-31T06:59:36+00:00",
+      "rows": {
+        "ncaaf|401874396|2026-12-31T19:00Z|ATS||away": {
+          "key": "ncaaf",
+          "app": "ncaaf-lab",
+          "sport": "NCAAF",
+          "event": "SMU @ UCLA",
+          "eventId": "401874396",
+          "player": "",
+          "playerId": "",
+          "side": "away",
+          "home": "",
+          "away": "",
+          "version": "unversioned",
+          "start": "2026-12-31T19:00Z",
+          "when": 1798743600000,
+          "day": "2026-12-31",
+          "pick": "SMU +10",
+          "market": "ATS",
+          "line": 10,
+          "sourceLine": -10,
+          "price": -105,
+          "book": "DraftKings",
+          "tier": "GOOD",
+          "score": 0.04881679797046941,
+          "quote": "2026-12-31T06:59:33.450349+00:00",
+          "review": [
+            "Availability reports not confirmed."
+          ],
+          "value": {
+            "version": "price-stress-v1",
+            "reserve": 0.03,
+            "minReturn": 0.02,
+            "conditional": 0.552975706611618,
+            "push": 0.0402,
+            "stressed": 0.522975706611618,
+            "ev": 0.07641854340186029,
+            "stressEV": 0.02020168625900322,
+            "worst": -105,
+            "passes": true,
+            "reasons": []
+          },
+          "probability": 0.552975706611618,
+          "fair": -123,
+          "worst": -105,
+          "minReturn": 0.025,
+          "quoteStatus": "observed",
+          "referenceOnly": false,
+          "sourceUrl": null,
+          "worstReached": false,
+          "move": {
+            "kind": "line",
+            "market": "ATS",
+            "opened": 4.5,
+            "now": 10,
+            "toward": -5.5,
+            "since": "2026-12-13T09:13:47+00:00"
+          },
+          "source": "NCAAF",
+          "rank": 1
+        }
+      }
     },
     "nfl": {
-      "stamp": "2026-12-31T03:35:32+00:00",
+      "stamp": "2026-12-31T06:59:31+00:00",
       "rows": {}
     },
     "mlb": {
-      "stamp": "2026-12-31T03:35:39+00:00",
+      "stamp": "2026-12-31T06:59:40+00:00",
       "rows": {}
     },
     "nhl": {
-      "stamp": "2026-12-31T03:36:58.884027+00:00",
+      "stamp": "2026-12-31T07:01:21.015156+00:00",
       "rows": {}
     },
     "nba": {
-      "stamp": "2026-12-31T03:35:20.518647+00:00",
+      "stamp": "2026-12-31T06:59:16.493366+00:00",
       "rows": {}
     },
     "ncaab": {
-      "stamp": "2026-12-31T03:35:13.521289+00:00",
+      "stamp": "2026-12-31T06:59:07.873479+00:00",
       "rows": {}
     }
   },
   "events": [
+    {
+      "id": "ncaaf|2026-12-31T06:59:36+00:00|ncaaf|401874396|2026-12-31T19:00Z|ATS||away",
+      "sport": "ncaaf",
+      "observed_at": "2026-12-31T07:04:48.093Z",
+      "published_at": "2026-12-31T06:59:36+00:00",
+      "day": "2026-12-31",
+      "event": "SMU @ UCLA",
+      "pick": "SMU +10",
+      "changes": [
+        {
+          "field": "qualified list",
+          "from": "Not in previous snapshot",
+          "to": "Listed"
+        }
+      ]
+    },
     {
       "id": "ncaaf|2026-12-30T09:30:12+00:00|ncaaf|401874427|2026-12-30T16:30Z|ATS||away",
       "sport": "ncaaf",
@@ -7789,5 +7865,5 @@
       ]
     }
   ],
-  "checked_at": "2026-12-31T03:39:34.556Z"
+  "checked_at": "2026-12-31T07:04:48.093Z"
 }
