@@ -1,88 +1,88 @@
 {
  "schema": 1,
- "generated_at": "2026-12-31T01:52:35.536749+00:00",
+ "generated_at": "2026-12-31T03:35:19.067008+00:00",
  "label": "NCAAB prediction accuracy",
  "method": "First pre-event snapshot, frozen line and price. All model picks, including PASS/AVOID and unstaked picks. One preferred side per event/market in pick statistics; the complete priced-side audit is separate. One hypothetical unit per pick; no actual wagers are created. Missing results remain pending.",
  "overall": {
-  "logged": 5144,
-  "wins": 2765,
-  "losses": 2209,
+  "logged": 5171,
+  "wins": 2793,
+  "losses": 2238,
   "pushes": 0,
   "voids": 3,
-  "settled": 4974,
-  "pending": 167,
-  "win_rate": 0.5558906312826699,
-  "units": -149.179,
-  "roi": -0.02999169159630076,
-  "brier": 0.23865
+  "settled": 5031,
+  "pending": 137,
+  "win_rate": 0.5551580202742994,
+  "units": -149.934,
+  "roi": -0.029802124031007744,
+  "brier": 0.23864
  },
  "all_calls": {
-  "logged": 8786,
-  "wins": 4470,
-  "losses": 3978,
+  "logged": 8840,
+  "wins": 4527,
+  "losses": 4035,
   "pushes": 0,
   "voids": 5,
-  "settled": 8448,
-  "pending": 333,
-  "win_rate": 0.5291193181818182,
-  "units": -404.103,
-  "roi": -0.04783413245738636,
-  "brier": 0.24831
+  "settled": 8562,
+  "pending": 273,
+  "win_rate": 0.5287316047652417,
+  "units": -410.746,
+  "roi": -0.0479731224013081,
+  "brier": 0.24817
  },
  "by_tier": {
   "RESEARCH": {
-   "logged": 5144,
-   "wins": 2765,
-   "losses": 2209,
+   "logged": 5171,
+   "wins": 2793,
+   "losses": 2238,
    "pushes": 0,
    "voids": 3,
-   "settled": 4974,
-   "pending": 167,
-   "win_rate": 0.5558906312826699,
-   "units": -149.179,
-   "roi": -0.02999169159630076,
-   "brier": 0.23865
+   "settled": 5031,
+   "pending": 137,
+   "win_rate": 0.5551580202742994,
+   "units": -149.934,
+   "roi": -0.029802124031007744,
+   "brier": 0.23864
   }
  },
  "by_market": {
   "ATS": {
-   "logged": 1759,
-   "wins": 895,
-   "losses": 805,
+   "logged": 1766,
+   "wins": 905,
+   "losses": 814,
    "pushes": 0,
    "voids": 1,
-   "settled": 1700,
-   "pending": 58,
-   "win_rate": 0.5264705882352941,
-   "units": 13.892,
-   "roi": 0.008171831764705888,
-   "brier": 0.26844
+   "settled": 1719,
+   "pending": 46,
+   "win_rate": 0.5264688772542175,
+   "units": 14.091,
+   "roi": 0.008197157649796399,
+   "brier": 0.26829
   },
   "ML": {
-   "logged": 1626,
-   "wins": 1017,
-   "losses": 557,
+   "logged": 1639,
+   "wins": 1023,
+   "losses": 570,
    "pushes": 0,
    "voids": 1,
-   "settled": 1574,
-   "pending": 51,
-   "win_rate": 0.6461245235069886,
-   "units": -92.814,
-   "roi": -0.05896677700127066,
-   "brier": 0.18116
+   "settled": 1593,
+   "pending": 45,
+   "win_rate": 0.6421845574387948,
+   "units": -97.757,
+   "roi": -0.06136686629001884,
+   "brier": 0.1815
   },
   "TOTAL": {
-   "logged": 1759,
-   "wins": 853,
-   "losses": 847,
+   "logged": 1766,
+   "wins": 865,
+   "losses": 854,
    "pushes": 0,
    "voids": 1,
-   "settled": 1700,
-   "pending": 58,
-   "win_rate": 0.5017647058823529,
-   "units": -70.257,
-   "roi": -0.041327694705882344,
-   "brier": 0.26209
+   "settled": 1719,
+   "pending": 46,
+   "win_rate": 0.5031995346131471,
+   "units": -66.268,
+   "roi": -0.03855030948225712,
+   "brier": 0.26194
   }
  },
  "by_version": {
@@ -100,17 +100,17 @@
    "brier": 0.21588
   },
   "ncaab-dk-context-2.0-totals": {
-   "logged": 370,
-   "wins": 88,
-   "losses": 118,
+   "logged": 397,
+   "wins": 116,
+   "losses": 147,
    "pushes": 0,
    "voids": 0,
-   "settled": 206,
-   "pending": 164,
-   "win_rate": 0.42718446601941745,
-   "units": -29.548,
-   "roi": -0.1434383349514563,
-   "brier": 0.21518
+   "settled": 263,
+   "pending": 134,
+   "win_rate": 0.44106463878326996,
+   "units": -30.304,
+   "roi": -0.11522474904942964,
+   "brier": 0.22
   },
   "ncaab-dk-margin-1.0": {
    "logged": 3443,
@@ -161,45 +161,45 @@
   },
   {
    "bucket": "10\u201320%",
-   "n": 14,
-   "predicted": 0.14426,
-   "actual": 0.21429
+   "n": 15,
+   "predicted": 0.1426,
+   "actual": 0.2
   },
   {
    "bucket": "20\u201330%",
-   "n": 53,
-   "predicted": 0.25413,
-   "actual": 0.16981
+   "n": 58,
+   "predicted": 0.25348,
+   "actual": 0.15517
   },
   {
    "bucket": "30\u201340%",
-   "n": 117,
-   "predicted": 0.35562,
-   "actual": 0.37607
+   "n": 120,
+   "predicted": 0.3559,
+   "actual": 0.39167
   },
   {
    "bucket": "40\u201350%",
-   "n": 363,
-   "predicted": 0.46731,
-   "actual": 0.46281
+   "n": 370,
+   "predicted": 0.46741,
+   "actual": 0.46486
   },
   {
    "bucket": "50\u201360%",
-   "n": 2527,
-   "predicted": 0.54465,
-   "actual": 0.52157
+   "n": 2564,
+   "predicted": 0.54443,
+   "actual": 0.52145
   },
   {
    "bucket": "60\u201370%",
-   "n": 923,
-   "predicted": 0.64547,
-   "actual": 0.57855
+   "n": 926,
+   "predicted": 0.64549,
+   "actual": 0.57775
   },
   {
    "bucket": "70\u201380%",
-   "n": 464,
-   "predicted": 0.74374,
-   "actual": 0.6444
+   "n": 465,
+   "predicted": 0.7437,
+   "actual": 0.64516
   },
   {
    "bucket": "80\u201390%",
@@ -216,12 +216,12 @@
  ],
  "games": {
   "logged": 2383,
-  "graded": 1978,
-  "pending": 403,
+  "graded": 1997,
+  "pending": 384,
   "winner": {
-   "n": 1978,
-   "correct": 1436,
-   "accuracy": 0.72599
+   "n": 1997,
+   "correct": 1447,
+   "accuracy": 0.72459
   },
   "ats": {
    "n": 63,
@@ -243,9 +243,9 @@
    "model_mae": 13.68844,
    "market_mae": 12.67143
   },
-  "margin_mae": 12.38328,
-  "total_mae": 14.08107,
-  "brier": 0.18679
+  "margin_mae": 12.36281,
+  "total_mae": 14.06955,
+  "brier": 0.18746
  },
  "props": {},
  "excluded_unresolved_teams": 0,
@@ -7550,6 +7550,52 @@
    "event_id": "401917389",
    "start": "2027-01-01T02:00:00+00:00",
    "matchup": "UCSB @ CBU",
+   "market": "ML",
+   "side": "home",
+   "pick": "CBU ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": 350.0,
+   "book": "DraftKings",
+   "probability": 0.276748,
+   "tier": "RESEARCH",
+   "edge": 0.24536599999999997,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401917389::ML:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917389",
+   "start": "2027-01-01T02:00:00+00:00",
+   "matchup": "UCSB @ CBU",
+   "market": "ML",
+   "side": "away",
+   "pick": "UCSB ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": -448.0,
+   "book": "DraftKings",
+   "probability": 0.723252,
+   "tier": "RESEARCH",
+   "edge": -0.11530782142857132,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401917389::ML:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917389",
+   "start": "2027-01-01T02:00:00+00:00",
+   "matchup": "UCSB @ CBU",
    "market": "ATS",
    "side": "home",
    "pick": "CBU +7.5",
@@ -7973,6 +8019,52 @@
    "selected": true,
    "id": "call:NCAAB:401927753::TOTAL:over",
    "captured_at": "2026-12-30T23:53:04.197575+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401927753",
+   "start": "2027-01-01T01:00:00+00:00",
+   "matchup": "UNT @ WICH",
+   "market": "ML",
+   "side": "home",
+   "pick": "WICH ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": -463.0,
+   "book": "DraftKings",
+   "probability": 0.755314,
+   "tier": "RESEARCH",
+   "edge": -0.08155122678185744,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401927753::ML:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401927753",
+   "start": "2027-01-01T01:00:00+00:00",
+   "matchup": "UNT @ WICH",
+   "market": "ML",
+   "side": "away",
+   "pick": "UNT ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": 361.0,
+   "book": "DraftKings",
+   "probability": 0.24468599999999996,
+   "tier": "RESEARCH",
+   "edge": 0.1280024599999996,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401927753::ML:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
    "result": "Pending"
   },
   {
@@ -9755,6 +9847,52 @@
    "event_id": "401911547",
    "start": "2026-12-31T21:30:00+00:00",
    "matchup": "SEMO @ EIU",
+   "market": "ML",
+   "side": "home",
+   "pick": "EIU ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": 155.0,
+   "book": "DraftKings",
+   "probability": 0.414111,
+   "tier": "RESEARCH",
+   "edge": 0.055983050000000034,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401911547::ML:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401911547",
+   "start": "2026-12-31T21:30:00+00:00",
+   "matchup": "SEMO @ EIU",
+   "market": "ML",
+   "side": "away",
+   "pick": "SEMO ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": -188.0,
+   "book": "DraftKings",
+   "probability": 0.585889,
+   "tier": "RESEARCH",
+   "edge": -0.10246791489361706,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401911547::ML:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401911547",
+   "start": "2026-12-31T21:30:00+00:00",
+   "matchup": "SEMO @ EIU",
    "market": "ATS",
    "side": "home",
    "pick": "EIU +4.5",
@@ -9962,6 +10100,282 @@
    "market_total_source": null,
    "id": "game:NCAAB:401905211:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401922259",
+   "start": "2026-12-31T21:00:00+00:00",
+   "matchup": "EKU @ UWF",
+   "market": "TOTAL",
+   "side": "under",
+   "pick": "Under 149.5",
+   "line": 149.5,
+   "line_schema": "selection-signed",
+   "price": -105.0,
+   "book": "DraftKings",
+   "probability": 0.47088095431683596,
+   "tier": "RESEARCH",
+   "edge": -0.0806609939528441,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401922259::TOTAL:under",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401922259",
+   "start": "2026-12-31T21:00:00+00:00",
+   "matchup": "EKU @ UWF",
+   "market": "TOTAL",
+   "side": "over",
+   "pick": "Over 149.5",
+   "line": 149.5,
+   "line_schema": "selection-signed",
+   "price": -115.0,
+   "book": "DraftKings",
+   "probability": 0.529119045683164,
+   "tier": "RESEARCH",
+   "edge": -0.010777436331475987,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401922259::TOTAL:over",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401922259",
+   "start": "2026-12-31T21:00:00+00:00",
+   "matchup": "EKU @ UWF",
+   "market": "ML",
+   "side": "home",
+   "pick": "UWF ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": -111.0,
+   "book": "DraftKings",
+   "probability": 0.599411,
+   "tier": "RESEARCH",
+   "edge": 0.13942090990990996,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401922259::ML:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401922259",
+   "start": "2026-12-31T21:00:00+00:00",
+   "matchup": "EKU @ UWF",
+   "market": "ML",
+   "side": "away",
+   "pick": "EKU ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": -108.0,
+   "book": "DraftKings",
+   "probability": 0.400589,
+   "tier": "RESEARCH",
+   "edge": -0.2284952592592593,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401922259::ML:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401922259",
+   "start": "2026-12-31T21:00:00+00:00",
+   "matchup": "EKU @ UWF",
+   "market": "ATS",
+   "side": "home",
+   "pick": "UWF -1.5",
+   "line": -1.5,
+   "line_schema": "selection-signed",
+   "price": -107.0,
+   "book": "DraftKings",
+   "probability": 0.558957043966936,
+   "tier": "RESEARCH",
+   "edge": 0.0813468046836987,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401922259::ATS:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401922259",
+   "start": "2026-12-31T21:00:00+00:00",
+   "matchup": "EKU @ UWF",
+   "market": "ATS",
+   "side": "away",
+   "pick": "EKU +1.5",
+   "line": 1.5,
+   "line_schema": "selection-signed",
+   "price": -113.0,
+   "book": "DraftKings",
+   "probability": 0.44104295603306404,
+   "tier": "RESEARCH",
+   "edge": -0.16865354305271996,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401922259::ATS:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917975",
+   "start": "2026-12-31T21:00:00+00:00",
+   "matchup": "UNF @ ACU",
+   "market": "TOTAL",
+   "side": "under",
+   "pick": "Under 162.5",
+   "line": 162.5,
+   "line_schema": "selection-signed",
+   "price": -110.0,
+   "book": "DraftKings",
+   "probability": 0.5219750278937486,
+   "tier": "RESEARCH",
+   "edge": -0.0035022194755708336,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401917975::TOTAL:under",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917975",
+   "start": "2026-12-31T21:00:00+00:00",
+   "matchup": "UNF @ ACU",
+   "market": "TOTAL",
+   "side": "over",
+   "pick": "Over 162.5",
+   "line": 162.5,
+   "line_schema": "selection-signed",
+   "price": -110.0,
+   "book": "DraftKings",
+   "probability": 0.4780249721062514,
+   "tier": "RESEARCH",
+   "edge": -0.08740687143352,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401917975::TOTAL:over",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917975",
+   "start": "2026-12-31T21:00:00+00:00",
+   "matchup": "UNF @ ACU",
+   "market": "ML",
+   "side": "home",
+   "pick": "ACU ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": -248.0,
+   "book": "DraftKings",
+   "probability": 0.718447,
+   "tier": "RESEARCH",
+   "edge": 0.00814337096774187,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401917975::ML:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917975",
+   "start": "2026-12-31T21:00:00+00:00",
+   "matchup": "UNF @ ACU",
+   "market": "ML",
+   "side": "away",
+   "pick": "UNF ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": 202.0,
+   "book": "DraftKings",
+   "probability": 0.28155300000000005,
+   "tier": "RESEARCH",
+   "edge": -0.14970993999999982,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401917975::ML:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917975",
+   "start": "2026-12-31T21:00:00+00:00",
+   "matchup": "UNF @ ACU",
+   "market": "ATS",
+   "side": "home",
+   "pick": "ACU -6.5",
+   "line": -6.5,
+   "line_schema": "selection-signed",
+   "price": -112.0,
+   "book": "DraftKings",
+   "probability": 0.5516521202240497,
+   "tier": "RESEARCH",
+   "edge": 0.04419865613837981,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401917975::ATS:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917975",
+   "start": "2026-12-31T21:00:00+00:00",
+   "matchup": "UNF @ ACU",
+   "market": "ATS",
+   "side": "away",
+   "pick": "UNF +6.5",
+   "line": 6.5,
+   "line_schema": "selection-signed",
+   "price": -108.0,
+   "book": "DraftKings",
+   "probability": 0.44834787977595025,
+   "tier": "RESEARCH",
+   "edge": -0.13651519450557725,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401917975::ATS:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
    "result": "Pending"
   },
   {
@@ -11003,6 +11417,52 @@
    "event_id": "401905606",
    "start": "2026-12-31T20:30:00+00:00",
    "matchup": "MOST @ SHSU",
+   "market": "ML",
+   "side": "home",
+   "pick": "SHSU ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": -1500.0,
+   "book": "DraftKings",
+   "probability": 0.860809,
+   "tier": "RESEARCH",
+   "edge": -0.08180373333333335,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401905606::ML:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401905606",
+   "start": "2026-12-31T20:30:00+00:00",
+   "matchup": "MOST @ SHSU",
+   "market": "ML",
+   "side": "away",
+   "pick": "MOST ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": 980.0,
+   "book": "DraftKings",
+   "probability": 0.13919099999999995,
+   "tier": "RESEARCH",
+   "edge": 0.5032627999999997,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401905606::ML:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401905606",
+   "start": "2026-12-31T20:30:00+00:00",
+   "matchup": "MOST @ SHSU",
    "market": "ATS",
    "side": "home",
    "pick": "SHSU -14.5",
@@ -11125,6 +11585,282 @@
    "market_total_source": null,
    "id": "game:NCAAB:401911958:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401920885",
+   "start": "2026-12-31T20:00:00+00:00",
+   "matchup": "JAX @ UTA",
+   "market": "TOTAL",
+   "side": "under",
+   "pick": "Under 153.5",
+   "line": 153.5,
+   "line_schema": "selection-signed",
+   "price": -110.0,
+   "book": "DraftKings",
+   "probability": 0.508576598268116,
+   "tier": "RESEARCH",
+   "edge": -0.02908103966996034,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401920885::TOTAL:under",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401920885",
+   "start": "2026-12-31T20:00:00+00:00",
+   "matchup": "JAX @ UTA",
+   "market": "TOTAL",
+   "side": "over",
+   "pick": "Over 153.5",
+   "line": 153.5,
+   "line_schema": "selection-signed",
+   "price": -110.0,
+   "book": "DraftKings",
+   "probability": 0.49142340173188404,
+   "tier": "RESEARCH",
+   "edge": -0.06182805123913049,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401920885::TOTAL:over",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401920885",
+   "start": "2026-12-31T20:00:00+00:00",
+   "matchup": "JAX @ UTA",
+   "market": "ML",
+   "side": "home",
+   "pick": "UTA ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": -185.0,
+   "book": "DraftKings",
+   "probability": 0.66535,
+   "tier": "RESEARCH",
+   "edge": 0.024998648648648647,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401920885::ML:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401920885",
+   "start": "2026-12-31T20:00:00+00:00",
+   "matchup": "JAX @ UTA",
+   "market": "ML",
+   "side": "away",
+   "pick": "JAX ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": 152.0,
+   "book": "DraftKings",
+   "probability": 0.33465,
+   "tier": "RESEARCH",
+   "edge": -0.156682,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401920885::ML:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401920885",
+   "start": "2026-12-31T20:00:00+00:00",
+   "matchup": "JAX @ UTA",
+   "market": "ATS",
+   "side": "home",
+   "pick": "UTA -4.5",
+   "line": -4.5,
+   "line_schema": "selection-signed",
+   "price": -115.0,
+   "book": "DraftKings",
+   "probability": 0.5464351406442982,
+   "tier": "RESEARCH",
+   "edge": 0.021596132508905352,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401920885::ATS:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401920885",
+   "start": "2026-12-31T20:00:00+00:00",
+   "matchup": "JAX @ UTA",
+   "market": "ATS",
+   "side": "away",
+   "pick": "JAX +4.5",
+   "line": 4.5,
+   "line_schema": "selection-signed",
+   "price": -105.0,
+   "book": "DraftKings",
+   "probability": 0.4535648593557018,
+   "tier": "RESEARCH",
+   "edge": -0.11446860792458224,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401920885::ATS:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917911",
+   "start": "2026-12-31T20:00:00+00:00",
+   "matchup": "WGA @ LIP",
+   "market": "TOTAL",
+   "side": "under",
+   "pick": "Under 165.5",
+   "line": 165.5,
+   "line_schema": "selection-signed",
+   "price": -109.0,
+   "book": "DraftKings",
+   "probability": 0.5343992793903407,
+   "tier": "RESEARCH",
+   "edge": 0.02467384763835967,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401917911::TOTAL:under",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917911",
+   "start": "2026-12-31T20:00:00+00:00",
+   "matchup": "WGA @ LIP",
+   "market": "TOTAL",
+   "side": "over",
+   "pick": "Over 165.5",
+   "line": 165.5,
+   "line_schema": "selection-signed",
+   "price": -111.0,
+   "book": "DraftKings",
+   "probability": 0.4656007206096593,
+   "tier": "RESEARCH",
+   "edge": -0.11493917073298998,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401917911::TOTAL:over",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917911",
+   "start": "2026-12-31T20:00:00+00:00",
+   "matchup": "WGA @ LIP",
+   "market": "ML",
+   "side": "home",
+   "pick": "LIP ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": -248.0,
+   "book": "DraftKings",
+   "probability": 0.688201,
+   "tier": "RESEARCH",
+   "edge": -0.03429859677419356,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401917911::ML:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917911",
+   "start": "2026-12-31T20:00:00+00:00",
+   "matchup": "WGA @ LIP",
+   "market": "ML",
+   "side": "away",
+   "pick": "WGA ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": 202.0,
+   "book": "DraftKings",
+   "probability": 0.31179900000000005,
+   "tier": "RESEARCH",
+   "edge": -0.058367019999999825,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401917911::ML:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917911",
+   "start": "2026-12-31T20:00:00+00:00",
+   "matchup": "WGA @ LIP",
+   "market": "ATS",
+   "side": "home",
+   "pick": "LIP -6.5",
+   "line": -6.5,
+   "line_schema": "selection-signed",
+   "price": -112.0,
+   "book": "DraftKings",
+   "probability": 0.5168937422547351,
+   "tier": "RESEARCH",
+   "edge": -0.021593987874965803,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401917911::ATS:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917911",
+   "start": "2026-12-31T20:00:00+00:00",
+   "matchup": "WGA @ LIP",
+   "market": "ATS",
+   "side": "away",
+   "pick": "WGA +6.5",
+   "line": 6.5,
+   "line_schema": "selection-signed",
+   "price": -107.0,
+   "book": "DraftKings",
+   "probability": 0.48310625774526494,
+   "tier": "RESEARCH",
+   "edge": -0.06539256679187055,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401917911::ATS:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
    "result": "Pending"
   },
   {
@@ -11574,6 +12310,420 @@
   {
    "kind": "call",
    "league": "NCAAB",
+   "event_id": "401921113",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "UNA @ BELL",
+   "market": "TOTAL",
+   "side": "under",
+   "pick": "Under 144.5",
+   "line": 144.5,
+   "line_schema": "selection-signed",
+   "price": -111.0,
+   "book": "DraftKings",
+   "probability": 0.4699084487691221,
+   "tier": "RESEARCH",
+   "edge": -0.10675060639383094,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401921113::TOTAL:under",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401921113",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "UNA @ BELL",
+   "market": "TOTAL",
+   "side": "over",
+   "pick": "Over 144.5",
+   "line": 144.5,
+   "line_schema": "selection-signed",
+   "price": -109.0,
+   "book": "DraftKings",
+   "probability": 0.5300915512308779,
+   "tier": "RESEARCH",
+   "edge": 0.016414075295903663,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401921113::TOTAL:over",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401921113",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "UNA @ BELL",
+   "market": "ML",
+   "side": "home",
+   "pick": "BELL ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": -202.0,
+   "book": "DraftKings",
+   "probability": 0.685894,
+   "tier": "RESEARCH",
+   "edge": 0.025445485148514857,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401921113::ML:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401921113",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "UNA @ BELL",
+   "market": "ML",
+   "side": "away",
+   "pick": "UNA ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": 166.0,
+   "book": "DraftKings",
+   "probability": 0.314106,
+   "tier": "RESEARCH",
+   "edge": -0.16447804,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401921113::ML:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401921113",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "UNA @ BELL",
+   "market": "ATS",
+   "side": "home",
+   "pick": "BELL -5.5",
+   "line": -5.5,
+   "line_schema": "selection-signed",
+   "price": -105.0,
+   "book": "DraftKings",
+   "probability": 0.5417302344378936,
+   "tier": "RESEARCH",
+   "edge": 0.057663791045411195,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401921113::ATS:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401921113",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "UNA @ BELL",
+   "market": "ATS",
+   "side": "away",
+   "pick": "UNA +5.5",
+   "line": 5.5,
+   "line_schema": "selection-signed",
+   "price": -115.0,
+   "book": "DraftKings",
+   "probability": 0.45826976556210647,
+   "tier": "RESEARCH",
+   "edge": -0.14323478612301843,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401921113::ATS:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917960",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "APSU @ QUC",
+   "market": "TOTAL",
+   "side": "under",
+   "pick": "Under 163.5",
+   "line": 163.5,
+   "line_schema": "selection-signed",
+   "price": -112.0,
+   "book": "DraftKings",
+   "probability": 0.5173706602099843,
+   "tier": "RESEARCH",
+   "edge": -0.0206912503168154,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401917960::TOTAL:under",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917960",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "APSU @ QUC",
+   "market": "TOTAL",
+   "side": "over",
+   "pick": "Over 163.5",
+   "line": 163.5,
+   "line_schema": "selection-signed",
+   "price": -108.0,
+   "book": "DraftKings",
+   "probability": 0.48262933979001565,
+   "tier": "RESEARCH",
+   "edge": -0.07049164188589574,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401917960::TOTAL:over",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917960",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "APSU @ QUC",
+   "market": "ML",
+   "side": "home",
+   "pick": "QUC ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": -296.0,
+   "book": "DraftKings",
+   "probability": 0.661497,
+   "tier": "RESEARCH",
+   "edge": -0.11502428378378382,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401917960::ML:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917960",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "APSU @ QUC",
+   "market": "ML",
+   "side": "away",
+   "pick": "APSU ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": 239.0,
+   "book": "DraftKings",
+   "probability": 0.338503,
+   "tier": "RESEARCH",
+   "edge": 0.14752516999999998,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401917960::ML:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917960",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "APSU @ QUC",
+   "market": "ATS",
+   "side": "home",
+   "pick": "QUC -6.5",
+   "line": -6.5,
+   "line_schema": "selection-signed",
+   "price": -115.0,
+   "book": "DraftKings",
+   "probability": 0.4872867730093764,
+   "tier": "RESEARCH",
+   "edge": -0.08898559828681807,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401917960::ATS:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917960",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "APSU @ QUC",
+   "market": "ATS",
+   "side": "away",
+   "pick": "APSU +6.5",
+   "line": 6.5,
+   "line_schema": "selection-signed",
+   "price": -105.0,
+   "book": "DraftKings",
+   "probability": 0.5127132269906236,
+   "tier": "RESEARCH",
+   "edge": 0.0010115384102651337,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401917960::ATS:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917947",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "FGCU @ CARK",
+   "market": "TOTAL",
+   "side": "under",
+   "pick": "Under 154.5",
+   "line": 154.5,
+   "line_schema": "selection-signed",
+   "price": -108.0,
+   "book": "DraftKings",
+   "probability": 0.49075866380705885,
+   "tier": "RESEARCH",
+   "edge": -0.05483516600121996,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401917947::TOTAL:under",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917947",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "FGCU @ CARK",
+   "market": "TOTAL",
+   "side": "over",
+   "pick": "Over 154.5",
+   "line": 154.5,
+   "line_schema": "selection-signed",
+   "price": -112.0,
+   "book": "DraftKings",
+   "probability": 0.5092413361929411,
+   "tier": "RESEARCH",
+   "edge": -0.03607889934907582,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401917947::TOTAL:over",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917947",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "FGCU @ CARK",
+   "market": "ML",
+   "side": "home",
+   "pick": "CARK ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": -284.0,
+   "book": "DraftKings",
+   "probability": 0.7247,
+   "tier": "RESEARCH",
+   "edge": -0.020123943661971788,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401917947::ML:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917947",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "FGCU @ CARK",
+   "market": "ML",
+   "side": "away",
+   "pick": "FGCU ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": 229.0,
+   "book": "DraftKings",
+   "probability": 0.2753,
+   "tier": "RESEARCH",
+   "edge": -0.09426299999999999,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401917947::ML:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917947",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "FGCU @ CARK",
+   "market": "ATS",
+   "side": "home",
+   "pick": "CARK -7.5",
+   "line": -7.5,
+   "line_schema": "selection-signed",
+   "price": -105.0,
+   "book": "DraftKings",
+   "probability": 0.5316725359535683,
+   "tier": "RESEARCH",
+   "edge": 0.038027332099823896,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401917947::ATS:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401917947",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "FGCU @ CARK",
+   "market": "ATS",
+   "side": "away",
+   "pick": "FGCU +7.5",
+   "line": 7.5,
+   "line_schema": "selection-signed",
+   "price": -115.0,
+   "book": "DraftKings",
+   "probability": 0.4683274640464316,
+   "tier": "RESEARCH",
+   "edge": -0.12443126286971484,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401917947::ATS:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
    "event_id": "401911963",
    "start": "2026-12-31T19:00:00+00:00",
    "matchup": "ULM @ ODU",
@@ -11615,6 +12765,52 @@
    "selected": true,
    "id": "call:NCAAB:401911963::TOTAL:over",
    "captured_at": "2026-12-30T20:55:58.132803+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401911963",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "ULM @ ODU",
+   "market": "ML",
+   "side": "home",
+   "pick": "ODU ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": -1280.0,
+   "book": "DraftKings",
+   "probability": 0.867446,
+   "tier": "RESEARCH",
+   "edge": -0.06478478124999998,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401911963::ML:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401911963",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "ULM @ ODU",
+   "market": "ML",
+   "side": "away",
+   "pick": "ULM ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": 850.0,
+   "book": "DraftKings",
+   "probability": 0.13255399999999995,
+   "tier": "RESEARCH",
+   "edge": 0.2592629999999996,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401911963::ML:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
    "result": "Pending"
   },
   {
@@ -11845,6 +13041,52 @@
    "selected": false,
    "id": "call:NCAAB:401905215::TOTAL:over",
    "captured_at": "2026-12-30T20:55:58.132803+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401905215",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "CAM @ UNCW",
+   "market": "ML",
+   "side": "home",
+   "pick": "UNCW ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": -378.0,
+   "book": "DraftKings",
+   "probability": 0.778398,
+   "tier": "RESEARCH",
+   "edge": -0.015676603174603065,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": true,
+   "id": "call:NCAAB:401905215::ML:home",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
+   "result": "Pending"
+  },
+  {
+   "kind": "call",
+   "league": "NCAAB",
+   "event_id": "401905215",
+   "start": "2026-12-31T19:00:00+00:00",
+   "matchup": "CAM @ UNCW",
+   "market": "ML",
+   "side": "away",
+   "pick": "CAM ML",
+   "line": null,
+   "line_schema": "selection-signed",
+   "price": 300.0,
+   "book": "DraftKings",
+   "probability": 0.22160199999999997,
+   "tier": "RESEARCH",
+   "edge": -0.11359200000000014,
+   "reason": null,
+   "version": "ncaab-dk-context-2.0-totals",
+   "selected": false,
+   "id": "call:NCAAB:401905215::ML:away",
+   "captured_at": "2026-12-31T03:35:18.877509+00:00",
    "result": "Pending"
   },
   {
@@ -13142,7 +14384,12 @@
    "market_total_source": null,
    "id": "game:NCAAB:401927751:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": -1.0,
+   "actual_total": 175.0,
+   "final_home": 87.0,
+   "final_away": 88.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "game",
@@ -13163,7 +14410,12 @@
    "market_total_source": null,
    "id": "game:NCAAB:401927340:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": 14.0,
+   "actual_total": 142.0,
+   "final_home": 78.0,
+   "final_away": 64.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "game",
@@ -13205,7 +14457,12 @@
    "market_total_source": null,
    "id": "game:NCAAB:401922245:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": 2.0,
+   "actual_total": 178.0,
+   "final_home": 90.0,
+   "final_away": 88.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "game",
@@ -13226,7 +14483,12 @@
    "market_total_source": null,
    "id": "game:NCAAB:401920899:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": 8.0,
+   "actual_total": 130.0,
+   "final_home": 69.0,
+   "final_away": 61.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "game",
@@ -13247,7 +14509,12 @@
    "market_total_source": null,
    "id": "game:NCAAB:401920579:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": 2.0,
+   "actual_total": 168.0,
+   "final_home": 85.0,
+   "final_away": 83.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "game",
@@ -13268,7 +14535,12 @@
    "market_total_source": null,
    "id": "game:NCAAB:401918099:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": -4.0,
+   "actual_total": 164.0,
+   "final_home": 80.0,
+   "final_away": 84.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13291,7 +14563,12 @@
    "selected": false,
    "id": "call:NCAAB:401927751::TOTAL:under",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 87.0,
+   "final_away": 88.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13314,7 +14591,12 @@
    "selected": true,
    "id": "call:NCAAB:401927751::TOTAL:over",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.952381,
+   "actual": null,
+   "final_home": 87.0,
+   "final_away": 88.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13337,7 +14619,12 @@
    "selected": true,
    "id": "call:NCAAB:401927751::ML:home",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 87.0,
+   "final_away": 88.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13360,7 +14647,12 @@
    "selected": false,
    "id": "call:NCAAB:401927751::ML:away",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 1.43,
+   "actual": null,
+   "final_home": 87.0,
+   "final_away": 88.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13383,7 +14675,12 @@
    "selected": true,
    "id": "call:NCAAB:401927751::ATS:home",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 87.0,
+   "final_away": 88.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13406,7 +14703,12 @@
    "selected": false,
    "id": "call:NCAAB:401927751::ATS:away",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.909091,
+   "actual": null,
+   "final_home": 87.0,
+   "final_away": 88.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13429,7 +14731,12 @@
    "selected": false,
    "id": "call:NCAAB:401927340::TOTAL:under",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.917431,
+   "actual": null,
+   "final_home": 78.0,
+   "final_away": 64.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13452,7 +14759,12 @@
    "selected": true,
    "id": "call:NCAAB:401927340::TOTAL:over",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 78.0,
+   "final_away": 64.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13475,7 +14787,12 @@
    "selected": true,
    "id": "call:NCAAB:401927340::ML:home",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 2.28,
+   "actual": null,
+   "final_home": 78.0,
+   "final_away": 64.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13498,7 +14815,12 @@
    "selected": false,
    "id": "call:NCAAB:401927340::ML:away",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 78.0,
+   "final_away": 64.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13521,7 +14843,12 @@
    "selected": true,
    "id": "call:NCAAB:401927340::ATS:home",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.925926,
+   "actual": null,
+   "final_home": 78.0,
+   "final_away": 64.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13544,7 +14871,12 @@
    "selected": false,
    "id": "call:NCAAB:401927340::ATS:away",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 78.0,
+   "final_away": 64.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13705,7 +15037,12 @@
    "selected": true,
    "id": "call:NCAAB:401922245::TOTAL:under",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 90.0,
+   "final_away": 88.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13728,7 +15065,12 @@
    "selected": false,
    "id": "call:NCAAB:401922245::TOTAL:over",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.884956,
+   "actual": null,
+   "final_home": 90.0,
+   "final_away": 88.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13751,7 +15093,12 @@
    "selected": false,
    "id": "call:NCAAB:401922245::ML:home",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.325733,
+   "actual": null,
+   "final_home": 90.0,
+   "final_away": 88.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13774,7 +15121,12 @@
    "selected": true,
    "id": "call:NCAAB:401922245::ML:away",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 90.0,
+   "final_away": 88.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13797,7 +15149,12 @@
    "selected": true,
    "id": "call:NCAAB:401922245::ATS:home",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 90.0,
+   "final_away": 88.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13820,7 +15177,12 @@
    "selected": false,
    "id": "call:NCAAB:401922245::ATS:away",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.909091,
+   "actual": null,
+   "final_home": 90.0,
+   "final_away": 88.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13843,7 +15205,12 @@
    "selected": true,
    "id": "call:NCAAB:401920899::TOTAL:under",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.952381,
+   "actual": null,
+   "final_home": 69.0,
+   "final_away": 61.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13866,7 +15233,12 @@
    "selected": false,
    "id": "call:NCAAB:401920899::TOTAL:over",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 69.0,
+   "final_away": 61.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13889,7 +15261,12 @@
    "selected": false,
    "id": "call:NCAAB:401920899::ML:home",
    "captured_at": "2026-12-29T23:28:54.165180+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.223214,
+   "actual": null,
+   "final_home": 69.0,
+   "final_away": 61.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13912,7 +15289,12 @@
    "selected": true,
    "id": "call:NCAAB:401920899::ML:away",
    "captured_at": "2026-12-29T23:28:54.165180+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 69.0,
+   "final_away": 61.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13935,7 +15317,12 @@
    "selected": false,
    "id": "call:NCAAB:401920899::ATS:home",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 69.0,
+   "final_away": 61.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13958,7 +15345,12 @@
    "selected": true,
    "id": "call:NCAAB:401920899::ATS:away",
    "captured_at": "2026-12-29T22:42:26.620624+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.970874,
+   "actual": null,
+   "final_home": 69.0,
+   "final_away": 61.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -13981,7 +15373,12 @@
    "selected": true,
    "id": "call:NCAAB:401920579::TOTAL:under",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 85.0,
+   "final_away": 83.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14004,7 +15401,12 @@
    "selected": false,
    "id": "call:NCAAB:401920579::TOTAL:over",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.909091,
+   "actual": null,
+   "final_home": 85.0,
+   "final_away": 83.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14027,7 +15429,12 @@
    "selected": true,
    "id": "call:NCAAB:401920579::ML:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 1.22,
+   "actual": null,
+   "final_home": 85.0,
+   "final_away": 83.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14050,7 +15457,12 @@
    "selected": false,
    "id": "call:NCAAB:401920579::ML:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 85.0,
+   "final_away": 83.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14073,7 +15485,12 @@
    "selected": true,
    "id": "call:NCAAB:401920579::ATS:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.943396,
+   "actual": null,
+   "final_home": 85.0,
+   "final_away": 83.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14096,7 +15513,12 @@
    "selected": false,
    "id": "call:NCAAB:401920579::ATS:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 85.0,
+   "final_away": 83.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14119,7 +15541,12 @@
    "selected": false,
    "id": "call:NCAAB:401918099::TOTAL:under",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 80.0,
+   "final_away": 84.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14142,7 +15569,12 @@
    "selected": true,
    "id": "call:NCAAB:401918099::TOTAL:over",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.877193,
+   "actual": null,
+   "final_home": 80.0,
+   "final_away": 84.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14165,7 +15597,12 @@
    "selected": true,
    "id": "call:NCAAB:401918099::ML:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 80.0,
+   "final_away": 84.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14188,7 +15625,12 @@
    "selected": false,
    "id": "call:NCAAB:401918099::ML:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.813008,
+   "actual": null,
+   "final_home": 80.0,
+   "final_away": 84.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14211,7 +15653,12 @@
    "selected": true,
    "id": "call:NCAAB:401918099::ATS:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 80.0,
+   "final_away": 84.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14234,7 +15681,12 @@
    "selected": false,
    "id": "call:NCAAB:401918099::ATS:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.909091,
+   "actual": null,
+   "final_home": 80.0,
+   "final_away": 84.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "game",
@@ -14255,7 +15707,12 @@
    "market_total_source": null,
    "id": "game:NCAAB:401927748:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": -1.0,
+   "actual_total": 161.0,
+   "final_home": 80.0,
+   "final_away": 81.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "game",
@@ -14276,7 +15733,12 @@
    "market_total_source": null,
    "id": "game:NCAAB:401918098:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": -20.0,
+   "actual_total": 140.0,
+   "final_home": 60.0,
+   "final_away": 80.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14299,7 +15761,12 @@
    "selected": true,
    "id": "call:NCAAB:401927748::TOTAL:under",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 80.0,
+   "final_away": 81.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14322,7 +15789,12 @@
    "selected": false,
    "id": "call:NCAAB:401927748::TOTAL:over",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.909091,
+   "actual": null,
+   "final_home": 80.0,
+   "final_away": 81.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14345,7 +15817,12 @@
    "selected": false,
    "id": "call:NCAAB:401927748::ML:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 80.0,
+   "final_away": 81.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14368,7 +15845,12 @@
    "selected": true,
    "id": "call:NCAAB:401927748::ML:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 1.83,
+   "actual": null,
+   "final_home": 80.0,
+   "final_away": 81.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14391,7 +15873,12 @@
    "selected": true,
    "id": "call:NCAAB:401927748::ATS:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 80.0,
+   "final_away": 81.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14414,7 +15901,12 @@
    "selected": false,
    "id": "call:NCAAB:401927748::ATS:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.952381,
+   "actual": null,
+   "final_home": 80.0,
+   "final_away": 81.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14437,7 +15929,12 @@
    "selected": true,
    "id": "call:NCAAB:401918098::TOTAL:under",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.917431,
+   "actual": null,
+   "final_home": 60.0,
+   "final_away": 80.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14460,7 +15957,12 @@
    "selected": false,
    "id": "call:NCAAB:401918098::TOTAL:over",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 60.0,
+   "final_away": 80.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14483,7 +15985,12 @@
    "selected": true,
    "id": "call:NCAAB:401918098::ML:home",
    "captured_at": "2026-12-30T02:02:11.630403+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 60.0,
+   "final_away": 80.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14506,7 +16013,12 @@
    "selected": false,
    "id": "call:NCAAB:401918098::ML:away",
    "captured_at": "2026-12-30T02:02:11.630403+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.026316,
+   "actual": null,
+   "final_home": 60.0,
+   "final_away": 80.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14529,7 +16041,12 @@
    "selected": true,
    "id": "call:NCAAB:401918098::ATS:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.869565,
+   "actual": null,
+   "final_home": 60.0,
+   "final_away": 80.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14552,7 +16069,12 @@
    "selected": false,
    "id": "call:NCAAB:401918098::ATS:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 60.0,
+   "final_away": 80.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "game",
@@ -14573,7 +16095,12 @@
    "market_total_source": null,
    "id": "game:NCAAB:401927339:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": 9.0,
+   "actual_total": 173.0,
+   "final_home": 91.0,
+   "final_away": 82.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "game",
@@ -14594,7 +16121,12 @@
    "market_total_source": null,
    "id": "game:NCAAB:401927338:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": 13.0,
+   "actual_total": 161.0,
+   "final_home": 87.0,
+   "final_away": 74.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "game",
@@ -14615,7 +16147,12 @@
    "market_total_source": null,
    "id": "game:NCAAB:401927337:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": 13.0,
+   "actual_total": 137.0,
+   "final_home": 75.0,
+   "final_away": 62.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "game",
@@ -14636,7 +16173,12 @@
    "market_total_source": null,
    "id": "game:NCAAB:401927336:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": 15.0,
+   "actual_total": 147.0,
+   "final_home": 81.0,
+   "final_away": 66.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "game",
@@ -14657,7 +16199,12 @@
    "market_total_source": null,
    "id": "game:NCAAB:401927334:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": -28.0,
+   "actual_total": 142.0,
+   "final_home": 57.0,
+   "final_away": 85.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "game",
@@ -14704,7 +16251,12 @@
    "market_total_source": null,
    "id": "game:NCAAB:401919219:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": -6.0,
+   "actual_total": 124.0,
+   "final_home": 59.0,
+   "final_away": 65.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "game",
@@ -14725,7 +16277,12 @@
    "market_total_source": null,
    "id": "game:NCAAB:401919218:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": -34.0,
+   "actual_total": 166.0,
+   "final_home": 66.0,
+   "final_away": 100.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "game",
@@ -14746,7 +16303,12 @@
    "market_total_source": null,
    "id": "game:NCAAB:401919217:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": -1.0,
+   "actual_total": 157.0,
+   "final_home": 78.0,
+   "final_away": 79.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "game",
@@ -14767,7 +16329,12 @@
    "market_total_source": null,
    "id": "game:NCAAB:401919215:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": -6.0,
+   "actual_total": 166.0,
+   "final_home": 80.0,
+   "final_away": 86.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "game",
@@ -14788,7 +16355,12 @@
    "market_total_source": null,
    "id": "game:NCAAB:401919214:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": 15.0,
+   "actual_total": 129.0,
+   "final_home": 72.0,
+   "final_away": 57.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "game",
@@ -14809,7 +16381,12 @@
    "market_total_source": null,
    "id": "game:NCAAB:401911834:::",
    "captured_at": "2026-12-24T18:33:06.681165+00:00",
-   "result": "Pending"
+   "result": "Graded",
+   "actual_margin": 8.0,
+   "actual_total": 146.0,
+   "final_home": 77.0,
+   "final_away": 69.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14832,7 +16409,12 @@
    "selected": true,
    "id": "call:NCAAB:401927339::TOTAL:under",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 91.0,
+   "final_away": 82.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14855,7 +16437,12 @@
    "selected": false,
    "id": "call:NCAAB:401927339::TOTAL:over",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.877193,
+   "actual": null,
+   "final_home": 91.0,
+   "final_away": 82.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14878,7 +16465,12 @@
    "selected": true,
    "id": "call:NCAAB:401927339::ML:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 1.99,
+   "actual": null,
+   "final_home": 91.0,
+   "final_away": 82.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14901,7 +16493,12 @@
    "selected": false,
    "id": "call:NCAAB:401927339::ML:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 91.0,
+   "final_away": 82.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14924,7 +16521,12 @@
    "selected": true,
    "id": "call:NCAAB:401927339::ATS:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.917431,
+   "actual": null,
+   "final_home": 91.0,
+   "final_away": 82.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14947,7 +16549,12 @@
    "selected": false,
    "id": "call:NCAAB:401927339::ATS:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 91.0,
+   "final_away": 82.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14970,7 +16577,12 @@
    "selected": false,
    "id": "call:NCAAB:401927338::TOTAL:under",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 87.0,
+   "final_away": 74.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -14993,7 +16605,12 @@
    "selected": true,
    "id": "call:NCAAB:401927338::TOTAL:over",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.925926,
+   "actual": null,
+   "final_home": 87.0,
+   "final_away": 74.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15016,7 +16633,12 @@
    "selected": false,
    "id": "call:NCAAB:401927338::ML:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.260417,
+   "actual": null,
+   "final_home": 87.0,
+   "final_away": 74.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15039,7 +16661,12 @@
    "selected": true,
    "id": "call:NCAAB:401927338::ML:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 87.0,
+   "final_away": 74.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15062,7 +16689,12 @@
    "selected": true,
    "id": "call:NCAAB:401927338::ATS:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.862069,
+   "actual": null,
+   "final_home": 87.0,
+   "final_away": 74.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15085,7 +16717,12 @@
    "selected": false,
    "id": "call:NCAAB:401927338::ATS:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 87.0,
+   "final_away": 74.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15108,7 +16745,12 @@
    "selected": true,
    "id": "call:NCAAB:401927337::TOTAL:under",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.909091,
+   "actual": null,
+   "final_home": 75.0,
+   "final_away": 62.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15131,7 +16773,12 @@
    "selected": false,
    "id": "call:NCAAB:401927337::TOTAL:over",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 75.0,
+   "final_away": 62.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15154,7 +16801,12 @@
    "selected": true,
    "id": "call:NCAAB:401927337::ML:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.381679,
+   "actual": null,
+   "final_home": 75.0,
+   "final_away": 62.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15177,7 +16829,12 @@
    "selected": false,
    "id": "call:NCAAB:401927337::ML:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 75.0,
+   "final_away": 62.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15200,7 +16857,12 @@
    "selected": true,
    "id": "call:NCAAB:401927337::ATS:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.909091,
+   "actual": null,
+   "final_home": 75.0,
+   "final_away": 62.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15223,7 +16885,12 @@
    "selected": false,
    "id": "call:NCAAB:401927337::ATS:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 75.0,
+   "final_away": 62.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15246,7 +16913,12 @@
    "selected": false,
    "id": "call:NCAAB:401927336::TOTAL:under",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 81.0,
+   "final_away": 66.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15269,7 +16941,12 @@
    "selected": true,
    "id": "call:NCAAB:401927336::TOTAL:over",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.900901,
+   "actual": null,
+   "final_home": 81.0,
+   "final_away": 66.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15292,7 +16969,12 @@
    "selected": false,
    "id": "call:NCAAB:401927336::ML:home",
    "captured_at": "2026-12-30T02:02:11.630403+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.163934,
+   "actual": null,
+   "final_home": 81.0,
+   "final_away": 66.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15315,7 +16997,12 @@
    "selected": true,
    "id": "call:NCAAB:401927336::ML:away",
    "captured_at": "2026-12-30T02:02:11.630403+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 81.0,
+   "final_away": 66.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15338,7 +17025,12 @@
    "selected": true,
    "id": "call:NCAAB:401927336::ATS:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.877193,
+   "actual": null,
+   "final_home": 81.0,
+   "final_away": 66.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15361,7 +17053,12 @@
    "selected": false,
    "id": "call:NCAAB:401927336::ATS:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 81.0,
+   "final_away": 66.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15384,7 +17081,12 @@
    "selected": false,
    "id": "call:NCAAB:401927334::TOTAL:under",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 57.0,
+   "final_away": 85.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15407,7 +17109,12 @@
    "selected": true,
    "id": "call:NCAAB:401927334::TOTAL:over",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.909091,
+   "actual": null,
+   "final_home": 57.0,
+   "final_away": 85.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15430,7 +17137,12 @@
    "selected": true,
    "id": "call:NCAAB:401927334::ML:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 57.0,
+   "final_away": 85.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15453,7 +17165,12 @@
    "selected": false,
    "id": "call:NCAAB:401927334::ML:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.649351,
+   "actual": null,
+   "final_home": 57.0,
+   "final_away": 85.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15476,7 +17193,12 @@
    "selected": true,
    "id": "call:NCAAB:401927334::ATS:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 57.0,
+   "final_away": 85.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15499,7 +17221,12 @@
    "selected": false,
    "id": "call:NCAAB:401927334::ATS:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.900901,
+   "actual": null,
+   "final_home": 57.0,
+   "final_away": 85.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15690,7 +17417,12 @@
    "selected": false,
    "id": "call:NCAAB:401919219::TOTAL:under",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.909091,
+   "actual": null,
+   "final_home": 59.0,
+   "final_away": 65.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15713,7 +17445,12 @@
    "selected": true,
    "id": "call:NCAAB:401919219::TOTAL:over",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 59.0,
+   "final_away": 65.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15736,7 +17473,12 @@
    "selected": true,
    "id": "call:NCAAB:401919219::ML:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 59.0,
+   "final_away": 65.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15759,7 +17501,12 @@
    "selected": false,
    "id": "call:NCAAB:401919219::ML:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 1.08,
+   "actual": null,
+   "final_home": 59.0,
+   "final_away": 65.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15782,7 +17529,12 @@
    "selected": true,
    "id": "call:NCAAB:401919219::ATS:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 59.0,
+   "final_away": 65.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15805,7 +17557,12 @@
    "selected": false,
    "id": "call:NCAAB:401919219::ATS:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.943396,
+   "actual": null,
+   "final_home": 59.0,
+   "final_away": 65.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15828,7 +17585,12 @@
    "selected": false,
    "id": "call:NCAAB:401919218::TOTAL:under",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 66.0,
+   "final_away": 100.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15851,7 +17613,12 @@
    "selected": true,
    "id": "call:NCAAB:401919218::TOTAL:over",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.909091,
+   "actual": null,
+   "final_home": 66.0,
+   "final_away": 100.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15874,7 +17641,12 @@
    "selected": true,
    "id": "call:NCAAB:401919218::ML:home",
    "captured_at": "2026-12-30T02:02:11.630403+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 66.0,
+   "final_away": 100.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15897,7 +17669,12 @@
    "selected": false,
    "id": "call:NCAAB:401919218::ML:away",
    "captured_at": "2026-12-30T02:02:11.630403+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.189394,
+   "actual": null,
+   "final_home": 66.0,
+   "final_away": 100.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15920,7 +17697,12 @@
    "selected": false,
    "id": "call:NCAAB:401919218::ATS:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 66.0,
+   "final_away": 100.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15943,7 +17725,12 @@
    "selected": true,
    "id": "call:NCAAB:401919218::ATS:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.952381,
+   "actual": null,
+   "final_home": 66.0,
+   "final_away": 100.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15966,7 +17753,12 @@
    "selected": true,
    "id": "call:NCAAB:401919217::TOTAL:under",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.909091,
+   "actual": null,
+   "final_home": 78.0,
+   "final_away": 79.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -15989,7 +17781,12 @@
    "selected": false,
    "id": "call:NCAAB:401919217::TOTAL:over",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 78.0,
+   "final_away": 79.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16012,7 +17809,12 @@
    "selected": true,
    "id": "call:NCAAB:401919217::ML:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 78.0,
+   "final_away": 79.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16035,7 +17837,12 @@
    "selected": false,
    "id": "call:NCAAB:401919217::ML:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 1.09,
+   "actual": null,
+   "final_home": 78.0,
+   "final_away": 79.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16058,7 +17865,12 @@
    "selected": true,
    "id": "call:NCAAB:401919217::ATS:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 78.0,
+   "final_away": 79.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16081,7 +17893,12 @@
    "selected": false,
    "id": "call:NCAAB:401919217::ATS:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.900901,
+   "actual": null,
+   "final_home": 78.0,
+   "final_away": 79.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16104,7 +17921,12 @@
    "selected": false,
    "id": "call:NCAAB:401919215::TOTAL:under",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 80.0,
+   "final_away": 86.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16127,7 +17949,12 @@
    "selected": true,
    "id": "call:NCAAB:401919215::TOTAL:over",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.917431,
+   "actual": null,
+   "final_home": 80.0,
+   "final_away": 86.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16150,7 +17977,12 @@
    "selected": true,
    "id": "call:NCAAB:401919215::ML:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 80.0,
+   "final_away": 86.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16173,7 +18005,12 @@
    "selected": false,
    "id": "call:NCAAB:401919215::ML:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.571429,
+   "actual": null,
+   "final_home": 80.0,
+   "final_away": 86.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16196,7 +18033,12 @@
    "selected": true,
    "id": "call:NCAAB:401919215::ATS:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 80.0,
+   "final_away": 86.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16219,7 +18061,12 @@
    "selected": false,
    "id": "call:NCAAB:401919215::ATS:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.970874,
+   "actual": null,
+   "final_home": 80.0,
+   "final_away": 86.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16242,7 +18089,12 @@
    "selected": false,
    "id": "call:NCAAB:401919214::TOTAL:under",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.877193,
+   "actual": null,
+   "final_home": 72.0,
+   "final_away": 57.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16265,7 +18117,12 @@
    "selected": true,
    "id": "call:NCAAB:401919214::TOTAL:over",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 72.0,
+   "final_away": 57.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16288,7 +18145,12 @@
    "selected": false,
    "id": "call:NCAAB:401919214::ML:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.70922,
+   "actual": null,
+   "final_home": 72.0,
+   "final_away": 57.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16311,7 +18173,12 @@
    "selected": true,
    "id": "call:NCAAB:401919214::ML:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 72.0,
+   "final_away": 57.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16334,7 +18201,12 @@
    "selected": false,
    "id": "call:NCAAB:401919214::ATS:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.900901,
+   "actual": null,
+   "final_home": 72.0,
+   "final_away": 57.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16357,7 +18229,12 @@
    "selected": true,
    "id": "call:NCAAB:401919214::ATS:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 72.0,
+   "final_away": 57.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16380,7 +18257,12 @@
    "selected": false,
    "id": "call:NCAAB:401911834::TOTAL:under",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 77.0,
+   "final_away": 69.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16403,7 +18285,12 @@
    "selected": true,
    "id": "call:NCAAB:401911834::TOTAL:over",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.909091,
+   "actual": null,
+   "final_home": 77.0,
+   "final_away": 69.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16426,7 +18313,12 @@
    "selected": true,
    "id": "call:NCAAB:401911834::ML:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.35461,
+   "actual": null,
+   "final_home": 77.0,
+   "final_away": 69.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16449,7 +18341,12 @@
    "selected": false,
    "id": "call:NCAAB:401911834::ML:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 77.0,
+   "final_away": 69.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16472,7 +18369,12 @@
    "selected": true,
    "id": "call:NCAAB:401911834::ATS:home",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Win",
+   "units": 0.970874,
+   "actual": null,
+   "final_home": 77.0,
+   "final_away": 69.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "call",
@@ -16495,7 +18397,12 @@
    "selected": false,
    "id": "call:NCAAB:401911834::ATS:away",
    "captured_at": "2026-12-29T21:22:02.254861+00:00",
-   "result": "Pending"
+   "result": "Loss",
+   "units": -1,
+   "actual": null,
+   "final_home": 77.0,
+   "final_away": 69.0,
+   "graded_at": "2026-12-31T03:35:18.889036+00:00"
   },
   {
    "kind": "game",
