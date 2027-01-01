@@ -407,15 +407,75 @@
       }
     },
     "wnba": {
-      "stamp": "2026-12-31T23:50:13+00:00",
+      "stamp": "2027-01-01T02:05:45+00:00",
       "rows": {}
     },
     "ncaaf": {
-      "stamp": "2026-12-31T23:48:49+00:00",
-      "rows": {}
+      "stamp": "2027-01-01T02:04:11+00:00",
+      "rows": {
+        "ncaaf|401874433|2027-01-02T20:30Z|ML||home": {
+          "key": "ncaaf",
+          "app": "ncaaf-lab",
+          "sport": "NCAAF",
+          "event": "MEM @ LT",
+          "eventId": "401874433",
+          "player": "",
+          "playerId": "",
+          "side": "home",
+          "home": "",
+          "away": "",
+          "version": "unversioned",
+          "start": "2027-01-02T20:30Z",
+          "when": 1798921800000,
+          "day": "2027-01-02",
+          "pick": "LT ML",
+          "market": "ML",
+          "line": null,
+          "sourceLine": null,
+          "price": 330,
+          "book": "DraftKings",
+          "tier": "BEST BET",
+          "score": 0.07461704570558074,
+          "quote": "2027-01-01T02:04:08.313212+00:00",
+          "review": [
+            "Availability reports not confirmed."
+          ],
+          "value": {
+            "version": "price-stress-v1",
+            "reserve": 0.03,
+            "minReturn": 0.02,
+            "conditional": 0.2705969415843008,
+            "push": 0,
+            "stressed": 0.2405969415843008,
+            "ev": 0.1635668488124935,
+            "stressEV": 0.0345668488124935,
+            "worst": 324,
+            "passes": true,
+            "reasons": []
+          },
+          "probability": 0.2705969415843008,
+          "fair": 270,
+          "worst": 324,
+          "minReturn": 0.025,
+          "quoteStatus": "observed",
+          "referenceOnly": false,
+          "sourceUrl": null,
+          "worstReached": false,
+          "move": {
+            "kind": "price",
+            "market": "ML",
+            "opened": 140,
+            "now": 330,
+            "toward": -0.1841,
+            "since": "2026-12-13T09:13:47+00:00"
+          },
+          "source": "NCAAF",
+          "rank": 1
+        }
+      }
     },
     "nfl": {
-      "stamp": "2026-12-31T23:48:45+00:00",
+      "stamp": "2027-01-01T02:04:05+00:00",
       "rows": {
         "nfl|401873168|2027-01-03T21:05Z|ML||away": {
           "key": "nfl",
@@ -440,7 +500,7 @@
           "book": "DraftKings",
           "tier": "GOOD",
           "score": 0.03669687570343436,
-          "quote": "2026-12-31T23:48:40.805019+00:00",
+          "quote": "2027-01-01T02:04:00.031239+00:00",
           "review": [],
           "value": {
             "version": "price-stress-v1",
@@ -470,23 +530,39 @@
       }
     },
     "mlb": {
-      "stamp": "2026-12-31T23:48:53+00:00",
+      "stamp": "2027-01-01T02:04:15+00:00",
       "rows": {}
     },
     "nhl": {
-      "stamp": "2026-12-31T23:50:14.229239+00:00",
+      "stamp": "2027-01-01T02:05:46.948234+00:00",
       "rows": {}
     },
     "nba": {
-      "stamp": "2026-12-31T23:48:32.685599+00:00",
+      "stamp": "2027-01-01T02:03:50.761701+00:00",
       "rows": {}
     },
     "ncaab": {
-      "stamp": "2026-12-31T23:48:26.294113+00:00",
+      "stamp": "2027-01-01T02:03:44.201572+00:00",
       "rows": {}
     }
   },
   "events": [
+    {
+      "id": "ncaaf|2027-01-01T02:04:11+00:00|ncaaf|401874433|2027-01-02T20:30Z|ML||home",
+      "sport": "ncaaf",
+      "observed_at": "2027-01-01T02:08:55.768Z",
+      "published_at": "2027-01-01T02:04:11+00:00",
+      "day": "2027-01-02",
+      "event": "MEM @ LT",
+      "pick": "LT ML",
+      "changes": [
+        {
+          "field": "qualified list",
+          "from": "Not in previous snapshot",
+          "to": "Listed"
+        }
+      ]
+    },
     {
       "id": "nfl|2026-12-31T23:48:45+00:00|nfl|401873168|2027-01-03T21:05Z|ML||away",
       "sport": "nfl",
@@ -7920,5 +7996,5 @@
       ]
     }
   ],
-  "checked_at": "2026-12-31T23:52:47.901Z"
+  "checked_at": "2027-01-01T02:08:55.768Z"
 }
