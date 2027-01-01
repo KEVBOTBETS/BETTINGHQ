@@ -411,7 +411,7 @@
       "rows": {}
     },
     "ncaaf": {
-      "stamp": "2027-01-01T02:04:11+00:00",
+      "stamp": "2027-01-01T02:18:39+00:00",
       "rows": {
         "ncaaf|401874433|2027-01-02T20:30Z|ML||home": {
           "key": "ncaaf",
@@ -433,10 +433,10 @@
           "line": null,
           "sourceLine": null,
           "price": 330,
-          "book": "DraftKings",
+          "book": "Draft Kings",
           "tier": "BEST BET",
           "score": 0.07461704570558074,
-          "quote": "2027-01-01T02:04:08.313212+00:00",
+          "quote": "2027-01-01T02:18:35.968687+00:00",
           "review": [
             "Availability reports not confirmed."
           ],
@@ -475,7 +475,7 @@
       }
     },
     "nfl": {
-      "stamp": "2027-01-01T02:04:05+00:00",
+      "stamp": "2027-01-01T02:18:33+00:00",
       "rows": {
         "nfl|401873168|2027-01-03T21:05Z|ML||away": {
           "key": "nfl",
@@ -497,10 +497,10 @@
           "line": null,
           "sourceLine": null,
           "price": -239,
-          "book": "DraftKings",
+          "book": "Draft Kings",
           "tier": "GOOD",
           "score": 0.03669687570343436,
-          "quote": "2027-01-01T02:04:00.031239+00:00",
+          "quote": "2027-01-01T02:18:24.754397+00:00",
           "review": [],
           "value": {
             "version": "price-stress-v1",
@@ -547,6 +547,38 @@
     }
   },
   "events": [
+    {
+      "id": "nfl|2027-01-01T02:18:33+00:00|nfl|401873168|2027-01-03T21:05Z|ML||away",
+      "sport": "nfl",
+      "observed_at": "2027-01-01T02:23:39.239Z",
+      "published_at": "2027-01-01T02:18:33+00:00",
+      "day": "2027-01-03",
+      "event": "LV @ ARI",
+      "pick": "LV ML",
+      "changes": [
+        {
+          "field": "book",
+          "from": "DraftKings",
+          "to": "Draft Kings"
+        }
+      ]
+    },
+    {
+      "id": "ncaaf|2027-01-01T02:18:39+00:00|ncaaf|401874433|2027-01-02T20:30Z|ML||home",
+      "sport": "ncaaf",
+      "observed_at": "2027-01-01T02:23:39.239Z",
+      "published_at": "2027-01-01T02:18:39+00:00",
+      "day": "2027-01-02",
+      "event": "MEM @ LT",
+      "pick": "LT ML",
+      "changes": [
+        {
+          "field": "book",
+          "from": "DraftKings",
+          "to": "Draft Kings"
+        }
+      ]
+    },
     {
       "id": "ncaaf|2027-01-01T02:04:11+00:00|ncaaf|401874433|2027-01-02T20:30Z|ML||home",
       "sport": "ncaaf",
@@ -7996,5 +8028,5 @@
       ]
     }
   ],
-  "checked_at": "2027-01-01T02:08:55.768Z"
+  "checked_at": "2027-01-01T02:23:39.239Z"
 }

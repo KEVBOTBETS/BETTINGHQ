@@ -1,29 +1,107 @@
 {
   "schema": 1,
-  "checked_at": "2027-01-01T02:08:55.768Z",
+  "checked_at": "2027-01-01T02:23:39.239Z",
   "coverage": {
-    "ncaaf": {
-      "status": "empty",
-      "reports": 0,
-      "checked_at": "2027-01-01T02:08:55.768Z"
+    "nhl": {
+      "status": "available",
+      "reports": 32,
+      "checked_at": "2027-01-01T02:23:39.239Z"
+    },
+    "nfl": {
+      "status": "available",
+      "reports": 433,
+      "checked_at": "2027-01-01T02:23:39.239Z"
     },
     "mlb": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2027-01-01T02:08:55.768Z"
+      "checked_at": "2027-01-01T02:23:39.239Z"
     },
-    "nhl": {
-      "status": "available",
-      "reports": 32,
-      "checked_at": "2027-01-01T02:08:55.768Z"
-    },
-    "nfl": {
-      "status": "available",
-      "reports": 438,
-      "checked_at": "2027-01-01T02:08:55.768Z"
+    "ncaaf": {
+      "status": "empty",
+      "reports": 0,
+      "checked_at": "2027-01-01T02:23:39.239Z"
     }
   },
   "events": [
+    {
+      "id": "odds|nfl|401873161|2027-01-03T18:00Z|ATS||home|Draft Kings|2027-01-01T02:23:39.239Z",
+      "kind": "odds",
+      "observed_at": "2027-01-01T02:23:39.239Z",
+      "sport": "nfl",
+      "event": "BUF @ MIA",
+      "start": "2027-01-03T18:00Z",
+      "pick": "MIA +15.5",
+      "title": "Published odds changed",
+      "before": "-106 · line 15.5",
+      "after": "-114 · line 16.5",
+      "book": "Draft Kings",
+      "source_quote_at": "2027-01-01T02:18:24.754254+00:00",
+      "source": "Existing NFL board",
+      "note": "Your ticket keeps its original odds. Recheck the live book before placing a new wager."
+    },
+    {
+      "id": "odds|nfl|401873168|2027-01-03T21:05Z|ML||away|Draft Kings|2027-01-01T02:23:39.239Z",
+      "kind": "odds",
+      "observed_at": "2027-01-01T02:23:39.239Z",
+      "sport": "nfl",
+      "event": "LV @ ARI",
+      "start": "2027-01-03T21:05Z",
+      "pick": "LV ML",
+      "title": "Published odds changed",
+      "before": "-268",
+      "after": "-239",
+      "book": "Draft Kings",
+      "source_quote_at": "2027-01-01T02:18:24.754397+00:00",
+      "source": "Existing NFL board",
+      "note": "Your ticket keeps its original odds. Recheck the live book before placing a new wager."
+    },
+    {
+      "id": "odds|nfl|401873158|2027-01-03T01:00Z|TOTAL||under|Draft Kings|2027-01-01T02:23:39.239Z",
+      "kind": "odds",
+      "observed_at": "2027-01-01T02:23:39.239Z",
+      "sport": "nfl",
+      "event": "KC @ LAC",
+      "start": "2027-01-03T01:00Z",
+      "pick": "Under 45.5",
+      "title": "Published odds changed",
+      "before": "-114 · line 43.5",
+      "after": "+102 · line 43.5",
+      "book": "Draft Kings",
+      "source_quote_at": "2027-01-01T02:18:24.754100+00:00",
+      "source": "Existing NFL board",
+      "note": "Your ticket keeps its original odds. Recheck the live book before placing a new wager."
+    },
+    {
+      "id": "odds|nfl|401873169|2027-01-03T21:25Z|TOTAL||under|Draft Kings|2027-01-01T02:23:39.239Z",
+      "kind": "odds",
+      "observed_at": "2027-01-01T02:23:39.239Z",
+      "sport": "nfl",
+      "event": "DET @ CHI",
+      "start": "2027-01-03T21:25Z",
+      "pick": "Under 52.5",
+      "title": "Published odds changed",
+      "before": "-117 · line 50.5",
+      "after": "-115 · line 49.5",
+      "book": "Draft Kings",
+      "source_quote_at": "2027-01-01T02:18:24.754424+00:00",
+      "source": "Existing NFL board",
+      "note": "Your ticket keeps its original odds. Recheck the live book before placing a new wager."
+    },
+    {
+      "id": "injury|nfl:4:Bryan Cook|2027-01-01T02:23:39.239Z",
+      "kind": "injury",
+      "observed_at": "2027-01-01T02:23:39.239Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "Cincinnati Bengals",
+      "pick": "Bryan Cook",
+      "before": "Active · Head",
+      "after": "Questionable · Head",
+      "source_quote_at": "2027-01-01T02:06Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
     {
       "id": "odds|props|401873165|2027-01-03T18:00Z|Rushing yards|Dak Prescott|over|Fanatics Sportsbook|2027-01-01T02:08:55.768Z",
       "kind": "odds",
@@ -2855,76 +2933,6 @@
       "before": "Not in the previous dated report",
       "after": "Day-To-Day · Lower Body",
       "source_quote_at": "2026-12-31T04:10Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nhl:22:Elias N. Pettersson|2026-12-31T07:04:48.093Z",
-      "kind": "injury",
-      "observed_at": "2026-12-31T07:04:48.093Z",
-      "sport": "nhl",
-      "title": "New availability report",
-      "event": "Vancouver Canucks",
-      "pick": "Elias N. Pettersson",
-      "before": "Not in the previous dated report",
-      "after": "Day-To-Day · Hand",
-      "source_quote_at": "2026-12-31T05:34Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:22:Budda Baker|2026-12-31T07:04:48.093Z",
-      "kind": "injury",
-      "observed_at": "2026-12-31T07:04:48.093Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Arizona Cardinals",
-      "pick": "Budda Baker",
-      "before": "Not in the previous dated report",
-      "after": "Active · Baker made eight tackles (three solo) in the Cardinals' 41-16 loss to the Saints on Sunday.",
-      "source_quote_at": "2026-12-31T04:00Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:1:Kendal Daniels|2026-12-31T07:04:48.093Z",
-      "kind": "injury",
-      "observed_at": "2026-12-31T07:04:48.093Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Atlanta Falcons",
-      "pick": "Kendal Daniels",
-      "before": "Not in the previous dated report",
-      "after": "Active · Daniels finished Sunday's 26-9 loss to the Buccaneers with 11 tackles (three solo).",
-      "source_quote_at": "2026-12-31T03:37Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:1:Bijan Robinson|2026-12-31T07:04:48.093Z",
-      "kind": "injury",
-      "observed_at": "2026-12-31T07:04:48.093Z",
-      "sport": "nfl",
-      "title": "Player availability changed",
-      "event": "Atlanta Falcons",
-      "pick": "Bijan Robinson",
-      "before": "Active · Atlanta head coach Kevin Stefanski said that Robinson (knee) will practice Wednesday and is trending in the right direction for Sunday's game versus the Saints, Marc Raimondi of ES",
-      "after": "Active · Robinson (knee) practiced fully Wednesday, Tori McElhaney of the Falcons' official site reports.",
-      "source_quote_at": "2026-12-30T21:11Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
-    },
-    {
-      "id": "injury|nfl:5:Denzel Ward|2026-12-31T07:04:48.093Z",
-      "kind": "injury",
-      "observed_at": "2026-12-31T07:04:48.093Z",
-      "sport": "nfl",
-      "title": "New availability report",
-      "event": "Cleveland Browns",
-      "pick": "Denzel Ward",
-      "before": "Not in the previous dated report",
-      "after": "Active · Ward posted four tackles (two solo), one pass defense and returned a fumble for a touchdown during Cleveland's 23-20 overtime loss to Baltimore on Sunday.",
-      "source_quote_at": "2026-12-31T04:01Z",
       "source": "ESPN injuries",
       "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
     }
