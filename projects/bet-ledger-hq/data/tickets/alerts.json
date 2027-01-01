@@ -1,29 +1,57 @@
 {
   "schema": 1,
-  "checked_at": "2027-01-01T02:23:39.239Z",
+  "checked_at": "2027-01-01T02:41:12.816Z",
   "coverage": {
-    "nhl": {
-      "status": "available",
-      "reports": 32,
-      "checked_at": "2027-01-01T02:23:39.239Z"
-    },
     "nfl": {
       "status": "available",
-      "reports": 433,
-      "checked_at": "2027-01-01T02:23:39.239Z"
-    },
-    "mlb": {
-      "status": "empty",
-      "reports": 0,
-      "checked_at": "2027-01-01T02:23:39.239Z"
+      "reports": 431,
+      "checked_at": "2027-01-01T02:41:12.816Z"
     },
     "ncaaf": {
       "status": "empty",
       "reports": 0,
-      "checked_at": "2027-01-01T02:23:39.239Z"
+      "checked_at": "2027-01-01T02:41:12.816Z"
+    },
+    "nhl": {
+      "status": "available",
+      "reports": 32,
+      "checked_at": "2027-01-01T02:41:12.816Z"
+    },
+    "mlb": {
+      "status": "empty",
+      "reports": 0,
+      "checked_at": "2027-01-01T02:41:12.816Z"
     }
   },
   "events": [
+    {
+      "id": "injury|nfl:15:JuJu Brents|2027-01-01T02:41:12.816Z",
+      "kind": "injury",
+      "observed_at": "2027-01-01T02:41:12.816Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "Miami Dolphins",
+      "pick": "JuJu Brents",
+      "before": "Active",
+      "after": "Active · Brents (knee) was a full practice participant Thursday, David Furones of the South Florida Sun Sentinel reports.",
+      "source_quote_at": "2027-01-01T02:25Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
+    {
+      "id": "injury|nfl:25:Kaelon Black|2027-01-01T02:41:12.816Z",
+      "kind": "injury",
+      "observed_at": "2027-01-01T02:41:12.816Z",
+      "sport": "nfl",
+      "title": "Player availability changed",
+      "event": "San Francisco 49ers",
+      "pick": "Kaelon Black",
+      "before": "Active · Black is poised to be the 49ers' No. 1 running back Sunday against the Eagles with Christian McCaffrey (kidney) expected to miss that contest, Ian Rapoport of NFL Network reports.",
+      "after": "Active · Black is poised to be the 49ers' No. 1 running back Sunday against the Eagles due to  Christian McCaffrey (kidney) being expected to miss that contest, Ian Rapoport of NFL Network ",
+      "source_quote_at": "2026-12-31T23:41Z",
+      "source": "ESPN injuries",
+      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
+    },
     {
       "id": "odds|nfl|401873161|2027-01-03T18:00Z|ATS||home|Draft Kings|2027-01-01T02:23:39.239Z",
       "kind": "odds",
@@ -2907,34 +2935,6 @@
       "source_quote_at": "2026-12-31T06:59:48.980835+00:00",
       "source": "Existing Props board",
       "note": "Your ticket keeps its original odds. Recheck the live book before placing a new wager."
-    },
-    {
-      "id": "starter|nhl:nhl:2026020647:away|2026-12-31T07:04:48.093Z",
-      "kind": "starter",
-      "observed_at": "2026-12-31T07:04:48.093Z",
-      "sport": "nhl",
-      "event": "COL @ UTA",
-      "start": "2026-12-31T23:00:00+00:00",
-      "title": "NHL starting goalie updated",
-      "before": "Scott Wedgewood",
-      "after": "Scott Wedgewood · confirmed",
-      "source_quote_at": "2026-12-31T07:01:21.015156+00:00",
-      "source": "NHL board",
-      "note": "Review the matchup after a starter change; the baseline does not price individual goalie talent."
-    },
-    {
-      "id": "injury|nhl:21:Nick Paul|2026-12-31T07:04:48.093Z",
-      "kind": "injury",
-      "observed_at": "2026-12-31T07:04:48.093Z",
-      "sport": "nhl",
-      "title": "New availability report",
-      "event": "Toronto Maple Leafs",
-      "pick": "Nick Paul",
-      "before": "Not in the previous dated report",
-      "after": "Day-To-Day · Lower Body",
-      "source_quote_at": "2026-12-31T04:10Z",
-      "source": "ESPN injuries",
-      "note": "A report is not a confirmed lineup. Missing or removed reports do not confirm a player is healthy."
     }
   ]
 }
