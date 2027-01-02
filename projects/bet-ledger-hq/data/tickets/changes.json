@@ -407,11 +407,11 @@
       }
     },
     "wnba": {
-      "stamp": "2027-01-02T06:54:44+00:00",
+      "stamp": "2027-01-02T09:28:36+00:00",
       "rows": {}
     },
     "ncaaf": {
-      "stamp": "2027-01-02T06:53:34+00:00",
+      "stamp": "2027-01-02T09:26:39+00:00",
       "rows": {
         "ncaaf|401874433|2027-01-02T21:00Z|ATS||home": {
           "key": "ncaaf",
@@ -432,11 +432,11 @@
           "market": "ATS",
           "line": 13.5,
           "sourceLine": 13.5,
-          "price": -110,
-          "book": "DraftKings",
-          "tier": "GOOD",
-          "score": 0.06650764182768266,
-          "quote": "2027-01-02T06:53:32.393806+00:00",
+          "price": -105,
+          "book": "Draft Kings",
+          "tier": "BEST BET",
+          "score": 0.0700530126690395,
+          "quote": "2027-01-02T09:26:37.732377+00:00",
           "review": [
             "Availability reports not confirmed."
           ],
@@ -444,18 +444,18 @@
             "version": "price-stress-v1",
             "reserve": 0.03,
             "minReturn": 0.02,
-            "conditional": 0.5868084952695134,
+            "conditional": 0.5813913771763389,
             "push": 0,
-            "stressed": 0.5568084952695134,
-            "ev": 0.12027076369634382,
-            "stressEV": 0.06299803642361645,
-            "worst": -120,
+            "stressed": 0.5513913771763389,
+            "ev": 0.13509745067761414,
+            "stressEV": 0.07652602210618542,
+            "worst": -117,
             "passes": true,
             "reasons": []
           },
-          "probability": 0.5868084952695134,
-          "fair": -142,
-          "worst": -120,
+          "probability": 0.5813913771763389,
+          "fair": -138,
+          "worst": -117,
           "minReturn": 0.025,
           "quoteStatus": "observed",
           "referenceOnly": false,
@@ -475,27 +475,53 @@
       }
     },
     "nfl": {
-      "stamp": "2027-01-02T06:53:30+00:00",
+      "stamp": "2027-01-02T09:26:35+00:00",
       "rows": {}
     },
     "mlb": {
-      "stamp": "2027-01-02T06:53:38+00:00",
+      "stamp": "2027-01-02T09:26:45+00:00",
       "rows": {}
     },
     "nhl": {
-      "stamp": "2027-01-02T06:54:44.880071+00:00",
+      "stamp": "2027-01-02T09:28:39.668603+00:00",
       "rows": {}
     },
     "nba": {
-      "stamp": "2027-01-02T06:53:20.565581+00:00",
+      "stamp": "2027-01-02T09:26:17.000862+00:00",
       "rows": {}
     },
     "ncaab": {
-      "stamp": "2027-01-02T06:53:12.150466+00:00",
+      "stamp": "2027-01-02T09:26:04.482367+00:00",
       "rows": {}
     }
   },
   "events": [
+    {
+      "id": "ncaaf|2027-01-02T09:26:39+00:00|ncaaf|401874433|2027-01-02T21:00Z|ATS||home",
+      "sport": "ncaaf",
+      "observed_at": "2027-01-02T09:31:59.482Z",
+      "published_at": "2027-01-02T09:26:39+00:00",
+      "day": "2027-01-02",
+      "event": "MEM @ LT",
+      "pick": "LT +13.5",
+      "changes": [
+        {
+          "field": "price",
+          "from": -110,
+          "to": -105
+        },
+        {
+          "field": "book",
+          "from": "DraftKings",
+          "to": "Draft Kings"
+        },
+        {
+          "field": "tier",
+          "from": "GOOD",
+          "to": "BEST BET"
+        }
+      ]
+    },
     {
       "id": "ncaaf|2027-01-02T05:54:07+00:00|ncaaf|401874433|2027-01-02T21:00Z|ATS||home",
       "sport": "ncaaf",
@@ -8073,5 +8099,5 @@
       ]
     }
   ],
-  "checked_at": "2027-01-02T06:57:23.885Z"
+  "checked_at": "2027-01-02T09:31:59.482Z"
 }
