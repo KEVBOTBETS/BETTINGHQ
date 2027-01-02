@@ -1,18 +1,18 @@
 {
-  "generated_at": "2027-01-01T22:44:14.451680+00:00",
+  "generated_at": "2027-01-01T23:59:07.058161+00:00",
   "scope": {
     "season": "2026-27",
     "season_type_label": "Regular season + playoffs \u00b7 forward-only"
   },
   "games": {
     "winner": {
-      "n": 649,
+      "n": 651,
       "correct": 363,
-      "accuracy": 0.559322033898305,
-      "brier": 0.24193699239672112
+      "accuracy": 0.5576036866359447,
+      "brier": 0.24201470399467434
     }
   },
-  "pending": 70,
+  "pending": 68,
   "model_version": "nhl-poisson-1.0",
   "records": [
     {
@@ -78392,7 +78392,12 @@
         ],
         "note": "Prospective experiment, not validated confidence; production picks are unchanged."
       },
-      "result": null,
+      "result": {
+        "home": 3.0,
+        "away": 1.0,
+        "home_won": true,
+        "verified_at": "2027-01-01T23:59:07.058161+00:00"
+      },
       "nhl_game_id": "2026020652"
     },
     {
@@ -78573,7 +78578,12 @@
         ],
         "note": "Prospective experiment, not validated confidence; production picks are unchanged."
       },
-      "result": null,
+      "result": {
+        "home": 1.0,
+        "away": 2.0,
+        "home_won": false,
+        "verified_at": "2027-01-01T23:59:07.058161+00:00"
+      },
       "nhl_game_id": "2026020653"
     },
     {
